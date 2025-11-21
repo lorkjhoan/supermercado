@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Dependencies type="guid" guid="2f4dee4b-097a-4078-ae3e-f49350edf5a5">
+  <Table name="Empleados" />
+  <Table name="Cargos" />
+</Dependencies>

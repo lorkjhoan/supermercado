@@ -1,0 +1,7 @@
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\wwempleados\bin\Release\net8.0\wwempleados.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\wwempleados\obj\Release\net8.0\wwempleados.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\wwempleados\obj\Release\net8.0\wwempleados.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\wwempleados\obj\Release\net8.0\wwempleados.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\wwempleados\obj\Release\net8.0\wwempleados.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\wwempleados\obj\Release\net8.0\refint\wwempleados.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\wwempleados\obj\Release\net8.0\ref\wwempleados.dll

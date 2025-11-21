@@ -1,0 +1,66 @@
+ 
+spec_i([ sdt,[ 26,1000000,0 ],'WorkWithClientes_Clientes_Section_GeneralSdt','WorkWithClientes_Clientes_Section_GeneralSdt',0,eng,'18_0_10-184260' ]).
+ 
+struct_dt_i([ 26,1000000,0 ],name,'WorkWithClientes_Clientes_Section_GeneralSdt').
+struct_dt_i([ 26,1000000,0 ],camelname,'WorkWithClientes_Clientes_Section_GeneralSdt').
+struct_dt_i([ 26,1000000,0 ],camelnameex,'WorkWithClientes_Clientes_Section_GeneralSdt').
+struct_dt_i([ 26,1000000,0 ],collection,'False').
+struct_dt_i([ 26,1000000,0 ],wwsd_sdt,'True').
+struct_dt_i([ 26,1000000,0 ],panel,[ 'Clientes.Section.General' ]).
+struct_dt_i([ 26,1000000,0 ],key,[ 6,[ 18 ],[ 3,1,'Clientes' ] ]).
+struct_dt_i([ 26,1000000,0 ],modified,yes).
+struct_dt_i([ 26,1000000,0 ],fullname,'WorkWithClientes_Clientes_Section_GeneralSdt').
+ 
+struct_dt_elem_i([ 26,1000000,0 ],1,name,'Clientesdocumento').
+struct_dt_elem_i([ 26,1000000,0 ],1,camelname,'ClientesDocumento').
+struct_dt_elem_i([ 26,1000000,0 ],1,type,[ 4,8,0 ]).
+struct_dt_elem_i([ 26,1000000,0 ],1,length,8).
+struct_dt_elem_i([ 26,1000000,0 ],1,decimals,0).
+struct_dt_elem_i([ 26,1000000,0 ],1,sign,0).
+struct_dt_elem_i([ 26,1000000,0 ],1,collection,'False').
+struct_dt_elem_i([ 26,1000000,0 ],1,islevel,'False').
+struct_dt_elem_i([ 26,1000000,0 ],2,name,'Clientesnombres').
+struct_dt_elem_i([ 26,1000000,0 ],2,camelname,'ClientesNombres').
+struct_dt_elem_i([ 26,1000000,0 ],2,type,[ 5,30,0 ]).
+struct_dt_elem_i([ 26,1000000,0 ],2,length,30).
+struct_dt_elem_i([ 26,1000000,0 ],2,decimals,0).
+struct_dt_elem_i([ 26,1000000,0 ],2,sign,0).
+struct_dt_elem_i([ 26,1000000,0 ],2,collection,'False').
+struct_dt_elem_i([ 26,1000000,0 ],2,islevel,'False').
+struct_dt_elem_i([ 26,1000000,0 ],3,name,'Clientesapellidos').
+struct_dt_elem_i([ 26,1000000,0 ],3,camelname,'ClientesApellidos').
+struct_dt_elem_i([ 26,1000000,0 ],3,type,[ 5,30,0 ]).
+struct_dt_elem_i([ 26,1000000,0 ],3,length,30).
+struct_dt_elem_i([ 26,1000000,0 ],3,decimals,0).
+struct_dt_elem_i([ 26,1000000,0 ],3,sign,0).
+struct_dt_elem_i([ 26,1000000,0 ],3,collection,'False').
+struct_dt_elem_i([ 26,1000000,0 ],3,islevel,'False').
+struct_dt_elem_i([ 26,1000000,0 ],4,name,'Clientescorreo').
+struct_dt_elem_i([ 26,1000000,0 ],4,camelname,'ClientesCorreo').
+struct_dt_elem_i([ 26,1000000,0 ],4,type,[ 5,30,0 ]).
+struct_dt_elem_i([ 26,1000000,0 ],4,length,30).
+struct_dt_elem_i([ 26,1000000,0 ],4,decimals,0).
+struct_dt_elem_i([ 26,1000000,0 ],4,sign,0).
+struct_dt_elem_i([ 26,1000000,0 ],4,collection,'False').
+struct_dt_elem_i([ 26,1000000,0 ],4,islevel,'False').
+struct_dt_elem_i([ 26,1000000,0 ],5,name,'Clientestelefono').
+struct_dt_elem_i([ 26,1000000,0 ],5,camelname,'ClientesTelefono').
+struct_dt_elem_i([ 26,1000000,0 ],5,type,[ 5,30,0 ]).
+struct_dt_elem_i([ 26,1000000,0 ],5,length,30).
+struct_dt_elem_i([ 26,1000000,0 ],5,decimals,0).
+struct_dt_elem_i([ 26,1000000,0 ],5,sign,0).
+struct_dt_elem_i([ 26,1000000,0 ],5,collection,'False').
+struct_dt_elem_i([ 26,1000000,0 ],5,islevel,'False').
+struct_dt_elem_i([ 26,1000000,0 ],1,attributeid,'18').
+struct_dt_elem_i([ 26,1000000,0 ],2,attributeid,'19').
+struct_dt_elem_i([ 26,1000000,0 ],3,attributeid,'20').
+struct_dt_elem_i([ 26,1000000,0 ],4,attributeid,'21').
+struct_dt_elem_i([ 26,1000000,0 ],5,attributeid,'22').
+ 
+ 
+ 
+ 
+ 
+ 
+module_info_i('GeneXus\SD','CSHARP_NAME_SPACE','GeneXus.Core').
+module_info_i('GeneXus\SD','AssemblyName','GeneXus.dll').

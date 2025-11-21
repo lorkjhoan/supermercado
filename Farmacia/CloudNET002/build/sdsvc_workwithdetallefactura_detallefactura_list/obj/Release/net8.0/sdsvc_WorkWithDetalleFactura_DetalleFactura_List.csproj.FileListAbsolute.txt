@@ -1,0 +1,7 @@
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithDetalleFactura_DetalleFactura_List\bin\Release\net8.0\sdsvc_workwithdetallefactura_detallefactura_list.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithDetalleFactura_DetalleFactura_List\obj\Release\net8.0\sdsvc_WorkWithDetalleFactura_DetalleFactura_List.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithDetalleFactura_DetalleFactura_List\obj\Release\net8.0\sdsvc_WorkWithDetalleFactura_DetalleFactura_List.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithDetalleFactura_DetalleFactura_List\obj\Release\net8.0\sdsvc_WorkWithDetalleFactura_DetalleFactura_List.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithDetalleFactura_DetalleFactura_List\obj\Release\net8.0\sdsvc_workwithdetallefactura_detallefactura_list.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithDetalleFactura_DetalleFactura_List\obj\Release\net8.0\refint\sdsvc_workwithdetallefactura_detallefactura_list.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithDetalleFactura_DetalleFactura_List\obj\Release\net8.0\ref\sdsvc_workwithdetallefactura_detallefactura_list.dll

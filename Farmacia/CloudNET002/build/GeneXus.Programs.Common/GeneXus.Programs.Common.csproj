@@ -1,0 +1,91 @@
+<Project Sdk="Microsoft.NET.Sdk" ToolsVersion="Current">
+	<Import Project="..\..\web\GeneXus.Programs.Common.sdts.targets" Condition="Exists('..\..\web\GeneXus.Programs.Common.sdts.targets')"/>
+
+	
+	<PropertyGroup>
+		<AssemblyName>GeneXus.Programs.Common</AssemblyName>
+		<TargetFramework>$(TargetFramework)</TargetFramework>
+		<OutputType>Library</OutputType>
+		<GenerateDependencyFile>false</GenerateDependencyFile>
+		<CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+		<PostgresqlSupport>false</PostgresqlSupport>
+		<OfficeSupport>false</OfficeSupport>
+		<MailSupport>false</MailSupport>
+		<GrpcClientSupport>false</GrpcClientSupport>
+		<PdfLibrary></PdfLibrary>
+	</PropertyGroup>
+	
+	<ItemGroup>
+
+	</ItemGroup>
+
+	<ItemGroup>
+		<Reference Include="GeneXus.dll" > 
+			<HintPath>$(WebBinDirectory)\GeneXus.dll</HintPath>
+		</Reference>
+
+
+	</ItemGroup>
+
+	<ItemGroup>
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithDetalleFactura_DetalleFactura_List_Grid1Sdt_Item.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithProducto_Producto_Section_GeneralSdt.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtGx0040sd_Level_Detail_Grid1Sdt_Item.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithEmpleados_Empleados_DetailSdt.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithCargos_Cargos_Section_GeneralSdt.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtGx0020sd_Level_Detail_Grid1Sdt_Item.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithClientes_Clientes_List_Grid1Sdt_Item.cs" />
+		<Compile Include = "$(WebDirectory)\SoapParm.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithEmpleados_Empleados_Section_Facturas_Grid1Sdt_Item.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtGx0070sd_Level_Detail_Grid1Sdt_Item.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithCargos_Cargos_DetailSdt.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithProveedores_Proveedores_DetailSdt.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithCategoriaProducto_CategoriaProducto_DetailSdt.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtClientes.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithCategoriaProducto_CategoriaProducto_List_Grid1Sdt_Item.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithClientes_Clientes_DetailSdt.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithFacturas_Facturas_Section_DetalleFactura_Grid1Sdt_Item.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtGx0010sd_Level_Detail_Grid1Sdt_Item.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithClientes_Clientes_Section_GeneralSdt.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithProducto_Producto_DetailSdt.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithProducto_Producto_List_Grid1Sdt_Item.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithFacturas_Facturas_DetailSdt.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtCargos.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtCategoriaProducto.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithProveedores_Proveedores_Section_Producto_Grid1Sdt_Item.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithCategoriaProducto_CategoriaProducto_Section_GeneralSdt.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtGx0060sd_Level_Detail_Grid1Sdt_Item.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithDetalleFactura_DetalleFactura_Section_GeneralSdt.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithProveedores_Proveedores_Section_GeneralSdt.cs" />
+		<Compile Include = "$(WebDirectory)\GxFullTextSearchReindexer.cs" />
+		<Compile Include = "$(WebDirectory)\GxModelInfoProvider.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithDetalleFactura_DetalleFactura_DetailSdt.cs" />
+		<Compile Include = "$(WebDirectory)\general\gxdomainpage.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtProveedores.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithCargos_Cargos_List_Grid1Sdt_Item.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtEmpleados.cs" />
+		<Compile Include = "$(WebDirectory)\GxWebStd.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithEmpleados_Empleados_Section_GeneralSdt.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithFacturas_Facturas_Section_GeneralSdt.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithEmpleados_Empleados_List_Grid1Sdt_Item.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithCategoriaProducto_CategoriaProducto_Section_Producto_Grid1Sdt_Item.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithProducto_Producto_Section_DetalleFactura_Grid1Sdt_Item.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithFacturas_Facturas_List_Grid1Sdt_Item.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtGx0050sd_Level_Detail_Grid1Sdt_Item.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithCargos_Cargos_Section_Empleados_Grid1Sdt_Item.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtGx0080sd_Level_Detail_Grid1Sdt_Item.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithClientes_Clientes_Section_Facturas_Grid1Sdt_Item.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtDetalleFactura.cs" />
+		<Compile Include = "$(WebDirectory)\GxWebServicesConfig.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtWorkWithProveedores_Proveedores_List_Grid1Sdt_Item.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtProducto.cs" />
+		<Compile Include = "$(WebDirectory)\type_SdtFacturas.cs" />
+
+	</ItemGroup>
+	<ItemGroup Condition="'$(PostgresqlSupport)'=='true'">
+		<PackageReference Include="Npgsql" Version="8.0.3" PrivateAssets="All"/>
+	</ItemGroup>
+
+	<Import Project="..\DotNetCoreBaseProject.targets"/>	
+</Project>
+

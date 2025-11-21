@@ -1,0 +1,10 @@
+bc_dt_elem_i([ 0,7,0 ],'Facturascodigo',allownulls,no).
+bc_dt_elem_i([ 0,7,0 ],'Facturasfecha',allownulls,no).
+bc_dt_elem_i([ 0,7,0 ],'Facturastotal',allownulls,no).
+bc_dt_elem_i([ 0,7,0 ],'Clientesdocumento',allownulls,no).
+bc_dt_elem_i([ 0,7,0 ],'Clientesnombres',readonly,yes).
+bc_dt_elem_i([ 0,7,0 ],'Clientesnombres',allownulls,no).
+bc_dt_elem_i([ 0,7,0 ],'Empleadoscodigo',allownulls,no).
+bc_dt_elem_i([ 0,7,0 ],'Empleadosnombres',readonly,yes).
+bc_dt_elem_i([ 0,7,0 ],'Empleadosnombres',allownulls,no).
+ 

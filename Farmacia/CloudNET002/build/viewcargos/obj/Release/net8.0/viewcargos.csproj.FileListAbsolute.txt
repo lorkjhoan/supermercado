@@ -1,0 +1,7 @@
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\viewcargos\bin\Release\net8.0\viewcargos.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\viewcargos\obj\Release\net8.0\viewcargos.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\viewcargos\obj\Release\net8.0\viewcargos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\viewcargos\obj\Release\net8.0\viewcargos.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\viewcargos\obj\Release\net8.0\viewcargos.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\viewcargos\obj\Release\net8.0\refint\viewcargos.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\viewcargos\obj\Release\net8.0\ref\viewcargos.dll

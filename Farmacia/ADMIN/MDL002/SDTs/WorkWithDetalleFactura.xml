@@ -1,0 +1,14 @@
+
+<WWSDSpec>
+<Section>
+<Name>DetalleFactura.Detail</Name>
+<DataProviders>
+<DataProvider>WorkWithDetalleFactura_DetalleFactura_Detail</DataProvider></DataProviders></Section>
+<Section>
+<Name>DetalleFactura.List</Name>
+<DataProviders>
+<DataProvider>WorkWithDetalleFactura_DetalleFactura_List_Grid1</DataProvider></DataProviders></Section>
+<Section>
+<Name>DetalleFactura.Section.General</Name>
+<DataProviders>
+<DataProvider>WorkWithDetalleFactura_DetalleFactura_Section_General</DataProvider></DataProviders></Section></WWSDSpec>

@@ -1,0 +1,9 @@
+dir_superordinates_i(2,8,[ [ 4,[ 12 ] ],[ 6,[ 18 ] ] ]).
+dir_superordinates_i(2,6,[]).
+dir_superordinates_i(2,4,[ [ 5,[ 17 ] ] ]).
+dir_superordinates_i(2,9,[ [ 1,[ 1 ] ],[ 8,[ 29 ] ] ]).
+dir_superordinates_i(2,1,[ [ 7,[ 23 ] ],[ 2,[ 5 ] ] ]).
+dir_superordinates_i(2,2,[]).
+dir_superordinates_i(2,7,[]).
+dir_superordinates_i(2,5,[]).
+ 

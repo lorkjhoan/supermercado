@@ -1,0 +1,73 @@
+ 
+spec_i([ sdt,[ 0,3,0 ],'Clientes','Clientes',0,eng,'18_0_10-184260' ]).
+ 
+struct_dt_i([ 0,3,0 ],name,'Clientes').
+struct_dt_i([ 0,3,0 ],namespace,'Farmacia').
+struct_dt_i([ 0,3,0 ],significantName,'Clientes').
+struct_dt_i([ 0,3,0 ],'ObjName','Clientes').
+struct_dt_i([ 0,3,0 ],'ObjDesc','Clientes').
+struct_dt_i([ 0,3,0 ],'ExternalName','Clientes').
+struct_dt_i([ 0,3,0 ],'ExternalNamespace','Farmacia').
+struct_dt_i([ 0,3,0 ],key,[ 18 ]).
+struct_dt_i([ 0,3,0 ],lvl,6).
+struct_dt_i([ 0,3,0 ],fullname,'Clientes').
+ 
+struct_dt_elem_i([ 0,3,0 ],1,name,'Clientesdocumento').
+struct_dt_elem_i([ 0,3,0 ],1,camelname,'ClientesDocumento').
+struct_dt_elem_i([ 0,3,0 ],1,length,8).
+struct_dt_elem_i([ 0,3,0 ],1,decimals,0).
+struct_dt_elem_i([ 0,3,0 ],1,sign,0).
+struct_dt_elem_i([ 0,3,0 ],1,type,[ 4,8,0 ]).
+struct_dt_elem_i([ 0,3,0 ],1,pic,'ZZZZZZZ9').
+struct_dt_elem_i([ 0,3,0 ],1,collection,'False').
+struct_dt_elem_i([ 0,3,0 ],1,attributeid,'18').
+struct_dt_elem_i([ 0,3,0 ],1,'ExternalName','ClientesDocumento').
+struct_dt_elem_i([ 0,3,0 ],1,'ExternalNamespace','Farmacia').
+struct_dt_elem_i([ 0,3,0 ],2,name,'Clientesnombres').
+struct_dt_elem_i([ 0,3,0 ],2,camelname,'ClientesNombres').
+struct_dt_elem_i([ 0,3,0 ],2,length,30).
+struct_dt_elem_i([ 0,3,0 ],2,decimals,0).
+struct_dt_elem_i([ 0,3,0 ],2,type,[ 5,30,0 ]).
+struct_dt_elem_i([ 0,3,0 ],2,pic,'').
+struct_dt_elem_i([ 0,3,0 ],2,collection,'False').
+struct_dt_elem_i([ 0,3,0 ],2,attributeid,'19').
+struct_dt_elem_i([ 0,3,0 ],2,'ExternalName','ClientesNombres').
+struct_dt_elem_i([ 0,3,0 ],2,'ExternalNamespace','Farmacia').
+struct_dt_elem_i([ 0,3,0 ],3,name,'Clientesapellidos').
+struct_dt_elem_i([ 0,3,0 ],3,camelname,'ClientesApellidos').
+struct_dt_elem_i([ 0,3,0 ],3,length,30).
+struct_dt_elem_i([ 0,3,0 ],3,decimals,0).
+struct_dt_elem_i([ 0,3,0 ],3,type,[ 5,30,0 ]).
+struct_dt_elem_i([ 0,3,0 ],3,pic,'').
+struct_dt_elem_i([ 0,3,0 ],3,collection,'False').
+struct_dt_elem_i([ 0,3,0 ],3,attributeid,'20').
+struct_dt_elem_i([ 0,3,0 ],3,'ExternalName','ClientesApellidos').
+struct_dt_elem_i([ 0,3,0 ],3,'ExternalNamespace','Farmacia').
+struct_dt_elem_i([ 0,3,0 ],4,name,'Clientescorreo').
+struct_dt_elem_i([ 0,3,0 ],4,camelname,'ClientesCorreo').
+struct_dt_elem_i([ 0,3,0 ],4,length,30).
+struct_dt_elem_i([ 0,3,0 ],4,decimals,0).
+struct_dt_elem_i([ 0,3,0 ],4,type,[ 5,30,0 ]).
+struct_dt_elem_i([ 0,3,0 ],4,pic,'').
+struct_dt_elem_i([ 0,3,0 ],4,collection,'False').
+struct_dt_elem_i([ 0,3,0 ],4,attributeid,'21').
+struct_dt_elem_i([ 0,3,0 ],4,'ExternalName','ClientesCorreo').
+struct_dt_elem_i([ 0,3,0 ],4,'ExternalNamespace','Farmacia').
+struct_dt_elem_i([ 0,3,0 ],5,name,'Clientestelefono').
+struct_dt_elem_i([ 0,3,0 ],5,camelname,'ClientesTelefono').
+struct_dt_elem_i([ 0,3,0 ],5,length,30).
+struct_dt_elem_i([ 0,3,0 ],5,decimals,0).
+struct_dt_elem_i([ 0,3,0 ],5,type,[ 5,30,0 ]).
+struct_dt_elem_i([ 0,3,0 ],5,pic,'').
+struct_dt_elem_i([ 0,3,0 ],5,collection,'False').
+struct_dt_elem_i([ 0,3,0 ],5,attributeid,'22').
+struct_dt_elem_i([ 0,3,0 ],5,'ExternalName','ClientesTelefono').
+struct_dt_elem_i([ 0,3,0 ],5,'ExternalNamespace','Farmacia').
+ 
+ 
+ 
+ 
+ 
+ 
+module_info_i('GeneXus\Common','CSHARP_NAME_SPACE','GeneXus.Core').
+module_info_i('GeneXus\Common','AssemblyName','GeneXus.dll').

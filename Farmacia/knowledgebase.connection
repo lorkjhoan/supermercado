@@ -1,0 +1,11 @@
+﻿<ConnectionInformation>
+	<DBName>GX_KB_Farmacia</DBName>
+	<IntegratedSecurity>True</IntegratedSecurity>
+	<ServerInstance>(LocalDB)\MSSQLLocalDB</ServerInstance>
+	<CreateDbInKbFolder>True</CreateDbInKbFolder>
+	<Directory>C:\Users\ADMIN\Documents\farm\Farmacia</Directory>
+	<DataFile>GX_KB_Farmacia.mdf</DataFile>
+	<LogFile>GX_KB_Farmacia_log.ldf</LogFile>
+	<HostName>DESKTOP-4O13Q45</HostName>
+	<DetachOnClose>False</DetachOnClose>
+</ConnectionInformation>

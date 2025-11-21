@@ -1,0 +1,357 @@
+spec_i([ mnproc,0,'Gx0040sd_Level_Detail_Grid1','Gx0040sd_Level_Detail_Grid1',0,eng,'18_0_10-184260' ]).
+ 
+struct_i(2,1,[],[]).
+ 
+level_i(2,[ 4,[ [ 4,many ] ],[],[],[ [ [ 4 ],[ 17,12,13,14 ] ] ],[ [ [ 4 ],[] ] ],[ 12 ],'IEMPLEADOS',[],[] ]).
+ 
+tw_i(2,[]).
+ 
+lwi_i(2,[ [] ]).
+ 
+cond_constraint_i(2,[ [ t('upper(',1),t(13,2),t(')',4),t('.LIKE.',10),t('"%"',3),t(+,5),t('upper(',1),t('Searchtext',23),t(')',4),t('.OR.',9),t('upper(',1),t(14,2),t(')',4),t('.LIKE.',10),t('"%"',3),t(+,5),t('upper(',1),t('Searchtext',23),t(')',4) ],[ 13,14 ],[ t('.NOT.',8),t('null(',1),t('Searchtext',23),t(')',4) ],[] ]).
+cond_constraint_i(2,[ [ t(12,2),t(=,10),t('Cempleadoscodigo',23) ],[ 12 ],[ t('.NOT.',8),t('null(',1),t('Cempleadoscodigo',23),t(')',4) ],[] ]).
+cond_constraint_i(2,[ [ t(17,2),t(=,10),t('Ccargoscodigo',23) ],[ 17 ],[ t('.NOT.',8),t('null(',1),t('Ccargoscodigo',23),t(')',4) ],[] ]).
+ 
+ 
+level_option_i(2,server_paging,[ y,[] ]).
+level_option_i(2,lvl_paging,[ [ t('Start',23) ],[ t('Count',23) ] ]).
+ 
+ta_i(2,[ [ [ 4,17 ],[ 4,12 ],[ 4,13 ],[ 4,14 ] ] ]).
+ 
+las_i(2,[ [ 17,12,13,14 ] ]).
+ 
+lac_i(2,[ [] ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+rule_i(0,datastore(1,'DS_LAST_CHANGE','')).
+rule_i(0,datastore(1,'LOCK_RETRY','10')).
+rule_i(0,datastore(1,'WAIT_RECORD','0')).
+rule_i(0,datastore(1,'ISOLATION_LEVEL','CR')).
+rule_i(0,datastore(1,'SQLSERVER_VERSION','10')).
+rule_i(0,datastore(1,'COMMENT_ON','No')).
+rule_i(0,datastore(1,'DFT_TMP_TBLSPACE','')).
+rule_i(0,datastore(1,'DFT_IDX_TBLSPACE','')).
+rule_i(0,datastore(1,'DFT_TBL_TBLSPACE','')).
+rule_i(0,datastore(1,'DCL_REF_INT_DB','Yes')).
+rule_i(0,datastore(1,'PRIMARY_KEY_TYPE','PK')).
+rule_i(0,datastore(1,'CS_SCHEMA','')).
+rule_i(0,datastore(1,'SORT_ATTRIBUTES','Yes')).
+rule_i(0,datastore(1,'JRN400','QSQJRN')).
+rule_i(0,datastore(1,'CREATE_SAVF','Yes')).
+rule_i(0,datastore(1,'PGMLIB','')).
+rule_i(0,datastore(1,'DTALIB','')).
+rule_i(0,datastore(1,'RecycleRWMin','30')).
+rule_i(0,datastore(1,'RecycleRWType','1')).
+rule_i(0,datastore(1,'RecycleRW','-1')).
+rule_i(0,datastore(1,'POOL_STARTUP','No')).
+rule_i(0,datastore(1,'POOLSIZE_RW','10')).
+rule_i(0,datastore(1,'UnlimitedRWPool','-1')).
+rule_i(0,datastore(1,'PoolRWEnabled','-1')).
+rule_i(0,datastore(1,'CS_RPCPGML','')).
+rule_i(0,datastore(1,'DS_READ_REPLICA','No')).
+rule_i(0,datastore(1,'JDBC_DATASOURCE','')).
+rule_i(0,datastore(1,'USE_JDBC_DATASOURCE','0')).
+rule_i(0,datastore(1,'DS_DBMS_ADDINFO','Timeout=120')).
+rule_i(0,datastore(1,'USER_PASSWORD','ud⁄.Ã=Í8iÃ9UÅkbn|d⁄1Ã9')).
+rule_i(0,datastore(1,'USER_ID',uW9KpGe1eVdr23RS)).
+rule_i(0,datastore(1,'TRUSTED_CONNECTION','No')).
+rule_i(0,datastore(1,'CS_CONNECT','First')).
+rule_i(0,datastore(1,'DBMS_PORT','')).
+rule_i(0,datastore(1,'CS_SERVER','trialapps3.genexus.com')).
+rule_i(0,datastore(1,'CS_DBNAME','Id1c6c5692abc303f31880b531937fa5b4')).
+rule_i(0,datastore(1,'CS_FLEDSNAME','')).
+rule_i(0,datastore(1,'CS_DRVNAME','sql server')).
+rule_i(0,datastore(1,'CS_DSNAME','')).
+rule_i(0,datastore(1,'DB_URL','')).
+rule_i(0,datastore(1,'JDBC_CUSTOM_URL','0')).
+rule_i(0,datastore(1,'JDBC_CUSTOM_DRIVER','')).
+rule_i(0,datastore(1,'JDBC_DRIVER','com.microsoft.sqlserver.jdbc.SQLServerDriver')).
+rule_i(0,datastore(1,'CONNECT_METHOD','OPSYS')).
+rule_i(0,datastore(1,'ACCESS_TECHNO','ADONET')).
+rule_i(0,datastore(1,'MAIN_DS','-1')).
+rule_i(0,datastore(1,'REORG_GEN','8')).
+rule_i(0,datastore(1,'HelpKeyword','20')).
+rule_i(0,datastore(1,'DBMS',12)).
+rule_i(0,datastore(1,'NAME','Default')).
+rule_i(0,prop(idNULLS_BEHAVIOR,idNB_Current)).
+rule_i(0,prop('FullyQualifiedName','Gx0040sd_Level_Detail_Grid1')).
+rule_i(0,prop('STD_FUNC_OBJECT','Yes')).
+rule_i(0,prop('CacheCheckForNewData','CacheCheckForNewDataEveryTime')).
+rule_i(0,prop('CacheEnabled','-1')).
+rule_i(0,prop(autoRefreshTime,'0')).
+rule_i(0,prop(dataSelectorParameters,[])).
+rule_i(0,prop(dataSelector,'')).
+rule_i(0,prop('SPC_WARNINGS_DISABLED','spc0096 spc0107 spc0142')).
+rule_i(0,prop('DeepLinkName','')).
+rule_i(0,prop(idConnectivitySupport,idInherit)).
+rule_i(0,prop('AUTO_REFRESH','VARS_CHANGE')).
+rule_i(0,prop(caption,'Empleados')).
+rule_i(0,prop('PMPTAssocTable',o(7,'Empleados'))).
+rule_i(0,prop('IsUserPrompt','0')).
+rule_i(0,prop('MasterPanel','')).
+rule_i(0,prop('IsMain','0')).
+rule_i(0,prop('ObjectVisibility','KnowledgeBase')).
+rule_i(0,prop('Folder',o(120,'Root Module'))).
+rule_i(0,prop('Description','Selection List Empleados')).
+rule_i(0,prop('Name','Gx0040sd')).
+rule_i(0,rule([ a(22,[ 'Rfr','"Refresh"','5' ]) ],[],[],[])).
+rule_i(0,maingen(41)).
+rule_i(0,prop('DPRV_WSPROTOCOL','REST')).
+rule_i(0,prop(idISWEBSERVICE,'-1')).
+rule_i(0,prop('ObjName','Gx0040sd_Level_Detail_Grid1')).
+rule_i(0,prop('IntegratedSecurityLevel','SecurityNone')).
+rule_i(0,prop('SDPanel','True')).
+rule_i(0,parm([ 'Pempleadoscodigo','Searchtext','Cempleadoscodigo','Ccargoscodigo','Start','Count','Gxid','GXM2RootCol' ],[])).
+rule_i(0,parmio([ [ 'Pempleadoscodigo',in ],[ 'Searchtext',in ],[ 'Cempleadoscodigo',in ],[ 'Ccargoscodigo',in ],[ 'Start',in ],[ 'Count',in ],[ 'Gxid',in ],[ 'GXM2RootCol',out ] ])).
+rule_i(0,prop('OutputSDT',o(26,'Gx0040sd_Level_Detail_Grid1Sdt'))).
+ 
+a_i(1,2,t,4,[],[ [],'IEMPLEADOS',[] ]).
+ 
+v_i(t,i,1,[]).
+v_i(t,o,1,17).
+v_i(t,o,1,12).
+v_i(t,o,1,13).
+v_i(t,o,1,14).
+ 
+ 
+ 
+ 
+ 
+ 
+attri_i(14,[ 'EmpleadosApellidos',char,30,0,'',0,'Empleados Apellidos','',0 ]).
+attri_i(13,[ 'EmpleadosNombres',char,30,0,'',0,'Empleados Nombres','',0 ]).
+attri_i(17,[ 'CargosCodigo',int,8,0,'ZZZZZZZ9',0,'Cargos Codigo','',0 ]).
+attri_i(12,[ 'EmpleadosCodigo',int,8,0,'ZZZZZZZ9',0,'Empleados Codigo','',0 ]).
+attri_i('GXM1Gx0040sd_Level_Detail_Grid1Sdt',[ 'GXM1Gx0040sd_Level_Detail_Grid1Sdt',o('Gx0040sd_Level_Detail_Grid1Sdt.Item'),0,0,'',0,'GXM1Gx0040sd_Level_Detail_Grid1Sdt','',18 ]).
+attri_i('GXM2RootCol',[ 'GXM2RootCol',o(objectcollection('Gx0040sd_Level_Detail_Grid1Sdt.Item')),0,0,'',0,'GXM2RootCol','',17 ]).
+attri_i('Searchtext',[ 'SearchText',svchar,1000,0,'',0,'Searchtext','',16 ]).
+attri_i('Count',[ count,int,10,0,'',0,'Count','',15 ]).
+attri_i('Start',[ start,int,10,0,'',0,'Start','',14 ]).
+attri_i('Gxid',[ gxid,int,8,0,'',0,'Gxid','',13 ]).
+attri_i('Ccargoscodigo',[ cCargosCodigo,int,8,0,'ZZZZZZZ9',0,'Cargos Codigo','',12 ]).
+attri_i('Cempleadoscodigo',[ cEmpleadosCodigo,int,8,0,'ZZZZZZZ9',0,'Empleados Codigo','',11 ]).
+attri_i('Advanced_label_template',[ 'ADVANCED_LABEL_TEMPLATE',char,20,0,'',0,'ADVANCED_LABEL_TEMPLATE','',6 ]).
+attri_i('Pempleadoscodigo',[ pEmpleadosCodigo,int,8,0,'ZZZZZZZ9',0,'Empleados Codigo','',5 ]).
+ 
+table_i(4,[ 'Empleados',[ 12,13,14,17 ],'Empleados','Empleados' ]).
+ 
+index_i(4,[ 'IEMPLEADOS',u,[ 12 ],'IEmpleados' ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+break_i(2,nvg,1,[ 12 ],[ [ 12,17,13 ],[ 14,13,12,17 ],[] ]).
+break_i(1,rpt,0,[],[ [],[],[] ]).
+ 
+b_group_i(1,1,lit,0,1,2).
+b_group_i(1,2,nvg,2,2,2).
+b_group_i(2,1,lit,0,3,6).
+b_group_i(1,3,lit,0,10,0).
+ 
+b_line_i(2,2,1,cmd,3,[ t('',121,2,0),t('ORDER',39,2,0),t(12,2,2,0) ]).
+b_line_i([ 2,5 ],2,1,cmd,2,[ t('',107,2,0),t('GXM1Gx0040sd_Level_Detail_Grid1Sdt',23,2,0),t(=,10,2,0),t([ 'Gx0040sd_Level_Detail_Grid1Sdt.Item',[ t('(',0,2,0),t(')',4,2,0) ],n ],46,2,0) ]).
+b_line_i([ 2,6 ],2,1,cmd,2,[ t('',107,2,0),t([ t('GXM2RootCol',23,2,0),t('add(',1,2,0) ],31,2,0),t('GXM1Gx0040sd_Level_Detail_Grid1Sdt',23,2,0),t(')',4,2,0) ]).
+b_line_i(6,2,1,cmd,6,[ t('',107,6,0),t([ t('GXM1Gx0040sd_Level_Detail_Grid1Sdt',23,6,0),t('Empleadoscodigo',3,6,0) ],29,6,0),t(=,10,6,0),t(12,2,6,0) ]).
+b_line_i(7,2,1,cmd,6,[ t('',107,7,0),t([ t('GXM1Gx0040sd_Level_Detail_Grid1Sdt',23,6,0),t('Empleadosnombres',3,6,0) ],29,6,0),t(=,10,6,0),t(13,2,6,0) ]).
+b_line_i(8,2,1,cmd,6,[ t('',107,8,0),t([ t('GXM1Gx0040sd_Level_Detail_Grid1Sdt',23,6,0),t('Cargoscodigo',3,6,0) ],29,6,0),t(=,10,6,0),t(17,2,6,0) ]).
+b_line_i(9,2,1,cmd,6,[ t('',128,9,0) ]).
+ 
+sf_break_i(4,2).
+ 
+ 
+ 
+ 
+ 
+page_layout_i([ 66,0,6 ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+lit_i(4,0,s(4),[ ctlname('Grid1') ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+calling_main_i(36,1).
+ 
+att_prop_i(2,12,'ExternalName','EmpleadosCodigo',d).
+att_prop_i(2,12,'ExternalNamespace','Farmacia',d).
+att_prop_i(2,12,'EmptyAsNull','Yes',d).
+att_prop_i(2,12,idBasedOn,'',d).
+att_prop_i(2,12,'AUTONUMBER','-1',v).
+att_prop_i(2,12,'AUTONUMBER_START','1',d).
+att_prop_i(2,12,'AUTONUMBER_STEP','1',d).
+att_prop_i(2,12,'AUTONUMBER_FORREPLICATION','-1',d).
+att_prop_i(2,12,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,12,'AttRegEx','',d).
+att_prop_i(2,12,'AttValidationFailedMsg','',d).
+att_prop_i(2,12,'DownloadOffline','0',d).
+att_prop_i(2,12,'VarServiceExtName','',d).
+att_prop_i(2,12,'FullName','EmpleadosCodigo',v).
+att_prop_i(2,17,'ExternalName','CargosCodigo',d).
+att_prop_i(2,17,'ExternalNamespace','Farmacia',d).
+att_prop_i(2,17,'EmptyAsNull','Yes',d).
+att_prop_i(2,17,idBasedOn,'',d).
+att_prop_i(2,17,'AUTONUMBER','-1',v).
+att_prop_i(2,17,'AUTONUMBER_START','1',d).
+att_prop_i(2,17,'AUTONUMBER_STEP','1',d).
+att_prop_i(2,17,'AUTONUMBER_FORREPLICATION','-1',d).
+att_prop_i(2,17,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,17,'AttRegEx','',d).
+att_prop_i(2,17,'AttValidationFailedMsg','',d).
+att_prop_i(2,17,'DownloadOffline','0',d).
+att_prop_i(2,17,'VarServiceExtName','',d).
+att_prop_i(2,17,'FullName','CargosCodigo',v).
+att_prop_i(2,13,'ExternalName','EmpleadosNombres',d).
+att_prop_i(2,13,'ExternalNamespace','Farmacia',d).
+att_prop_i(2,13,'EmptyAsNull','Yes',d).
+att_prop_i(2,13,idBasedOn,'',d).
+att_prop_i(2,13,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,13,'DB_NLS_SUPPORT','Yes',d).
+att_prop_i(2,13,'AttRegEx','',d).
+att_prop_i(2,13,'AttValidationFailedMsg','',d).
+att_prop_i(2,13,'DownloadOffline','0',d).
+att_prop_i(2,13,'VarServiceExtName','',d).
+att_prop_i(2,13,'FullName','EmpleadosNombres',v).
+att_prop_i(2,14,'ExternalName','EmpleadosApellidos',d).
+att_prop_i(2,14,'ExternalNamespace','Farmacia',d).
+att_prop_i(2,14,'EmptyAsNull','Yes',d).
+att_prop_i(2,14,idBasedOn,'',d).
+att_prop_i(2,14,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,14,'DB_NLS_SUPPORT','Yes',d).
+att_prop_i(2,14,'AttRegEx','',d).
+att_prop_i(2,14,'AttValidationFailedMsg','',d).
+att_prop_i(2,14,'DownloadOffline','0',d).
+att_prop_i(2,14,'VarServiceExtName','',d).
+att_prop_i(2,14,'FullName','EmpleadosApellidos',v).
+ 
+ 
+tbl_att_prop_i(2,4,12,'AllowNulls',n).
+tbl_att_prop_i(2,4,12,'AUTONUMBER',y).
+tbl_att_prop_i(2,4,13,'AllowNulls',n).
+tbl_att_prop_i(2,4,14,'AllowNulls',n).
+tbl_att_prop_i(2,4,17,'AllowNulls',n).
+ 
+var_prop_i(2,'Pempleadoscodigo',idBasedOn,'',v).
+var_prop_i(2,'Cempleadoscodigo',idBasedOn,'',v).
+var_prop_i(2,'Ccargoscodigo',idBasedOn,'',v).
+ 
+ 
+ 
+ 
+ 
+struct_dt_i([ 26,1000000,0 ],name,'Gx0040sd_Level_Detail_Grid1Sdt').
+struct_dt_i([ 26,1000000,0 ],camelname,'Gx0040sd_Level_Detail_Grid1Sdt').
+struct_dt_i([ 26,1000000,0 ],camelnameex,'Gx0040sd_Level_Detail_Grid1Sdt').
+struct_dt_i([ 26,1000000,1 ],name,'Item').
+struct_dt_i([ 26,1000000,1 ],camelname,'Item').
+struct_dt_i([ 26,1000000,1 ],camelnameex,'Item').
+struct_dt_i([ 26,1000000,0 ],collection,'True').
+struct_dt_i([ 26,1000000,0 ],datatype,[ 26,1000000,1 ]).
+struct_dt_i([ 26,1000000,0 ],'JsonCollectionSerialization',idXmlCollectionSequence).
+struct_dt_i([ 26,1000000,0 ],wwsd_sdt,'True').
+struct_dt_i([ 26,1000000,0 ],panel,[ 'Level.Detail' ]).
+struct_dt_i([ 26,1000000,0 ],key,[ 4,[ 12 ],[ 4,1,'Empleados' ] ]).
+struct_dt_i([ 26,1000000,0 ],fullname,'Gx0040sd_Level_Detail_Grid1Sdt').
+struct_dt_i([ 26,1000000,1 ],fullname,'Gx0040sd_Level_Detail_Grid1Sdt.Item').
+ 
+struct_dt_elem_i([ 26,1000000,1 ],1,name,'Empleadoscodigo').
+struct_dt_elem_i([ 26,1000000,1 ],1,camelname,'EmpleadosCodigo').
+struct_dt_elem_i([ 26,1000000,1 ],1,type,[ 4,8,0 ]).
+struct_dt_elem_i([ 26,1000000,1 ],1,length,8).
+struct_dt_elem_i([ 26,1000000,1 ],1,decimals,0).
+struct_dt_elem_i([ 26,1000000,1 ],1,sign,0).
+struct_dt_elem_i([ 26,1000000,1 ],1,collection,'False').
+struct_dt_elem_i([ 26,1000000,1 ],1,islevel,'False').
+struct_dt_elem_i([ 26,1000000,1 ],2,name,'Empleadosnombres').
+struct_dt_elem_i([ 26,1000000,1 ],2,camelname,'EmpleadosNombres').
+struct_dt_elem_i([ 26,1000000,1 ],2,type,[ 5,30,0 ]).
+struct_dt_elem_i([ 26,1000000,1 ],2,length,30).
+struct_dt_elem_i([ 26,1000000,1 ],2,decimals,0).
+struct_dt_elem_i([ 26,1000000,1 ],2,sign,0).
+struct_dt_elem_i([ 26,1000000,1 ],2,collection,'False').
+struct_dt_elem_i([ 26,1000000,1 ],2,islevel,'False').
+struct_dt_elem_i([ 26,1000000,1 ],3,name,'Cargoscodigo').
+struct_dt_elem_i([ 26,1000000,1 ],3,camelname,'CargosCodigo').
+struct_dt_elem_i([ 26,1000000,1 ],3,type,[ 4,8,0 ]).
+struct_dt_elem_i([ 26,1000000,1 ],3,length,8).
+struct_dt_elem_i([ 26,1000000,1 ],3,decimals,0).
+struct_dt_elem_i([ 26,1000000,1 ],3,sign,0).
+struct_dt_elem_i([ 26,1000000,1 ],3,collection,'False').
+struct_dt_elem_i([ 26,1000000,1 ],3,islevel,'False').
+struct_dt_elem_i([ 26,1000000,1 ],1,attributeid,'12').
+struct_dt_elem_i([ 26,1000000,1 ],2,attributeid,'13').
+struct_dt_elem_i([ 26,1000000,1 ],3,attributeid,'17').
+ 
+ 
+ 
+ 
+ 
+sub_info_i(146,'Gx0040sd_Level_Detail_Grid1',0,0,[ [ 'Searchtext','Cempleadoscodigo','Ccargoscodigo' ],[] ]).
+ 
+ 
+pgm_callprotocol_i(mnproc,0,'GX0040SD_LEVEL_DETAIL_GRID1','INTERNAL','').
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+service_i(input,[ [] ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

@@ -1,0 +1,1 @@
+<%@ServiceHost Service= "GeneXus.Programs.workwithproveedores_proveedores_list_grid1,workwithproveedores" %>

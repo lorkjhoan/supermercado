@@ -1,0 +1,7 @@
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithEmpleados_Empleados_List\bin\Release\net8.0\sdsvc_workwithempleados_empleados_list.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithEmpleados_Empleados_List\obj\Release\net8.0\sdsvc_WorkWithEmpleados_Empleados_List.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithEmpleados_Empleados_List\obj\Release\net8.0\sdsvc_WorkWithEmpleados_Empleados_List.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithEmpleados_Empleados_List\obj\Release\net8.0\sdsvc_WorkWithEmpleados_Empleados_List.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithEmpleados_Empleados_List\obj\Release\net8.0\sdsvc_workwithempleados_empleados_list.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithEmpleados_Empleados_List\obj\Release\net8.0\refint\sdsvc_workwithempleados_empleados_list.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithEmpleados_Empleados_List\obj\Release\net8.0\ref\sdsvc_workwithempleados_empleados_list.dll

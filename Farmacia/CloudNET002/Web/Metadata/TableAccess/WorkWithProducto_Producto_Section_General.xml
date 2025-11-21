@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Dependencies type="name" name="WorkWithProducto_Producto_Section_General">
+  <Table name="Producto" />
+  <Table name="CategoriaProducto" />
+  <Table name="Proveedores" />
+</Dependencies>

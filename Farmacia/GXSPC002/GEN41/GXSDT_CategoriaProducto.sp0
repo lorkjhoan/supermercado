@@ -1,0 +1,43 @@
+ 
+spec_i([ sdt,[ 0,2,0 ],'CategoriaProducto','CategoriaProducto',0,eng,'18_0_10-184260' ]).
+ 
+struct_dt_i([ 0,2,0 ],name,'CategoriaProducto').
+struct_dt_i([ 0,2,0 ],namespace,'Farmacia').
+struct_dt_i([ 0,2,0 ],significantName,'CategoriaProducto').
+struct_dt_i([ 0,2,0 ],'ObjName','CategoriaProducto').
+struct_dt_i([ 0,2,0 ],'ObjDesc','Categoria Producto').
+struct_dt_i([ 0,2,0 ],'ExternalName','CategoriaProducto').
+struct_dt_i([ 0,2,0 ],'ExternalNamespace','Farmacia').
+struct_dt_i([ 0,2,0 ],key,[ 5 ]).
+struct_dt_i([ 0,2,0 ],lvl,2).
+struct_dt_i([ 0,2,0 ],fullname,'CategoriaProducto').
+ 
+struct_dt_elem_i([ 0,2,0 ],1,name,'Categoriaproductocodigo').
+struct_dt_elem_i([ 0,2,0 ],1,camelname,'CategoriaProductoCodigo').
+struct_dt_elem_i([ 0,2,0 ],1,length,4).
+struct_dt_elem_i([ 0,2,0 ],1,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],1,sign,0).
+struct_dt_elem_i([ 0,2,0 ],1,type,[ 4,4,0 ]).
+struct_dt_elem_i([ 0,2,0 ],1,pic,'ZZZ9').
+struct_dt_elem_i([ 0,2,0 ],1,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],1,attributeid,'5').
+struct_dt_elem_i([ 0,2,0 ],1,'ExternalName','CategoriaProductoCodigo').
+struct_dt_elem_i([ 0,2,0 ],1,'ExternalNamespace','Farmacia').
+struct_dt_elem_i([ 0,2,0 ],2,name,'Categoriaproductonombre').
+struct_dt_elem_i([ 0,2,0 ],2,camelname,'CategoriaProductoNombre').
+struct_dt_elem_i([ 0,2,0 ],2,length,50).
+struct_dt_elem_i([ 0,2,0 ],2,decimals,0).
+struct_dt_elem_i([ 0,2,0 ],2,type,[ 5,50,0 ]).
+struct_dt_elem_i([ 0,2,0 ],2,pic,'').
+struct_dt_elem_i([ 0,2,0 ],2,collection,'False').
+struct_dt_elem_i([ 0,2,0 ],2,attributeid,'6').
+struct_dt_elem_i([ 0,2,0 ],2,'ExternalName','CategoriaProductoNombre').
+struct_dt_elem_i([ 0,2,0 ],2,'ExternalNamespace','Farmacia').
+ 
+ 
+ 
+ 
+ 
+ 
+module_info_i('GeneXus\Common','CSHARP_NAME_SPACE','GeneXus.Core').
+module_info_i('GeneXus\Common','AssemblyName','GeneXus.dll').

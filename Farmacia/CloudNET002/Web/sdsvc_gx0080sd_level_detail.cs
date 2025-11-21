@@ -1,0 +1,204 @@
+using System;
+using System.Collections;
+using GeneXus.Utils;
+using GeneXus.Resources;
+using GeneXus.Application;
+using GeneXus.Metadata;
+using GeneXus.Cryptography;
+using System.Data;
+using GeneXus.Data;
+using GeneXus.Data.ADO;
+using GeneXus.Data.NTier;
+using GeneXus.Data.NTier.ADO;
+using GeneXus.Http;
+using GeneXus.Procedure;
+using GeneXus.XML;
+using GeneXus.Search;
+using GeneXus.Encryption;
+using GeneXus.Http.Client;
+using System.Xml.Serialization;
+using System.Runtime.Serialization;
+namespace GeneXus.Programs {
+   public class sdsvc_gx0080sd_level_detail : GXProcedure
+   {
+      public sdsvc_gx0080sd_level_detail( )
+      {
+         context = new GxContext(  );
+         DataStoreUtil.LoadDataStores( context);
+         dsDefault = context.GetDataStore("Default");
+         IsMain = true;
+      }
+
+      public sdsvc_gx0080sd_level_detail( IGxContext context )
+      {
+         this.context = context;
+         IsMain = false;
+         dsDefault = context.GetDataStore("Default");
+      }
+
+      public void execute( )
+      {
+         ExecuteImpl();
+      }
+
+      protected override void ExecutePrivate( )
+      {
+         /* GeneXus formulas */
+         /* Output device settings */
+         cleanup();
+      }
+
+      protected void S111( )
+      {
+         /* AfterFilterClientesDocumento Routine */
+         returnInSub = false;
+         /* Using cursor SDSVC_GX002 */
+         pr_default.execute(0, new Object[] {AV1Pmpt_clientesdocumento});
+         while ( (pr_default.getStatus(0) != 101) )
+         {
+            A18ClientesDocumento = SDSVC_GX002_A18ClientesDocumento[0];
+            A19ClientesNombres = SDSVC_GX002_A19ClientesNombres[0];
+            AV2Pmpt_clientesnombres = A19ClientesNombres;
+            /* Exiting from a For First loop. */
+            if (true) break;
+         }
+         pr_default.close(0);
+      }
+
+      protected void S121( )
+      {
+         /* AfterFilterEmpleadosCodigo Routine */
+         returnInSub = false;
+         /* Using cursor SDSVC_GX003 */
+         pr_default.execute(1, new Object[] {AV3Pmpt_empleadoscodigo});
+         while ( (pr_default.getStatus(1) != 101) )
+         {
+            A12EmpleadosCodigo = SDSVC_GX003_A12EmpleadosCodigo[0];
+            A13EmpleadosNombres = SDSVC_GX003_A13EmpleadosNombres[0];
+            AV4Pmpt_empleadosnombres = A13EmpleadosNombres;
+            /* Exiting from a For First loop. */
+            if (true) break;
+         }
+         pr_default.close(1);
+      }
+
+      public GxUnknownObjectCollection AfterFilterClientesDocumento( int A18ClientesDocumento )
+      {
+         initialize();
+         AV1Pmpt_clientesdocumento = A18ClientesDocumento;
+         /* Execute user subroutine: AfterFilterClientesDocumento */
+         S111 ();
+         GxUnknownObjectCollection gxjsonarray = new GxUnknownObjectCollection();
+         gxjsonarray.Add(StringUtil.RTrim( AV2Pmpt_clientesnombres));
+         /* End function AfterFilterClientesDocumento */
+         return gxjsonarray ;
+      }
+
+      public GxUnknownObjectCollection AfterFilterEmpleadosCodigo( int A12EmpleadosCodigo )
+      {
+         initialize();
+         AV3Pmpt_empleadoscodigo = A12EmpleadosCodigo;
+         /* Execute user subroutine: AfterFilterEmpleadosCodigo */
+         S121 ();
+         GxUnknownObjectCollection gxjsonarray = new GxUnknownObjectCollection();
+         gxjsonarray.Add(StringUtil.RTrim( AV4Pmpt_empleadosnombres));
+         /* End function AfterFilterEmpleadosCodigo */
+         return gxjsonarray ;
+      }
+
+      public override void cleanup( )
+      {
+         CloseCursors();
+      }
+
+      public override void initialize( )
+      {
+         SDSVC_GX002_A18ClientesDocumento = new int[1] ;
+         SDSVC_GX002_A19ClientesNombres = new string[] {""} ;
+         A19ClientesNombres = "";
+         AV2Pmpt_clientesnombres = "";
+         SDSVC_GX003_A12EmpleadosCodigo = new int[1] ;
+         SDSVC_GX003_A13EmpleadosNombres = new string[] {""} ;
+         A13EmpleadosNombres = "";
+         AV4Pmpt_empleadosnombres = "";
+         pr_default = new DataStoreProvider(context, new GeneXus.Programs.sdsvc_gx0080sd_level_detail__default(),
+            new Object[][] {
+                new Object[] {
+               SDSVC_GX002_A18ClientesDocumento, SDSVC_GX002_A19ClientesNombres
+               }
+               , new Object[] {
+               SDSVC_GX003_A12EmpleadosCodigo, SDSVC_GX003_A13EmpleadosNombres
+               }
+            }
+         );
+         /* GeneXus formulas. */
+      }
+
+      protected int AV1Pmpt_clientesdocumento ;
+      protected int A18ClientesDocumento ;
+      protected int AV3Pmpt_empleadoscodigo ;
+      protected int A12EmpleadosCodigo ;
+      protected string A19ClientesNombres ;
+      protected string AV2Pmpt_clientesnombres ;
+      protected string A13EmpleadosNombres ;
+      protected string AV4Pmpt_empleadosnombres ;
+      protected bool returnInSub ;
+      protected IGxDataStore dsDefault ;
+      protected IDataStoreProvider pr_default ;
+      protected int[] SDSVC_GX002_A18ClientesDocumento ;
+      protected string[] SDSVC_GX002_A19ClientesNombres ;
+      protected int[] SDSVC_GX003_A12EmpleadosCodigo ;
+      protected string[] SDSVC_GX003_A13EmpleadosNombres ;
+   }
+
+   public class sdsvc_gx0080sd_level_detail__default : DataStoreHelperBase, IDataStoreHelper
+   {
+      public ICursor[] getCursors( )
+      {
+         cursorDefinitions();
+         return new Cursor[] {
+          new ForEachCursor(def[0])
+         ,new ForEachCursor(def[1])
+       };
+    }
+
+    private static CursorDef[] def;
+    private void cursorDefinitions( )
+    {
+       if ( def == null )
+       {
+          Object[] prmSDSVC_GX002;
+          prmSDSVC_GX002 = new Object[] {
+          new ParDef("@AV1Pmpt_clientesdocumento",GXType.Int32,8,0)
+          };
+          Object[] prmSDSVC_GX003;
+          prmSDSVC_GX003 = new Object[] {
+          new ParDef("@AV3Pmpt_empleadoscodigo",GXType.Int32,8,0)
+          };
+          def= new CursorDef[] {
+              new CursorDef("SDSVC_GX002", "SELECT [ClientesDocumento], [ClientesNombres] FROM [Clientes] WHERE [ClientesDocumento] = @AV1Pmpt_clientesdocumento ORDER BY [ClientesDocumento] ",false, GxErrorMask.GX_NOMASK | GxErrorMask.GX_MASKLOOPLOCK, false, this,prmSDSVC_GX002,1, GxCacheFrequency.OFF ,false,true )
+             ,new CursorDef("SDSVC_GX003", "SELECT [EmpleadosCodigo], [EmpleadosNombres] FROM [Empleados] WHERE [EmpleadosCodigo] = @AV3Pmpt_empleadoscodigo ORDER BY [EmpleadosCodigo] ",false, GxErrorMask.GX_NOMASK | GxErrorMask.GX_MASKLOOPLOCK, false, this,prmSDSVC_GX003,1, GxCacheFrequency.OFF ,false,true )
+          };
+       }
+    }
+
+    public void getResults( int cursor ,
+                            IFieldGetter rslt ,
+                            Object[] buf )
+    {
+       switch ( cursor )
+       {
+             case 0 :
+                ((int[]) buf[0])[0] = rslt.getInt(1);
+                ((string[]) buf[1])[0] = rslt.getString(2, 30);
+                return;
+             case 1 :
+                ((int[]) buf[0])[0] = rslt.getInt(1);
+                ((string[]) buf[1])[0] = rslt.getString(2, 30);
+                return;
+       }
+    }
+
+ }
+
+}

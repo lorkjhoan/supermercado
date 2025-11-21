@@ -1,0 +1,76 @@
+
+<SdtSpec>
+<mainid>[ 26,1000000,0 ]</mainid>
+<Level>
+<id>[ 26,1000000,0 ]</id>
+<name>WorkWithClientes_Clientes_Section_GeneralSdt</name>
+<camelname>WorkWithClientes_Clientes_Section_GeneralSdt</camelname>
+<camelnameex>WorkWithClientes_Clientes_Section_GeneralSdt</camelnameex>
+<collection>False</collection>
+<wwsd_sdt>True</wwsd_sdt>
+<panel>[ 'Clientes.Section.General' ]</panel>
+<key>[ 6,[ 18 ],[ 3,1,'Clientes' ] ]</key>
+<modified>yes</modified>
+<fullname>WorkWithClientes_Clientes_Section_GeneralSdt</fullname>
+<members>
+<member>
+<name>Clientesdocumento</name>
+<camelname>ClientesDocumento</camelname>
+<type>[ 4,8,0 ]</type>
+<length>8</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>18</attributeid></member>
+<member>
+<name>Clientesnombres</name>
+<camelname>ClientesNombres</camelname>
+<type>[ 5,30,0 ]</type>
+<length>30</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>19</attributeid></member>
+<member>
+<name>Clientesapellidos</name>
+<camelname>ClientesApellidos</camelname>
+<type>[ 5,30,0 ]</type>
+<length>30</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>20</attributeid></member>
+<member>
+<name>Clientescorreo</name>
+<camelname>ClientesCorreo</camelname>
+<type>[ 5,30,0 ]</type>
+<length>30</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>21</attributeid></member>
+<member>
+<name>Clientestelefono</name>
+<camelname>ClientesTelefono</camelname>
+<type>[ 5,30,0 ]</type>
+<length>30</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>22</attributeid></member></members></Level>
+<Prompts></Prompts>
+<TableAccess>
+<Table>
+<Id>6</Id>
+<Name>Clientes</Name>
+<Read>y</Read>
+<Insert>n</Insert>
+<Update>n</Update>
+<Delete>n</Delete>
+<IsBase>y</IsBase></Table></TableAccess>
+<XRef></XRef></SdtSpec>

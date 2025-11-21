@@ -1,0 +1,242 @@
+[
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_clientes.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\clientes"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_messages_eng_txt.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\messages_eng_txt"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_genexusunanimo_unanimo_genexusunanimo_arrow_desc_svg.svg.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\genexusunanimo_unanimo_genexusunanimo_arrow_desc_svg.svg"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_workwithdetallefactura_ww.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\workwithdetallefactura_ww"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_workwithcategoriaproducto_ww.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\workwithcategoriaproducto_ww"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_appid.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\appid"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_proveedores.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\proveedores"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_genexusunanimo_unanimo_genexusunanimo_dot_purple_svg.svg.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\genexusunanimo_unanimo_genexusunanimo_dot_purple_svg.svg"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_workwithclientes_ww.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\workwithclientes_ww"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_gx0010sd_panel.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\gx0010sd_panel"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_gx0080sd_panel.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\gx0080sd_panel"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_genexusunanimo_unanimomobile_theme.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\genexusunanimo_unanimomobile_theme"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_menufarmacia_gxapp.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\menufarmacia_gxapp"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_menufarmacia_properties.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\menufarmacia_properties"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_languages.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\languages"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_genexusunanimo_unanimo_color_scheme_light_genexusunanimo_search_svg.svg.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\genexusunanimo_unanimo_color_scheme_light_genexusunanimo_search_svg.svg"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_genexusunanimo_unanimo_color_scheme_dark_genexusunanimo_search_svg.svg.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\genexusunanimo_unanimo_color_scheme_dark_genexusunanimo_search_svg.svg"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_images_txt.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\images_txt"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_menufarmacia_settings.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\menufarmacia_settings"
+    },
+    {
+        "merged": "com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:/raw_workwithdetallefactura_ww.flat",
+        "source": "com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:/raw/workwithdetallefactura_ww"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_english_language.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\english_language"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_genexusunanimo_unanimo_color_scheme_dark_genexusunanimo_plus_light_svg.svg.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\genexusunanimo_unanimo_color_scheme_dark_genexusunanimo_plus_light_svg.svg"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_settings.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\settings"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_menufarmacia_android.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\menufarmacia_android"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_detallefactura.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\detallefactura"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_empleados.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\empleados"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_themes.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\themes"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_genexusunanimo_unanimo_genexusunanimo_dot_yellow_svg.svg.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\genexusunanimo_unanimo_genexusunanimo_dot_yellow_svg.svg"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_images_english_genexusunanimo_unanimomobile.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\images_english_genexusunanimo_unanimomobile"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_genexusunanimo_unanimo_color_scheme_dark_genexusunanimo_minus_light_svg.svg.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\genexusunanimo_unanimo_color_scheme_dark_genexusunanimo_minus_light_svg.svg"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_menufarmacia_menu.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\menufarmacia_menu"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_facturas.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\facturas"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\xml_network_security_config.xml.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_cargos.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\cargos"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_workwithempleados_ww.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\workwithempleados_ww"
+    },
+    {
+        "merged": "com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:/raw_gxversion.flat",
+        "source": "com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:/raw/gxversion"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_domains.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\domains"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_gxversion.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\gxversion"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_genexusunanimo_unanimo_genexusunanimo_dot_red_svg.svg.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\genexusunanimo_unanimo_genexusunanimo_dot_red_svg.svg"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_workwithproveedores_ww.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\workwithproveedores_ww"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_workwithproducto_ww.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\workwithproducto_ww"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_workwithcargos_ww.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\workwithcargos_ww"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_genexusunanimo_unanimo_genexusunanimo_minus_light_svg.svg.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\genexusunanimo_unanimo_genexusunanimo_minus_light_svg.svg"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_gx0020sd_panel.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\gx0020sd_panel"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_gx0070sd_panel.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\gx0070sd_panel"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_producto.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\producto"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_workwithfacturas_ww.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\workwithfacturas_ww"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\xml_searchable.xml.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\xml\\searchable.xml"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_genexusunanimo_unanimo_genexusunanimo_arrow_asc_svg.svg.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\genexusunanimo_unanimo_genexusunanimo_arrow_asc_svg.svg"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_genexusunanimo_unanimo_genexusunanimo_dot_gray_svg.svg.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\genexusunanimo_unanimo_genexusunanimo_dot_gray_svg.svg"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_gx0040sd_panel.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\gx0040sd_panel"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_gximages.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\gximages"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_gx0050sd_panel.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\gx0050sd_panel"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_images_english_genexusunanimo_unanimo.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\images_english_genexusunanimo_unanimo"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_categoriaproducto.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\categoriaproducto"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_gx0060sd_panel.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\gx0060sd_panel"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_genexusunanimo_unanimo_genexusunanimo_plus_light_svg.svg.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\genexusunanimo_unanimo_genexusunanimo_plus_light_svg.svg"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\xml_locales_config.xml.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\xml\\locales_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_genexusunanimo_unanimo_theme.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\genexusunanimo_unanimo_theme"
+    },
+    {
+        "merged": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-merged_res-44:\\raw_genexusunanimo_unanimo_genexusunanimo_dot_green_svg.svg.flat",
+        "source": "C:\\Users\\ADMIN\\.gradle\\daemon\\8.2\\com.genexus.farmacia.menufarmacia.MenuFarmacia-main-46:\\raw\\genexusunanimo_unanimo_genexusunanimo_dot_green_svg.svg"
+    }
+]

@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Dependencies type="name" name="WorkWithFacturas_Facturas_Section_General">
+  <Table name="Empleados" />
+  <Table name="Clientes" />
+  <Table name="Facturas" />
+</Dependencies>

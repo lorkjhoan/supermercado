@@ -1,0 +1,241 @@
+spec_i([ sdsvc,0,sdsvc_Gx0040sd_Level_Detail,sdsvc_Gx0040sd_Level_Detail,[],eng,'18_0_10-184260' ]).
+ 
+struct_i(2,1,[],[]).
+ 
+level_i(2,[ 5,[ [ 5,many ] ],[],[],[ [ [ 5 ],[ 17,16 ] ] ],[ [ [ 5 ],[] ] ],[ 17 ],'ICARGOS',[ 5,[ [ [],'Pmpt_cargoscodigo',17 ] ] ],[] ]).
+ 
+tw_i(2,[]).
+ 
+lwi_i(2,[ [] ]).
+ 
+ 
+ 
+ 
+ta_i(2,[ [ [ 5,17 ],[ 5,16 ] ] ]).
+ 
+las_i(2,[ [ 17,16 ] ]).
+ 
+lac_i(2,[ [] ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+rule_i(0,maingen(41)).
+rule_i(0,datastore(1,'DS_LAST_CHANGE','')).
+rule_i(0,datastore(1,'LOCK_RETRY','10')).
+rule_i(0,datastore(1,'WAIT_RECORD','0')).
+rule_i(0,datastore(1,'ISOLATION_LEVEL','CR')).
+rule_i(0,datastore(1,'SQLSERVER_VERSION','10')).
+rule_i(0,datastore(1,'COMMENT_ON','No')).
+rule_i(0,datastore(1,'DFT_TMP_TBLSPACE','')).
+rule_i(0,datastore(1,'DFT_IDX_TBLSPACE','')).
+rule_i(0,datastore(1,'DFT_TBL_TBLSPACE','')).
+rule_i(0,datastore(1,'DCL_REF_INT_DB','Yes')).
+rule_i(0,datastore(1,'PRIMARY_KEY_TYPE','PK')).
+rule_i(0,datastore(1,'CS_SCHEMA','')).
+rule_i(0,datastore(1,'SORT_ATTRIBUTES','Yes')).
+rule_i(0,datastore(1,'JRN400','QSQJRN')).
+rule_i(0,datastore(1,'CREATE_SAVF','Yes')).
+rule_i(0,datastore(1,'PGMLIB','')).
+rule_i(0,datastore(1,'DTALIB','')).
+rule_i(0,datastore(1,'RecycleRWMin','30')).
+rule_i(0,datastore(1,'RecycleRWType','1')).
+rule_i(0,datastore(1,'RecycleRW','-1')).
+rule_i(0,datastore(1,'POOL_STARTUP','No')).
+rule_i(0,datastore(1,'POOLSIZE_RW','10')).
+rule_i(0,datastore(1,'UnlimitedRWPool','-1')).
+rule_i(0,datastore(1,'PoolRWEnabled','-1')).
+rule_i(0,datastore(1,'CS_RPCPGML','')).
+rule_i(0,datastore(1,'DS_READ_REPLICA','No')).
+rule_i(0,datastore(1,'JDBC_DATASOURCE','')).
+rule_i(0,datastore(1,'USE_JDBC_DATASOURCE','0')).
+rule_i(0,datastore(1,'DS_DBMS_ADDINFO','Timeout=120')).
+rule_i(0,datastore(1,'USER_PASSWORD','ud⁄.Ã=Í8iÃ9UÅkbn|d⁄1Ã9')).
+rule_i(0,datastore(1,'USER_ID',uW9KpGe1eVdr23RS)).
+rule_i(0,datastore(1,'TRUSTED_CONNECTION','No')).
+rule_i(0,datastore(1,'CS_CONNECT','First')).
+rule_i(0,datastore(1,'DBMS_PORT','')).
+rule_i(0,datastore(1,'CS_SERVER','trialapps3.genexus.com')).
+rule_i(0,datastore(1,'CS_DBNAME','Id1c6c5692abc303f31880b531937fa5b4')).
+rule_i(0,datastore(1,'CS_FLEDSNAME','')).
+rule_i(0,datastore(1,'CS_DRVNAME','sql server')).
+rule_i(0,datastore(1,'CS_DSNAME','')).
+rule_i(0,datastore(1,'DB_URL','')).
+rule_i(0,datastore(1,'JDBC_CUSTOM_URL','0')).
+rule_i(0,datastore(1,'JDBC_CUSTOM_DRIVER','')).
+rule_i(0,datastore(1,'JDBC_DRIVER','com.microsoft.sqlserver.jdbc.SQLServerDriver')).
+rule_i(0,datastore(1,'CONNECT_METHOD','OPSYS')).
+rule_i(0,datastore(1,'ACCESS_TECHNO','ADONET')).
+rule_i(0,datastore(1,'MAIN_DS','-1')).
+rule_i(0,datastore(1,'REORG_GEN','8')).
+rule_i(0,datastore(1,'HelpKeyword','20')).
+rule_i(0,datastore(1,'DBMS',12)).
+rule_i(0,datastore(1,'NAME','Default')).
+rule_i(0,parm([],[])).
+rule_i(0,parmio([])).
+rule_i(0,prop('IntegratedSecurityLevel','SecurityNone')).
+ 
+a_i(1,2,t,5,[],[ [ [ [],'Pmpt_cargoscodigo',17 ] ],'ICARGOS',[] ]).
+ 
+v_i(t,i,1,'Pmpt_cargoscodigo').
+v_i(t,o,1,17).
+v_i(t,o,1,16).
+ 
+ 
+ 
+ 
+ 
+ 
+attri_i('Pmpt_cargoscargo',[ 'Pmpt_cargoscargo',char,30,0,'',0,'Pmpt_cargoscargo','',2 ]).
+attri_i('Pmpt_cargoscodigo',[ 'Pmpt_cargoscodigo',int,8,0,'',0,'Pmpt_cargoscodigo','',1 ]).
+attri_i(16,[ 'CargosCargo',char,30,0,'',0,'Cargos Cargo','',0 ]).
+attri_i(17,[ 'CargosCodigo',int,8,0,'ZZZZZZZ9',0,'Cargos Codigo','',0 ]).
+ 
+table_i(5,[ 'Cargos',[ 17,16 ],'Cargos','Cargos' ]).
+ 
+index_i(5,[ 'ICARGOS',u,[ 17 ],'ICargos' ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+start_i(2,0,0,[ [ [ 17,23,'Pmpt_cargoscodigo',= ] ],one ]).
+ 
+end_i(2,0,0,[ [ [ t(17,2),t(=,10),t('Pmpt_cargoscodigo',23) ] ] ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+break_i(2,nvg,1,[],[ [ 16 ],[ 17 ],[] ]).
+break_i(1,rpt,0,[],[ [],[],[] ]).
+ 
+b_group_i(1,1,lit,0,1,1).
+b_group_i(1,2,lit,0,2,1).
+b_group_i(1,3,nvg,2,2,2).
+b_group_i(2,1,lit,0,3,3).
+b_group_i(1,4,lit,0,6,0).
+ 
+b_line_i(1,1,1,cmd,1,[ t('',143,1,0),t('AfterFilterCargosCodigo',3,1,0) ]).
+b_line_i(2,2,1,cmd,3,[ t('',121,2,0) ]).
+b_line_i(4,2,1,cmd,3,[ t('',107,4,0),t('Pmpt_cargoscargo',23,3,0),t(=,10,3,0),t(16,2,3,0) ]).
+b_line_i(5,2,1,cmd,3,[ t('',128,5,0) ]).
+b_line_i(6,1,4,cmd,5,[ t('',144,6,0) ]).
+ 
+ 
+ 
+ 
+ 
+ 
+page_layout_i([ 66,0,6 ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+calling_main_i(36,1).
+ 
+att_prop_i(2,17,'ExternalName','CargosCodigo',d).
+att_prop_i(2,17,'ExternalNamespace','Farmacia',d).
+att_prop_i(2,17,'EmptyAsNull','Yes',d).
+att_prop_i(2,17,idBasedOn,'',d).
+att_prop_i(2,17,'AUTONUMBER','-1',v).
+att_prop_i(2,17,'AUTONUMBER_START','1',d).
+att_prop_i(2,17,'AUTONUMBER_STEP','1',d).
+att_prop_i(2,17,'AUTONUMBER_FORREPLICATION','-1',d).
+att_prop_i(2,17,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,17,'AttRegEx','',d).
+att_prop_i(2,17,'AttValidationFailedMsg','',d).
+att_prop_i(2,17,'DownloadOffline','0',d).
+att_prop_i(2,17,'VarServiceExtName','',d).
+att_prop_i(2,17,'FullName','CargosCodigo',v).
+att_prop_i(2,16,'ExternalName','CargosCargo',d).
+att_prop_i(2,16,'ExternalNamespace','Farmacia',d).
+att_prop_i(2,16,'EmptyAsNull','Yes',d).
+att_prop_i(2,16,idBasedOn,'',d).
+att_prop_i(2,16,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,16,'DB_NLS_SUPPORT','Yes',d).
+att_prop_i(2,16,'AttRegEx','',d).
+att_prop_i(2,16,'AttValidationFailedMsg','',d).
+att_prop_i(2,16,'DownloadOffline','0',d).
+att_prop_i(2,16,'VarServiceExtName','',d).
+att_prop_i(2,16,'FullName','CargosCargo',v).
+ 
+tbl_prop_i(2,5,'DirSubor',[ [ 4,[ 17 ] ] ],v).
+ 
+tbl_att_prop_i(2,5,17,'AllowNulls',n).
+tbl_att_prop_i(2,5,17,'AUTONUMBER',y).
+tbl_att_prop_i(2,5,16,'AllowNulls',n).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+pgm_callprotocol_i(sdsvc,0,'SDSVC_GX0040SD_LEVEL_DETAIL','INTERNAL','').
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+service_i(after_prompt,[ 'AfterFilterCargosCodigo',[ [ t('Pmpt_cargoscodigo',23),t(17,2) ] ],[ t('Pmpt_cargoscargo',23) ] ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

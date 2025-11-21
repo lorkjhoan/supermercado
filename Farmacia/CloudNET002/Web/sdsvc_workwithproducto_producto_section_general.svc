@@ -1,0 +1,1 @@
+<%@ServiceHost Service= "GeneXus.Programs.sdsvc_workwithproducto_producto_section_general,sdsvc_workwithproducto_producto_section_general" %>

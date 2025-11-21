@@ -1,0 +1,1 @@
+<%@ServiceHost Service= "GeneXus.Programs.workwithproducto_producto_section_detallefactura_grid1,workwithproducto" %>

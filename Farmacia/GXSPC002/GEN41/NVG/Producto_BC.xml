@@ -1,0 +1,200 @@
+
+<ObjectSpec>
+<SpecVersion>18_0_10-184260</SpecVersion>
+<Object>
+<ObjClsGuid>1db606f2-af09-4cf9-a3b5-b481519d28f6</ObjClsGuid>
+<ObjCls>0</ObjCls>
+<ObjId>1</ObjId>
+<ObjName>Producto_BC</ObjName>
+<ObjDesc>Producto</ObjDesc>
+<ObjPgmName>Producto_BC</ObjPgmName>
+<ObjClsName>Transaction</ObjClsName></Object>
+<Result>nogenreq</Result>
+<Warnings></Warnings>
+<Errors></Errors>
+<Generator>
+<GenId>41</GenId>
+<GenName>Default (.NET)</GenName></Generator>
+<FormClass>HTML</FormClass>
+<Parameters></Parameters>
+<Levels>
+<Level>
+<LevelType>Trn</LevelType>
+<LevelNumber>1</LevelNumber>
+<BaseTable>
+<Table>
+<TableId>1</TableId>
+<TableName>Producto</TableName>
+<Description>Producto</Description></Table></BaseTable>
+<NavigationTree>
+<Table>
+<TableId>1</TableId>
+<TableName>Producto</TableName>
+<Description>Producto</Description>
+<Updated>Yes</Updated>
+<RecordsToRead>many</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>1</AttriId>
+<AttriName>ProductoCodigo</AttriName>
+<Description>Producto Codigo</Description></Attribute></KeyAttributes>
+<Tables>
+<Table>
+<TableId>2</TableId>
+<TableName>CategoriaProducto</TableName>
+<Description>Categoria Producto</Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>5</AttriId>
+<AttriName>CategoriaProductoCodigo</AttriName>
+<Description>Categoria Producto Codigo</Description></Attribute></KeyAttributes>
+<Tables></Tables></Table>
+<Table>
+<TableId>7</TableId>
+<TableName>Proveedores</TableName>
+<Description>Proveedores</Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>23</AttriId>
+<AttriName>ProveedoresCodigo</AttriName>
+<Description>Proveedores Codigo</Description></Attribute></KeyAttributes>
+<Tables></Tables></Table></Tables></Table></NavigationTree>
+<Formulas>
+<VerticalFormulas></VerticalFormulas>
+<AggSelFormulas></AggSelFormulas></Formulas>
+<DynamicLoads></DynamicLoads>
+<Rules>
+<ActionType>BusinessRule</ActionType>
+<CALL>
+<Object>
+<ObjClsGuid>84a12160-f59b-4ad7-a683-ea4481ac23e9</ObjClsGuid>
+<ObjCls>1</ObjCls>
+<ObjId>16</ObjId>
+<ObjName>ExisteProductoCodigoBarras</ObjName>
+<ObjPgmName>ExisteProductoCodigoBarras</ObjPgmName>
+<ObjClsName>Procedure</ObjClsName></Object>
+<Expression>
+<Attribute>
+<AttriId>28</AttriId>
+<AttriName>ProductoCodigoBarras</AttriName>
+<Description>Producto Codigo Barras</Description></Attribute>
+<Token>,</Token>
+<Sp></Sp>
+<Attribute>
+<AttriId>1</AttriId>
+<AttriName>ProductoCodigo</AttriName>
+<Description>Producto Codigo</Description></Attribute>
+<Token>,</Token>
+<Sp></Sp>
+<Variable>
+<VarId>Existeproducto</VarId>
+<VarName>&amp;ExisteProducto</VarName></Variable></Expression>
+<IF></IF></CALL></Rules>
+<AfterAttributeRules></AfterAttributeRules>
+<AfterConfirmRules></AfterConfirmRules>
+<TablesToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>1</TableId>
+<TableName>Producto</TableName>
+<Description>Producto</Description></Table>
+<TableAction>insert</TableAction>
+<AttrisToUpdate>
+<Attribute>
+<AttriId>2</AttriId>
+<AttriName>productoNombre</AttriName>
+<Description>producto Nombre</Description></Attribute>
+<Attribute>
+<AttriId>28</AttriId>
+<AttriName>ProductoCodigoBarras</AttriName>
+<Description>Producto Codigo Barras</Description></Attribute>
+<Attribute>
+<AttriId>3</AttriId>
+<AttriName>ProductoPrecio</AttriName>
+<Description>Producto Precio</Description></Attribute>
+<Attribute>
+<AttriId>4</AttriId>
+<AttriName>ProductoCantidad</AttriName>
+<Description>Producto Cantidad</Description></Attribute>
+<Attribute>
+<AttriId>34</AttriId>
+<AttriName>ProductoImagen</AttriName>
+<Description>Producto Imagen</Description></Attribute>
+<Attribute>
+<AttriId>40000</AttriId>
+<AttriName>ProductoImagen.Uri  </AttriName>
+<Description></Description></Attribute>
+<Attribute>
+<AttriId>5</AttriId>
+<AttriName>CategoriaProductoCodigo</AttriName>
+<Description>Categoria Producto Codigo</Description></Attribute>
+<Attribute>
+<AttriId>23</AttriId>
+<AttriName>ProveedoresCodigo</AttriName>
+<Description>Proveedores Codigo</Description></Attribute></AttrisToUpdate></TableToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>1</TableId>
+<TableName>Producto</TableName>
+<Description>Producto</Description></Table>
+<TableAction>update</TableAction>
+<AttrisToUpdate>
+<Attribute>
+<AttriId>2</AttriId>
+<AttriName>productoNombre</AttriName>
+<Description>producto Nombre</Description></Attribute>
+<Attribute>
+<AttriId>28</AttriId>
+<AttriName>ProductoCodigoBarras</AttriName>
+<Description>Producto Codigo Barras</Description></Attribute>
+<Attribute>
+<AttriId>3</AttriId>
+<AttriName>ProductoPrecio</AttriName>
+<Description>Producto Precio</Description></Attribute>
+<Attribute>
+<AttriId>4</AttriId>
+<AttriName>ProductoCantidad</AttriName>
+<Description>Producto Cantidad</Description></Attribute>
+<Attribute>
+<AttriId>34</AttriId>
+<AttriName>ProductoImagen</AttriName>
+<Description>Producto Imagen</Description></Attribute>
+<Attribute>
+<AttriId>40000</AttriId>
+<AttriName>ProductoImagen.Uri  </AttriName>
+<Description></Description></Attribute>
+<Attribute>
+<AttriId>5</AttriId>
+<AttriName>CategoriaProductoCodigo</AttriName>
+<Description>Categoria Producto Codigo</Description></Attribute>
+<Attribute>
+<AttriId>23</AttriId>
+<AttriName>ProveedoresCodigo</AttriName>
+<Description>Proveedores Codigo</Description></Attribute></AttrisToUpdate></TableToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>1</TableId>
+<TableName>Producto</TableName>
+<Description>Producto</Description></Table>
+<TableAction>delete</TableAction>
+<AttrisToUpdate></AttrisToUpdate></TableToUpdate></TablesToUpdate>
+<AfterInsertRules></AfterInsertRules>
+<AfterUpdateRules></AfterUpdateRules>
+<AfterDeleteRules></AfterDeleteRules>
+<TablesToControlOnDelete>
+<Table>
+<TableId>9</TableId>
+<TableName>DetalleFactura</TableName>
+<Description>Detalle Factura</Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>1</AttriId>
+<AttriName>ProductoCodigo</AttriName>
+<Description>Producto Codigo</Description></Attribute></KeyAttributes></Table></TablesToControlOnDelete>
+<Levels></Levels>
+<AfterTrnRules></AfterTrnRules>
+<AfterLevelRules></AfterLevelRules></Level></Levels>
+<Suggests></Suggests></ObjectSpec>

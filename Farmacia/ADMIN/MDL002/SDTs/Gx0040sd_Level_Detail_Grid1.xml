@@ -1,0 +1,95 @@
+
+<SdtSpec>
+<mainid>[ 26,1000000,0 ]</mainid>
+<Level>
+<id>[ 26,1000000,0 ]</id>
+<name>Gx0040sd_Level_Detail_Grid1Sdt</name>
+<camelname>Gx0040sd_Level_Detail_Grid1Sdt</camelname>
+<camelnameex>Gx0040sd_Level_Detail_Grid1Sdt</camelnameex>
+<collection>True</collection>
+<datatype>[ 26,1000000,1 ]</datatype>
+<JsonCollectionSerialization>idXmlCollectionSequence</JsonCollectionSerialization>
+<wwsd_sdt>True</wwsd_sdt>
+<panel>[ 'Level.Detail' ]</panel>
+<key>[ 4,[ 12 ],[ 4,1,'Empleados' ] ]</key>
+<modified>yes</modified>
+<fullname>Gx0040sd_Level_Detail_Grid1Sdt</fullname></Level>
+<Level>
+<id>[ 26,1000000,1 ]</id>
+<name>Item</name>
+<camelname>Item</camelname>
+<camelnameex>Item</camelnameex>
+<modified>yes</modified>
+<fullname>Gx0040sd_Level_Detail_Grid1Sdt.Item</fullname>
+<members>
+<member>
+<name>Empleadoscodigo</name>
+<camelname>EmpleadosCodigo</camelname>
+<type>[ 4,8,0 ]</type>
+<length>8</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>12</attributeid></member>
+<member>
+<name>Empleadosnombres</name>
+<camelname>EmpleadosNombres</camelname>
+<type>[ 5,30,0 ]</type>
+<length>30</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>13</attributeid></member>
+<member>
+<name>Cargoscodigo</name>
+<camelname>CargosCodigo</camelname>
+<type>[ 4,8,0 ]</type>
+<length>8</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>17</attributeid></member></members></Level>
+<Services>
+<AfterFilter>
+<PromptName>Gx0050sd</PromptName>
+<AfterPromptName>AfterFilterCargosCodigo</AfterPromptName>
+<Inputs>
+<Attribute>
+<AttriId>17</AttriId>
+<AttriName>CargosCodigo</AttriName>
+<Description>Cargos Codigo</Description></Attribute></Inputs>
+<Outputs>
+<Attribute>
+<AttriId>16</AttriId>
+<AttriName>CargosCargo</AttriName>
+<Description>Cargos Cargo</Description></Attribute></Outputs></AfterFilter></Services>
+<Prompts>
+<FilterPrompt>
+<PromptName>Gx0050sd</PromptName>
+<TableId>5</TableId>
+<TableName>Cargos</TableName>
+<Parameter>
+<Type>Out</Type>
+<Attribute>
+<AttriId>17</AttriId>
+<AttriName>CargosCodigo</AttriName>
+<Description>Cargos Codigo</Description></Attribute></Parameter>
+<Parameter>
+<Type>Extra</Type>
+<Attribute>
+<AttriId>16</AttriId>
+<AttriName>CargosCargo</AttriName>
+<Description>Cargos Cargo</Description></Attribute></Parameter></FilterPrompt></Prompts>
+<TableAccess>
+<Table>
+<Id>4</Id>
+<Name>Empleados</Name>
+<Read>y</Read>
+<Insert>n</Insert>
+<Update>n</Update>
+<Delete>n</Delete>
+<IsBase>y</IsBase></Table></TableAccess>
+<XRef></XRef></SdtSpec>

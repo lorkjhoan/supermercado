@@ -1,0 +1,1 @@
+<%@ServiceHost Service= "GeneXus.Programs.workwithcargos_cargos_list_grid1,workwithcargos" %>

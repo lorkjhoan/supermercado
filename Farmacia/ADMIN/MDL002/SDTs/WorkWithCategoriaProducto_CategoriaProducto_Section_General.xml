@@ -1,0 +1,46 @@
+
+<SdtSpec>
+<mainid>[ 26,1000000,0 ]</mainid>
+<Level>
+<id>[ 26,1000000,0 ]</id>
+<name>WorkWithCategoriaProducto_CategoriaProducto_Section_GeneralSdt</name>
+<camelname>WorkWithCategoriaProducto_CategoriaProducto_Section_GeneralSdt</camelname>
+<camelnameex>WorkWithCategoriaProducto_CategoriaProducto_Section_GeneralSdt</camelnameex>
+<collection>False</collection>
+<wwsd_sdt>True</wwsd_sdt>
+<panel>[ 'CategoriaProducto.Section.General' ]</panel>
+<key>[ 2,[ 5 ],[ 2,1,'CategoriaProducto' ] ]</key>
+<modified>yes</modified>
+<fullname>WorkWithCategoriaProducto_CategoriaProducto_Section_GeneralSdt</fullname>
+<members>
+<member>
+<name>Categoriaproductocodigo</name>
+<camelname>CategoriaProductoCodigo</camelname>
+<type>[ 4,4,0 ]</type>
+<length>4</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>5</attributeid></member>
+<member>
+<name>Categoriaproductonombre</name>
+<camelname>CategoriaProductoNombre</camelname>
+<type>[ 5,50,0 ]</type>
+<length>50</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>6</attributeid></member></members></Level>
+<Prompts></Prompts>
+<TableAccess>
+<Table>
+<Id>2</Id>
+<Name>CategoriaProducto</Name>
+<Read>y</Read>
+<Insert>n</Insert>
+<Update>n</Update>
+<Delete>n</Delete>
+<IsBase>y</IsBase></Table></TableAccess>
+<XRef></XRef></SdtSpec>

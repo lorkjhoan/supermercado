@@ -1,0 +1,3 @@
+current_obj_i(2, mnproc, 0).
+wwsdinstance.
+ij_object_dependency(workwithproveedores,[],[],[workwithproveedores_proveedores_list_grid1,workwithproveedores_proveedores_detail,workwithproveedores_proveedores_section_general,workwithproveedores_proveedores_section_producto_grid1], 0).

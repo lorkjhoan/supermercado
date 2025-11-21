@@ -1,0 +1,7 @@
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\empleados\bin\Release\net8.0\empleados.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\empleados\obj\Release\net8.0\empleados.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\empleados\obj\Release\net8.0\empleados.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\empleados\obj\Release\net8.0\empleados.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\empleados\obj\Release\net8.0\empleados.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\empleados\obj\Release\net8.0\refint\empleados.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\empleados\obj\Release\net8.0\ref\empleados.dll

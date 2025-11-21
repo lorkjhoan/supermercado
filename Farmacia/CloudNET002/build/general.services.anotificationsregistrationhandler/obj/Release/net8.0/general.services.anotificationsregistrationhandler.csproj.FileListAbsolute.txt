@@ -1,0 +1,11 @@
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.anotificationsregistrationhandler\bin\Release\net8.0\general.services.anotificationsregistrationhandler.exe
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.anotificationsregistrationhandler\bin\Release\net8.0\general.services.anotificationsregistrationhandler.deps.json
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.anotificationsregistrationhandler\bin\Release\net8.0\general.services.anotificationsregistrationhandler.runtimeconfig.json
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.anotificationsregistrationhandler\bin\Release\net8.0\general.services.anotificationsregistrationhandler.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.anotificationsregistrationhandler\obj\Release\net8.0\general.services.anotificationsregistrationhandler.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.anotificationsregistrationhandler\obj\Release\net8.0\general.services.anotificationsregistrationhandler.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.anotificationsregistrationhandler\obj\Release\net8.0\general.services.anotificationsregistrationhandler.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.anotificationsregistrationhandler\obj\Release\net8.0\general.services.anotificationsregistrationhandler.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.anotificationsregistrationhandler\obj\Release\net8.0\refint\general.services.anotificationsregistrationhandler.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.anotificationsregistrationhandler\obj\Release\net8.0\general.services.anotificationsregistrationhandler.genruntimeconfig.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.anotificationsregistrationhandler\obj\Release\net8.0\ref\general.services.anotificationsregistrationhandler.dll

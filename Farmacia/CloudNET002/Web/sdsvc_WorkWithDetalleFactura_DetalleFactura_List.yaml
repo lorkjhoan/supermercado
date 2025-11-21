@@ -1,0 +1,58 @@
+swagger: '2.0'
+info:
+  title: "sdsvc_WorkWithDetalleFactura_DetalleFactura_List"
+  description: "sdsvc_WorkWithDetalleFactura_DetalleFactura_List"
+  version: "20251118050847"
+host: trialapps3.genexus.com
+schemes:
+  - https
+basePath: /Id1c6c5692abc303f31880b531937fa5b4/
+produces:
+  - application/json
+paths:
+  /sdsvc_WorkWithDetalleFactura_DetalleFactura_List/AfterFilterFacturasCodigo:
+    get:
+      tags:
+        - sdsvc_WorkWithDetalleFactura_DetalleFactura_List  
+      operationId: "sdsvc_WorkWithDetalleFactura_DetalleFactura_List.AfterFilterFacturasCodigo"
+      summary: "AfterFilterFacturasCodigo"
+      parameters:
+        - name: "Pmpt_Facturascodigo"
+          in: "query"
+          required: false
+          type: "integer"
+          format: "int64"
+      
+      responses:
+        200:
+          description: "Successful operation"
+          schema:
+            type: "string"
+
+        404:
+          description: "Not found"
+
+  /sdsvc_WorkWithDetalleFactura_DetalleFactura_List/AfterFilterProductoCodigo:
+    get:
+      tags:
+        - sdsvc_WorkWithDetalleFactura_DetalleFactura_List  
+      operationId: "sdsvc_WorkWithDetalleFactura_DetalleFactura_List.AfterFilterProductoCodigo"
+      summary: "AfterFilterProductoCodigo"
+      parameters:
+        - name: "Pmpt_Productocodigo"
+          in: "query"
+          required: false
+          type: "integer"
+          format: "int64"
+      
+      responses:
+        200:
+          description: "Successful operation"
+          schema:
+            type: "string"
+
+        404:
+          description: "Not found"
+
+definitions:
+  

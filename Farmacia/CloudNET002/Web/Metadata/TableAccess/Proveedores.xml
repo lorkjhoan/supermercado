@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Dependencies type="guid" guid="a111cc53-4229-43e3-a796-9b89541d9ec9">
+  <Table name="Producto" />
+  <Table name="Proveedores" />
+</Dependencies>

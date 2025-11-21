@@ -1,0 +1,7 @@
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.gxonpendingeventfailed\bin\Release\net8.0\general.services.gxonpendingeventfailed.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.gxonpendingeventfailed\obj\Release\net8.0\general.services.gxonpendingeventfailed.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.gxonpendingeventfailed\obj\Release\net8.0\general.services.gxonpendingeventfailed.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.gxonpendingeventfailed\obj\Release\net8.0\general.services.gxonpendingeventfailed.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.gxonpendingeventfailed\obj\Release\net8.0\general.services.gxonpendingeventfailed.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.gxonpendingeventfailed\obj\Release\net8.0\refint\general.services.gxonpendingeventfailed.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.gxonpendingeventfailed\obj\Release\net8.0\ref\general.services.gxonpendingeventfailed.dll

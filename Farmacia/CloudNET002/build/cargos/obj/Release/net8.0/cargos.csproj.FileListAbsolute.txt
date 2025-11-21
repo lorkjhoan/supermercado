@@ -1,0 +1,7 @@
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\cargos\bin\Release\net8.0\cargos.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\cargos\obj\Release\net8.0\cargos.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\cargos\obj\Release\net8.0\cargos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\cargos\obj\Release\net8.0\cargos.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\cargos\obj\Release\net8.0\cargos.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\cargos\obj\Release\net8.0\refint\cargos.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\cargos\obj\Release\net8.0\ref\cargos.dll

@@ -1,0 +1,7 @@
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\categoriaproducto\bin\Release\net8.0\categoriaproducto.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\categoriaproducto\obj\Release\net8.0\categoriaproducto.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\categoriaproducto\obj\Release\net8.0\categoriaproducto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\categoriaproducto\obj\Release\net8.0\categoriaproducto.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\categoriaproducto\obj\Release\net8.0\categoriaproducto.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\categoriaproducto\obj\Release\net8.0\refint\categoriaproducto.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\categoriaproducto\obj\Release\net8.0\ref\categoriaproducto.dll

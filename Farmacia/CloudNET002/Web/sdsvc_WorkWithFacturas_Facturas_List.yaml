@@ -1,0 +1,58 @@
+swagger: '2.0'
+info:
+  title: "sdsvc_WorkWithFacturas_Facturas_List"
+  description: "sdsvc_WorkWithFacturas_Facturas_List"
+  version: "20251118050847"
+host: trialapps3.genexus.com
+schemes:
+  - https
+basePath: /Id1c6c5692abc303f31880b531937fa5b4/
+produces:
+  - application/json
+paths:
+  /sdsvc_WorkWithFacturas_Facturas_List/AfterFilterClientesDocumento:
+    get:
+      tags:
+        - sdsvc_WorkWithFacturas_Facturas_List  
+      operationId: "sdsvc_WorkWithFacturas_Facturas_List.AfterFilterClientesDocumento"
+      summary: "AfterFilterClientesDocumento"
+      parameters:
+        - name: "Pmpt_Clientesdocumento"
+          in: "query"
+          required: false
+          type: "integer"
+          format: "int64"
+      
+      responses:
+        200:
+          description: "Successful operation"
+          schema:
+            type: "string"
+
+        404:
+          description: "Not found"
+
+  /sdsvc_WorkWithFacturas_Facturas_List/AfterFilterEmpleadosCodigo:
+    get:
+      tags:
+        - sdsvc_WorkWithFacturas_Facturas_List  
+      operationId: "sdsvc_WorkWithFacturas_Facturas_List.AfterFilterEmpleadosCodigo"
+      summary: "AfterFilterEmpleadosCodigo"
+      parameters:
+        - name: "Pmpt_Empleadoscodigo"
+          in: "query"
+          required: false
+          type: "integer"
+          format: "int64"
+      
+      responses:
+        200:
+          description: "Successful operation"
+          schema:
+            type: "string"
+
+        404:
+          description: "Not found"
+
+definitions:
+  

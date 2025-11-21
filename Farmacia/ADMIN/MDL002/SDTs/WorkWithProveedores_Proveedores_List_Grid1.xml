@@ -1,0 +1,55 @@
+
+<SdtSpec>
+<mainid>[ 26,1000000,0 ]</mainid>
+<Level>
+<id>[ 26,1000000,0 ]</id>
+<name>WorkWithProveedores_Proveedores_List_Grid1Sdt</name>
+<camelname>WorkWithProveedores_Proveedores_List_Grid1Sdt</camelname>
+<camelnameex>WorkWithProveedores_Proveedores_List_Grid1Sdt</camelnameex>
+<collection>True</collection>
+<datatype>[ 26,1000000,1 ]</datatype>
+<JsonCollectionSerialization>idXmlCollectionSequence</JsonCollectionSerialization>
+<wwsd_sdt>True</wwsd_sdt>
+<panel>[ 'Proveedores.List' ]</panel>
+<key>[ 7,[ 23 ],[ 6,1,'Proveedores' ] ]</key>
+<modified>yes</modified>
+<fullname>WorkWithProveedores_Proveedores_List_Grid1Sdt</fullname></Level>
+<Level>
+<id>[ 26,1000000,1 ]</id>
+<name>Item</name>
+<camelname>Item</camelname>
+<camelnameex>Item</camelnameex>
+<modified>yes</modified>
+<fullname>WorkWithProveedores_Proveedores_List_Grid1Sdt.Item</fullname>
+<members>
+<member>
+<name>Proveedorescodigo</name>
+<camelname>ProveedoresCodigo</camelname>
+<type>[ 4,8,0 ]</type>
+<length>8</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>23</attributeid></member>
+<member>
+<name>Proveedoresnombre</name>
+<camelname>ProveedoresNombre</camelname>
+<type>[ 5,30,0 ]</type>
+<length>30</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>24</attributeid></member></members></Level>
+<Prompts></Prompts>
+<TableAccess>
+<Table>
+<Id>7</Id>
+<Name>Proveedores</Name>
+<Read>y</Read>
+<Insert>n</Insert>
+<Update>n</Update>
+<Delete>n</Delete>
+<IsBase>y</IsBase></Table></TableAccess>
+<XRef></XRef></SdtSpec>

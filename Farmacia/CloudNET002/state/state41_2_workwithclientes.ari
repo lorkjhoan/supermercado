@@ -1,0 +1,3 @@
+current_obj_i(2, mnproc, 0).
+wwsdinstance.
+ij_object_dependency(workwithclientes,[],[],[workwithclientes_clientes_list_grid1,workwithclientes_clientes_detail,workwithclientes_clientes_section_general,workwithclientes_clientes_section_facturas_grid1], 0).

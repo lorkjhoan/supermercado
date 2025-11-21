@@ -1,0 +1,3 @@
+current_obj_i(2, mnproc, 0).
+wwsdinstance.
+ij_object_dependency(workwithproducto,[],[],[workwithproducto_producto_list_grid1,workwithproducto_producto_detail,workwithproducto_producto_section_general,workwithproducto_producto_section_detallefactura_grid1], 0).

@@ -1,0 +1,55 @@
+
+<SdtSpec>
+<mainid>[ 26,1000000,0 ]</mainid>
+<Level>
+<id>[ 26,1000000,0 ]</id>
+<name>Gx0050sd_Level_Detail_Grid1Sdt</name>
+<camelname>Gx0050sd_Level_Detail_Grid1Sdt</camelname>
+<camelnameex>Gx0050sd_Level_Detail_Grid1Sdt</camelnameex>
+<collection>True</collection>
+<datatype>[ 26,1000000,1 ]</datatype>
+<JsonCollectionSerialization>idXmlCollectionSequence</JsonCollectionSerialization>
+<wwsd_sdt>True</wwsd_sdt>
+<panel>[ 'Level.Detail' ]</panel>
+<key>[ 5,[ 17 ],[ 5,1,'Cargos' ] ]</key>
+<modified>yes</modified>
+<fullname>Gx0050sd_Level_Detail_Grid1Sdt</fullname></Level>
+<Level>
+<id>[ 26,1000000,1 ]</id>
+<name>Item</name>
+<camelname>Item</camelname>
+<camelnameex>Item</camelnameex>
+<modified>yes</modified>
+<fullname>Gx0050sd_Level_Detail_Grid1Sdt.Item</fullname>
+<members>
+<member>
+<name>Cargoscodigo</name>
+<camelname>CargosCodigo</camelname>
+<type>[ 4,8,0 ]</type>
+<length>8</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>17</attributeid></member>
+<member>
+<name>Cargoscargo</name>
+<camelname>CargosCargo</camelname>
+<type>[ 5,30,0 ]</type>
+<length>30</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>16</attributeid></member></members></Level>
+<Prompts></Prompts>
+<TableAccess>
+<Table>
+<Id>5</Id>
+<Name>Cargos</Name>
+<Read>y</Read>
+<Insert>n</Insert>
+<Update>n</Update>
+<Delete>n</Delete>
+<IsBase>y</IsBase></Table></TableAccess>
+<XRef></XRef></SdtSpec>

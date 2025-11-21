@@ -1,0 +1,55 @@
+
+<SdtSpec>
+<mainid>[ 26,1000000,0 ]</mainid>
+<Level>
+<id>[ 26,1000000,0 ]</id>
+<name>WorkWithCargos_Cargos_Section_Empleados_Grid1Sdt</name>
+<camelname>WorkWithCargos_Cargos_Section_Empleados_Grid1Sdt</camelname>
+<camelnameex>WorkWithCargos_Cargos_Section_Empleados_Grid1Sdt</camelnameex>
+<collection>True</collection>
+<datatype>[ 26,1000000,1 ]</datatype>
+<JsonCollectionSerialization>idXmlCollectionSequence</JsonCollectionSerialization>
+<wwsd_sdt>True</wwsd_sdt>
+<panel>[ 'Cargos.Section.Empleados' ]</panel>
+<key>[ 4,[ 12 ],[ 4,1,'Empleados' ] ]</key>
+<modified>yes</modified>
+<fullname>WorkWithCargos_Cargos_Section_Empleados_Grid1Sdt</fullname></Level>
+<Level>
+<id>[ 26,1000000,1 ]</id>
+<name>Item</name>
+<camelname>Item</camelname>
+<camelnameex>Item</camelnameex>
+<modified>yes</modified>
+<fullname>WorkWithCargos_Cargos_Section_Empleados_Grid1Sdt.Item</fullname>
+<members>
+<member>
+<name>Empleadoscodigo</name>
+<camelname>EmpleadosCodigo</camelname>
+<type>[ 4,8,0 ]</type>
+<length>8</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>12</attributeid></member>
+<member>
+<name>Empleadosnombres</name>
+<camelname>EmpleadosNombres</camelname>
+<type>[ 5,30,0 ]</type>
+<length>30</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>13</attributeid></member></members></Level>
+<Prompts></Prompts>
+<TableAccess>
+<Table>
+<Id>4</Id>
+<Name>Empleados</Name>
+<Read>y</Read>
+<Insert>n</Insert>
+<Update>n</Update>
+<Delete>n</Delete>
+<IsBase>y</IsBase></Table></TableAccess>
+<XRef></XRef></SdtSpec>

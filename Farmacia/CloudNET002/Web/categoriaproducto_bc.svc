@@ -1,0 +1,1 @@
+<%@ServiceHost Service= "GeneXus.Programs.categoriaproducto_bc,categoriaproducto_bc" %>

@@ -1,0 +1,7 @@
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\gx0060sd\bin\Release\net8.0\gx0060sd.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\gx0060sd\obj\Release\net8.0\gx0060sd.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\gx0060sd\obj\Release\net8.0\gx0060sd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\gx0060sd\obj\Release\net8.0\gx0060sd.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\gx0060sd\obj\Release\net8.0\gx0060sd.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\gx0060sd\obj\Release\net8.0\refint\gx0060sd.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\gx0060sd\obj\Release\net8.0\ref\gx0060sd.dll

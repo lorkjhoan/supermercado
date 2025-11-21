@@ -1,0 +1,1 @@
+<%@ServiceHost Service= "GeneXus.Programs.workwithempleados_empleados_list_grid1,workwithempleados" %>

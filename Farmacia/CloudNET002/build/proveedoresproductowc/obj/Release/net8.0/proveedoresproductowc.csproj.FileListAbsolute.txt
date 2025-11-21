@@ -1,0 +1,7 @@
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\proveedoresproductowc\bin\Release\net8.0\proveedoresproductowc.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\proveedoresproductowc\obj\Release\net8.0\proveedoresproductowc.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\proveedoresproductowc\obj\Release\net8.0\proveedoresproductowc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\proveedoresproductowc\obj\Release\net8.0\proveedoresproductowc.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\proveedoresproductowc\obj\Release\net8.0\proveedoresproductowc.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\proveedoresproductowc\obj\Release\net8.0\refint\proveedoresproductowc.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\proveedoresproductowc\obj\Release\net8.0\ref\proveedoresproductowc.dll

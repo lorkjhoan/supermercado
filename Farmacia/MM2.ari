@@ -1,0 +1,202 @@
+ 
+ 
+ 
+pgm_main_i(proc,19,'GENERAL\SERVICES\NOTIFICATIONSREGISTRATIONHANDLER',[ 41,'GENERAL\SERVICES\ANOTIFICATIONSREGISTRATIONHANDLER','Notifications Registration Handler','','','','INTERNAL' ]).
+ 
+pgm_prop_i(web,1,'GENERAL\UI\MASTERUNANIMOSIDEBAR','WEB_COMP','Master').
+pgm_prop_i(web,2,'GENERAL\UI\MASTERPROMPT','WEB_COMP','Master').
+pgm_prop_i(mnproc,1,'GENERAL\UI\SIDEBARITEMSDP','OutputSDT',o(26,'GeneXusUnanimo\SidebarItems')).
+pgm_prop_i(web,15,'CATEGORIAPRODUCTOPRODUCTOWC','WEB_COMP','Yes').
+pgm_prop_i(web,15,'CATEGORIAPRODUCTOPRODUCTOWC','URLAccess','No').
+pgm_prop_i(web,19,'PRODUCTODETALLEFACTURAWC','WEB_COMP','Yes').
+pgm_prop_i(web,19,'PRODUCTODETALLEFACTURAWC','URLAccess','No').
+pgm_prop_i(proc,20,'GENERAL\SERVICES\GXAFTEREVENTREPLICATOR',idISPRCWEBSERVICE,'-1').
+pgm_prop_i(proc,20,'GENERAL\SERVICES\GXAFTEREVENTREPLICATOR','SOAP','0').
+pgm_prop_i(proc,21,'GENERAL\SERVICES\GXBEFOREEVENTREPLICATOR',idISPRCWEBSERVICE,'-1').
+pgm_prop_i(proc,21,'GENERAL\SERVICES\GXBEFOREEVENTREPLICATOR','SOAP','0').
+pgm_prop_i(proc,22,'GENERAL\SERVICES\GXONPENDINGEVENTFAILED',idISPRCWEBSERVICE,'-1').
+pgm_prop_i(proc,22,'GENERAL\SERVICES\GXONPENDINGEVENTFAILED','SOAP','0').
+pgm_prop_i(web,14,'CATEGORIAPRODUCTOGENERAL','WEB_COMP','Yes').
+pgm_prop_i(web,14,'CATEGORIAPRODUCTOGENERAL','URLAccess','No').
+pgm_prop_i(proc,19,'GENERAL\SERVICES\ANOTIFICATIONSREGISTRATIONHANDLER',idISPRCWEBSERVICE,'-1').
+pgm_prop_i(proc,19,'GENERAL\SERVICES\NOTIFICATIONSREGISTRATIONHANDLER',idISPRCWEBSERVICE,'-1').
+pgm_prop_i(proc,19,'GENERAL\SERVICES\ANOTIFICATIONSREGISTRATIONHANDLER','SOAP','0').
+pgm_prop_i(proc,19,'GENERAL\SERVICES\NOTIFICATIONSREGISTRATIONHANDLER','SOAP','0').
+pgm_prop_i(proc,23,'GENERAL\SERVICES\DIRECTIONSSERVICEREQUEST',idISPRCWEBSERVICE,'-1').
+pgm_prop_i(proc,23,'GENERAL\SERVICES\DIRECTIONSSERVICEREQUEST','SOAP','0').
+pgm_prop_i(web,42,'PROVEEDORESPRODUCTOWC','WEB_COMP','Yes').
+pgm_prop_i(web,42,'PROVEEDORESPRODUCTOWC','URLAccess','No').
+pgm_prop_i(web,26,'CLIENTESGENERAL','WEB_COMP','Yes').
+pgm_prop_i(web,26,'CLIENTESGENERAL','URLAccess','No').
+pgm_prop_i(web,41,'PROVEEDORESGENERAL','WEB_COMP','Yes').
+pgm_prop_i(web,41,'PROVEEDORESGENERAL','URLAccess','No').
+pgm_prop_i(web,37,'FACTURASGENERAL','WEB_COMP','Yes').
+pgm_prop_i(web,37,'FACTURASGENERAL','URLAccess','No').
+pgm_prop_i(web,33,'EMPLEADOSGENERAL','WEB_COMP','Yes').
+pgm_prop_i(web,33,'EMPLEADOSGENERAL','URLAccess','No').
+pgm_prop_i(web,34,'EMPLEADOSFACTURASWC','WEB_COMP','Yes').
+pgm_prop_i(web,34,'EMPLEADOSFACTURASWC','URLAccess','No').
+pgm_prop_i(web,27,'CLIENTESFACTURASWC','WEB_COMP','Yes').
+pgm_prop_i(web,27,'CLIENTESFACTURASWC','URLAccess','No').
+pgm_prop_i(web,18,'PRODUCTOGENERAL','WEB_COMP','Yes').
+pgm_prop_i(web,18,'PRODUCTOGENERAL','URLAccess','No').
+pgm_prop_i(web,30,'DETALLEFACTURAGENERAL','WEB_COMP','Yes').
+pgm_prop_i(web,30,'DETALLEFACTURAGENERAL','URLAccess','No').
+pgm_prop_i(web,38,'FACTURASDETALLEFACTURAWC','WEB_COMP','Yes').
+pgm_prop_i(web,38,'FACTURASDETALLEFACTURAWC','URLAccess','No').
+pgm_prop_i(sdp,2,'GX0070SD','EVENTS',[ [ [ 'Level','Detail' ] - [] ] ]).
+pgm_prop_i(sdp,2,'GX0070SD','SECTIONS',[ '',[ [ 'Level','Detail','Grid1' ] ] ]).
+pgm_prop_i(sdp,2,'GX0070SD','GENS',[ 41 ]).
+pgm_prop_i(sdp,1,'GX0020SD','EVENTS',[ [ [ 'Level','Detail' ] - [] ] ]).
+pgm_prop_i(sdp,1,'GX0020SD','SECTIONS',[ '',[ [ 'Level','Detail','Grid1' ] ] ]).
+pgm_prop_i(sdp,1,'GX0020SD','GENS',[ 41 ]).
+pgm_prop_i(sdp,7,'GX0080SD','EVENTS',[ [ [ 'Level','Detail' ] - [] ] ]).
+pgm_prop_i(sdp,7,'GX0080SD','SECTIONS',[ '',[ [ 'Level','Detail','Grid1' ] ] ]).
+pgm_prop_i(sdp,7,'GX0080SD','SERVICES',[ '',[ sdsvc_Gx0080sd_Level_Detail ] ]).
+pgm_prop_i(sdp,7,'GX0080SD','GENS',[ 41 ]).
+pgm_prop_i(sdp,6,'GX0060SD','EVENTS',[ [ [ 'Level','Detail' ] - [] ] ]).
+pgm_prop_i(sdp,6,'GX0060SD','SECTIONS',[ '',[ [ 'Level','Detail','Grid1' ] ] ]).
+pgm_prop_i(sdp,6,'GX0060SD','GENS',[ 41 ]).
+pgm_prop_i(sdp,5,'GX0050SD','EVENTS',[ [ [ 'Level','Detail' ] - [] ] ]).
+pgm_prop_i(sdp,5,'GX0050SD','SECTIONS',[ '',[ [ 'Level','Detail','Grid1' ] ] ]).
+pgm_prop_i(sdp,5,'GX0050SD','GENS',[ 41 ]).
+pgm_prop_i(sdp,4,'GX0040SD','EVENTS',[ [ [ 'Level','Detail' ] - [] ] ]).
+pgm_prop_i(sdp,4,'GX0040SD','SECTIONS',[ '',[ [ 'Level','Detail','Grid1' ] ] ]).
+pgm_prop_i(sdp,4,'GX0040SD','SERVICES',[ '',[ sdsvc_Gx0040sd_Level_Detail ] ]).
+pgm_prop_i(sdp,4,'GX0040SD','GENS',[ 41 ]).
+pgm_prop_i(sdp,3,'GX0010SD','EVENTS',[ [ [ 'Level','Detail' ] - [] ] ]).
+pgm_prop_i(sdp,3,'GX0010SD','SECTIONS',[ '',[ [ 'Level','Detail','Grid1' ] ] ]).
+pgm_prop_i(sdp,3,'GX0010SD','SERVICES',[ '',[ sdsvc_Gx0010sd_Level_Detail ] ]).
+pgm_prop_i(sdp,3,'GX0010SD','GENS',[ 41 ]).
+pgm_prop_i(web,22,'CARGOSGENERAL','WEB_COMP','Yes').
+pgm_prop_i(web,22,'CARGOSGENERAL','URLAccess','No').
+pgm_prop_i(web,23,'CARGOSEMPLEADOSWC','WEB_COMP','Yes').
+pgm_prop_i(web,23,'CARGOSEMPLEADOSWC','URLAccess','No').
+pgm_prop_i(wwsd,3,'WORKWITHCARGOS','EVENTS',[ [ [ 'Cargos','Section','Empleados' ] - [],[ 'Cargos','Section','General' ] - [],[ 'Cargos','Detail' ] - [],[ 'Cargos','List' ] - [] ] ]).
+pgm_prop_i(wwsd,3,'WORKWITHCARGOS','SECTIONS',[ '',[ [ 'Cargos','Section','Empleados','Grid1' ],[ 'Cargos','Section','General' ],[ 'Cargos','Detail' ],[ 'Cargos','List','Grid1' ] ] ]).
+pgm_prop_i(wwsd,3,'WORKWITHCARGOS','GENS',[ 41 ]).
+pgm_prop_i(wwsd,1,'WORKWITHCATEGORIAPRODUCTO','EVENTS',[ [ [ 'CategoriaProducto','Section','Producto' ] - [],[ 'CategoriaProducto','Section','General' ] - [],[ 'CategoriaProducto','Detail' ] - [],[ 'CategoriaProducto','List' ] - [] ] ]).
+pgm_prop_i(wwsd,1,'WORKWITHCATEGORIAPRODUCTO','SECTIONS',[ '',[ [ 'CategoriaProducto','Section','Producto','Grid1' ],[ 'CategoriaProducto','Section','General' ],[ 'CategoriaProducto','Detail' ],[ 'CategoriaProducto','List','Grid1' ] ] ]).
+pgm_prop_i(wwsd,1,'WORKWITHCATEGORIAPRODUCTO','GENS',[ 41 ]).
+pgm_prop_i(wwsd,4,'WORKWITHCLIENTES','EVENTS',[ [ [ 'Clientes','Section','Facturas' ] - [],[ 'Clientes','Section','General' ] - [],[ 'Clientes','Detail' ] - [],[ 'Clientes','List' ] - [] ] ]).
+pgm_prop_i(wwsd,4,'WORKWITHCLIENTES','SECTIONS',[ '',[ [ 'Clientes','Section','Facturas','Grid1' ],[ 'Clientes','Section','General' ],[ 'Clientes','Detail' ],[ 'Clientes','List','Grid1' ] ] ]).
+pgm_prop_i(wwsd,4,'WORKWITHCLIENTES','GENS',[ 41 ]).
+pgm_prop_i(wwsd,2,'WORKWITHPRODUCTO','EVENTS',[ [ [ 'Producto','Section','DetalleFactura' ] - [],[ 'Producto','Section','General' ] - [],[ 'Producto','Detail' ] - [],[ 'Producto','List' ] - [] ] ]).
+pgm_prop_i(wwsd,2,'WORKWITHPRODUCTO','SECTIONS',[ '',[ [ 'Producto','Section','DetalleFactura','Grid1' ],[ 'Producto','Section','General' ],[ 'Producto','Detail' ],[ 'Producto','List','Grid1' ] ] ]).
+pgm_prop_i(wwsd,2,'WORKWITHPRODUCTO','SERVICES',[ '',[ sdsvc_WorkWithProducto_Producto_List,sdsvc_WorkWithProducto_Producto_Section_General ] ]).
+pgm_prop_i(wwsd,2,'WORKWITHPRODUCTO','GENS',[ 41 ]).
+pgm_prop_i(trn,3,'CLIENTES',idISBUSINESSCOMPONENT,'-1').
+pgm_prop_i(trn,3,'CLIENTES',idISBCWEBSERVICE,'-1').
+pgm_prop_i(trn,3,'CLIENTES','WEBSERVICE_PROTOCOL','REST').
+pgm_prop_i(trn,1,'PRODUCTO',idISBUSINESSCOMPONENT,'-1').
+pgm_prop_i(trn,1,'PRODUCTO',idISBCWEBSERVICE,'-1').
+pgm_prop_i(trn,1,'PRODUCTO','WEBSERVICE_PROTOCOL','REST').
+pgm_prop_i(wwsd,5,'WORKWITHDETALLEFACTURA','EVENTS',[ [ [ 'DetalleFactura','Section','General' ] - [],[ 'DetalleFactura','Detail' ] - [],[ 'DetalleFactura','List' ] - [] ] ]).
+pgm_prop_i(wwsd,5,'WORKWITHDETALLEFACTURA','SECTIONS',[ '',[ [ 'DetalleFactura','Section','General' ],[ 'DetalleFactura','Detail' ],[ 'DetalleFactura','List','Grid1' ] ] ]).
+pgm_prop_i(wwsd,5,'WORKWITHDETALLEFACTURA','SERVICES',[ '',[ sdsvc_WorkWithDetalleFactura_DetalleFactura_List,sdsvc_WorkWithDetalleFactura_DetalleFactura_Section_General ] ]).
+pgm_prop_i(wwsd,5,'WORKWITHDETALLEFACTURA','GENS',[ 41 ]).
+pgm_prop_i(trn,8,'DETALLEFACTURA',idISBUSINESSCOMPONENT,'-1').
+pgm_prop_i(trn,8,'DETALLEFACTURA',idISBCWEBSERVICE,'-1').
+pgm_prop_i(trn,8,'DETALLEFACTURA','WEBSERVICE_PROTOCOL','REST').
+pgm_prop_i(trn,7,'FACTURAS',idISBUSINESSCOMPONENT,'-1').
+pgm_prop_i(trn,7,'FACTURAS',idISBCWEBSERVICE,'-1').
+pgm_prop_i(trn,7,'FACTURAS','WEBSERVICE_PROTOCOL','REST').
+pgm_prop_i(wwsd,6,'WORKWITHEMPLEADOS','EVENTS',[ [ [ 'Empleados','Section','Facturas' ] - [],[ 'Empleados','Section','General' ] - [],[ 'Empleados','Detail' ] - [],[ 'Empleados','List' ] - [] ] ]).
+pgm_prop_i(wwsd,6,'WORKWITHEMPLEADOS','SECTIONS',[ '',[ [ 'Empleados','Section','Facturas','Grid1' ],[ 'Empleados','Section','General' ],[ 'Empleados','Detail' ],[ 'Empleados','List','Grid1' ] ] ]).
+pgm_prop_i(wwsd,6,'WORKWITHEMPLEADOS','SERVICES',[ '',[ sdsvc_WorkWithEmpleados_Empleados_List,sdsvc_WorkWithEmpleados_Empleados_Section_General ] ]).
+pgm_prop_i(wwsd,6,'WORKWITHEMPLEADOS','GENS',[ 41 ]).
+pgm_prop_i(wwsd,7,'WORKWITHFACTURAS','EVENTS',[ [ [ 'Facturas','Section','DetalleFactura' ] - [],[ 'Facturas','Section','General' ] - [],[ 'Facturas','Detail' ] - [],[ 'Facturas','List' ] - [] ] ]).
+pgm_prop_i(wwsd,7,'WORKWITHFACTURAS','SECTIONS',[ '',[ [ 'Facturas','Section','DetalleFactura','Grid1' ],[ 'Facturas','Section','General' ],[ 'Facturas','Detail' ],[ 'Facturas','List','Grid1' ] ] ]).
+pgm_prop_i(wwsd,7,'WORKWITHFACTURAS','SERVICES',[ '',[ sdsvc_WorkWithFacturas_Facturas_List,sdsvc_WorkWithFacturas_Facturas_Section_General ] ]).
+pgm_prop_i(wwsd,7,'WORKWITHFACTURAS','GENS',[ 41 ]).
+pgm_prop_i(trn,4,'EMPLEADOS',idISBUSINESSCOMPONENT,'-1').
+pgm_prop_i(trn,4,'EMPLEADOS',idISBCWEBSERVICE,'-1').
+pgm_prop_i(trn,4,'EMPLEADOS','WEBSERVICE_PROTOCOL','REST').
+pgm_prop_i(trn,2,'CATEGORIAPRODUCTO',idISBUSINESSCOMPONENT,'-1').
+pgm_prop_i(trn,2,'CATEGORIAPRODUCTO',idISBCWEBSERVICE,'-1').
+pgm_prop_i(trn,2,'CATEGORIAPRODUCTO','WEBSERVICE_PROTOCOL','REST').
+pgm_prop_i(trn,6,'PROVEEDORES',idISBUSINESSCOMPONENT,'-1').
+pgm_prop_i(trn,6,'PROVEEDORES',idISBCWEBSERVICE,'-1').
+pgm_prop_i(trn,6,'PROVEEDORES','WEBSERVICE_PROTOCOL','REST').
+pgm_prop_i(wwsd,8,'WORKWITHPROVEEDORES','EVENTS',[ [ [ 'Proveedores','Section','Producto' ] - [],[ 'Proveedores','Section','General' ] - [],[ 'Proveedores','Detail' ] - [],[ 'Proveedores','List' ] - [] ] ]).
+pgm_prop_i(wwsd,8,'WORKWITHPROVEEDORES','SECTIONS',[ '',[ [ 'Proveedores','Section','Producto','Grid1' ],[ 'Proveedores','Section','General' ],[ 'Proveedores','Detail' ],[ 'Proveedores','List','Grid1' ] ] ]).
+pgm_prop_i(wwsd,8,'WORKWITHPROVEEDORES','GENS',[ 41 ]).
+pgm_prop_i(trn,5,'CARGOS',idISBUSINESSCOMPONENT,'-1').
+pgm_prop_i(trn,5,'CARGOS',idISBCWEBSERVICE,'-1').
+pgm_prop_i(trn,5,'CARGOS','WEBSERVICE_PROTOCOL','REST').
+ 
+model_wrkinfo_i([ '.NET','CloudNET002' ]).
+ 
+model_info_i([ 'Design','CloudNET002',1 ]).
+ 
+datastore_i(1,'DS_LAST_CHANGE','').
+datastore_i(1,'LOCK_RETRY','10').
+datastore_i(1,'WAIT_RECORD','0').
+datastore_i(1,'ISOLATION_LEVEL','CR').
+datastore_i(1,'SQLSERVER_VERSION','10').
+datastore_i(1,'COMMENT_ON','No').
+datastore_i(1,'DFT_TMP_TBLSPACE','').
+datastore_i(1,'DFT_IDX_TBLSPACE','').
+datastore_i(1,'DFT_TBL_TBLSPACE','').
+datastore_i(1,'DCL_REF_INT_DB','Yes').
+datastore_i(1,'PRIMARY_KEY_TYPE','PK').
+datastore_i(1,'CS_SCHEMA','').
+datastore_i(1,'SORT_ATTRIBUTES','Yes').
+datastore_i(1,'JRN400','QSQJRN').
+datastore_i(1,'CREATE_SAVF','Yes').
+datastore_i(1,'PGMLIB','').
+datastore_i(1,'DTALIB','').
+datastore_i(1,'RecycleRWMin','30').
+datastore_i(1,'RecycleRWType','1').
+datastore_i(1,'RecycleRW','-1').
+datastore_i(1,'POOL_STARTUP','No').
+datastore_i(1,'POOLSIZE_RW','10').
+datastore_i(1,'UnlimitedRWPool','-1').
+datastore_i(1,'PoolRWEnabled','-1').
+datastore_i(1,'CS_RPCPGML','').
+datastore_i(1,'DS_READ_REPLICA','No').
+datastore_i(1,'JDBC_DATASOURCE','').
+datastore_i(1,'USE_JDBC_DATASOURCE','0').
+datastore_i(1,'DS_DBMS_ADDINFO','Timeout=120').
+datastore_i(1,'USER_PASSWORD','ud⁄.Ã=Í8iÃ9UÅkbn|d⁄1Ã9').
+datastore_i(1,'USER_ID',uW9KpGe1eVdr23RS).
+datastore_i(1,'TRUSTED_CONNECTION','No').
+datastore_i(1,'CS_CONNECT','First').
+datastore_i(1,'DBMS_PORT','').
+datastore_i(1,'CS_SERVER','trialapps3.genexus.com').
+datastore_i(1,'CS_DBNAME','Id1c6c5692abc303f31880b531937fa5b4').
+datastore_i(1,'CS_FLEDSNAME','').
+datastore_i(1,'CS_DRVNAME','sql server').
+datastore_i(1,'CS_DSNAME','').
+datastore_i(1,'DB_URL','').
+datastore_i(1,'JDBC_CUSTOM_URL','0').
+datastore_i(1,'JDBC_CUSTOM_DRIVER','').
+datastore_i(1,'JDBC_DRIVER','com.microsoft.sqlserver.jdbc.SQLServerDriver').
+datastore_i(1,'CONNECT_METHOD','OPSYS').
+datastore_i(1,'ACCESS_TECHNO','ADONET').
+datastore_i(1,'MAIN_DS','-1').
+datastore_i(1,'REORG_GEN','8').
+datastore_i(1,'HelpKeyword','20').
+datastore_i(1,'DBMS',12).
+datastore_i(1,'NAME','Default').
+ 
+ 
+ 
+culture_id_i(eng).
+ 
+lng_i(1,[ 'English','English',eng ]).
+ 
+lng_prop_i(1,'IsRightToLeft','0',d).
+lng_prop_i(1,'ISOLangCode','EN',v).
+lng_prop_i(1,'ISOCountryCode','US',v).
+lng_prop_i(1,'Codepage','1252',v).
+lng_prop_i(1,'LanguageLocalization','',d).
+lng_prop_i(1,'LangDateFormat','ENG',v).
+lng_prop_i(1,'LangTimeFormat','12',v).
+lng_prop_i(1,'LangDecimalPoint','.',v).
+lng_prop_i(1,'FullyQualifiedName','English',d).
+ 
+ver_stamp('20251028.211236').
+ 
+ver_stamp(date(2025,10,28),time(19,5,18,24)).
+ 

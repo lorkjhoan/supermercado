@@ -1,0 +1,6 @@
+bc_dt_elem_i([ 0,6,0 ],'Proveedorescodigo',allownulls,no).
+bc_dt_elem_i([ 0,6,0 ],'Proveedoresnombre',allownulls,no).
+bc_dt_elem_i([ 0,6,0 ],'Proveedorestelefono',allownulls,no).
+bc_dt_elem_i([ 0,6,0 ],'Proveedorescorreo',allownulls,no).
+bc_dt_elem_i([ 0,6,0 ],'Proveedoresdireccion',allownulls,no).
+ 

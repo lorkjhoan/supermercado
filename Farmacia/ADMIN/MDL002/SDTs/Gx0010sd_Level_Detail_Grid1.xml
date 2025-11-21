@@ -1,0 +1,114 @@
+
+<SdtSpec>
+<mainid>[ 26,1000000,0 ]</mainid>
+<Level>
+<id>[ 26,1000000,0 ]</id>
+<name>Gx0010sd_Level_Detail_Grid1Sdt</name>
+<camelname>Gx0010sd_Level_Detail_Grid1Sdt</camelname>
+<camelnameex>Gx0010sd_Level_Detail_Grid1Sdt</camelnameex>
+<collection>True</collection>
+<datatype>[ 26,1000000,1 ]</datatype>
+<JsonCollectionSerialization>idXmlCollectionSequence</JsonCollectionSerialization>
+<wwsd_sdt>True</wwsd_sdt>
+<panel>[ 'Level.Detail' ]</panel>
+<key>[ 1,[ 1 ],[ 1,1,'Producto' ] ]</key>
+<modified>yes</modified>
+<fullname>Gx0010sd_Level_Detail_Grid1Sdt</fullname></Level>
+<Level>
+<id>[ 26,1000000,1 ]</id>
+<name>Item</name>
+<camelname>Item</camelname>
+<camelnameex>Item</camelnameex>
+<modified>yes</modified>
+<fullname>Gx0010sd_Level_Detail_Grid1Sdt.Item</fullname>
+<members>
+<member>
+<name>Productocodigo</name>
+<camelname>ProductoCodigo</camelname>
+<type>[ 4,10,0 ]</type>
+<length>10</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>1</attributeid></member>
+<member>
+<name>Productonombre</name>
+<camelname>productoNombre</camelname>
+<type>[ 5,50,0 ]</type>
+<length>50</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>2</attributeid></member></members></Level>
+<Services>
+<AfterFilter>
+<PromptName>Gx0020sd</PromptName>
+<AfterPromptName>AfterFilterCategoriaProductoCodigo</AfterPromptName>
+<Inputs>
+<Attribute>
+<AttriId>5</AttriId>
+<AttriName>CategoriaProductoCodigo</AttriName>
+<Description>Categoria Producto Codigo</Description></Attribute></Inputs>
+<Outputs>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CategoriaProductoNombre</AttriName>
+<Description>Categoria Producto Nombre</Description></Attribute></Outputs></AfterFilter>
+<AfterFilter>
+<PromptName>Gx0070sd</PromptName>
+<AfterPromptName>AfterFilterProveedoresCodigo</AfterPromptName>
+<Inputs>
+<Attribute>
+<AttriId>23</AttriId>
+<AttriName>ProveedoresCodigo</AttriName>
+<Description>Proveedores Codigo</Description></Attribute></Inputs>
+<Outputs>
+<Attribute>
+<AttriId>24</AttriId>
+<AttriName>ProveedoresNombre</AttriName>
+<Description>Proveedores Nombre</Description></Attribute></Outputs></AfterFilter></Services>
+<Prompts>
+<FilterPrompt>
+<PromptName>Gx0020sd</PromptName>
+<TableId>2</TableId>
+<TableName>CategoriaProducto</TableName>
+<Parameter>
+<Type>Out</Type>
+<Attribute>
+<AttriId>5</AttriId>
+<AttriName>CategoriaProductoCodigo</AttriName>
+<Description>Categoria Producto Codigo</Description></Attribute></Parameter>
+<Parameter>
+<Type>Extra</Type>
+<Attribute>
+<AttriId>6</AttriId>
+<AttriName>CategoriaProductoNombre</AttriName>
+<Description>Categoria Producto Nombre</Description></Attribute></Parameter></FilterPrompt>
+<FilterPrompt>
+<PromptName>Gx0070sd</PromptName>
+<TableId>7</TableId>
+<TableName>Proveedores</TableName>
+<Parameter>
+<Type>Out</Type>
+<Attribute>
+<AttriId>23</AttriId>
+<AttriName>ProveedoresCodigo</AttriName>
+<Description>Proveedores Codigo</Description></Attribute></Parameter>
+<Parameter>
+<Type>Extra</Type>
+<Attribute>
+<AttriId>24</AttriId>
+<AttriName>ProveedoresNombre</AttriName>
+<Description>Proveedores Nombre</Description></Attribute></Parameter></FilterPrompt></Prompts>
+<TableAccess>
+<Table>
+<Id>1</Id>
+<Name>Producto</Name>
+<Read>y</Read>
+<Insert>n</Insert>
+<Update>n</Update>
+<Delete>n</Delete>
+<IsBase>y</IsBase></Table></TableAccess>
+<XRef></XRef></SdtSpec>

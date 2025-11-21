@@ -1,0 +1,7 @@
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\facturas\bin\Release\net8.0\facturas.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\facturas\obj\Release\net8.0\facturas.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\facturas\obj\Release\net8.0\facturas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\facturas\obj\Release\net8.0\facturas.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\facturas\obj\Release\net8.0\facturas.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\facturas\obj\Release\net8.0\refint\facturas.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\facturas\obj\Release\net8.0\ref\facturas.dll

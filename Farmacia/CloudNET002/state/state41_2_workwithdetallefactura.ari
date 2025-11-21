@@ -1,0 +1,3 @@
+current_obj_i(2, mnproc, 0).
+wwsdinstance.
+ij_object_dependency(workwithdetallefactura,[],[],[workwithdetallefactura_detallefactura_list_grid1,workwithdetallefactura_detallefactura_detail,workwithdetallefactura_detallefactura_section_general], 0).

@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="prgs.xsl"?>
+<Objects>
+  <Charset>UTF-8</Charset>
+  <Path>file:///C:/Program Files (x86)/GeneXus/GeneXus18Trial/</Path>
+  <Object>
+    <ObjCls>13</ObjCls>
+    <ObjName>WWCategoriaProducto</ObjName>
+    <ObjDesc>Categoria Productoes</ObjDesc>
+    <ObjLink>wwcategoriaproducto.aspx</ObjLink>
+  </Object>
+  <Object>
+    <ObjCls>13</ObjCls>
+    <ObjName>WWProducto</ObjName>
+    <ObjDesc>Productoes</ObjDesc>
+    <ObjLink>wwproducto.aspx</ObjLink>
+  </Object>
+  <Object>
+    <ObjCls>13</ObjCls>
+    <ObjName>WWCargos</ObjName>
+    <ObjDesc>Cargos</ObjDesc>
+    <ObjLink>wwcargos.aspx</ObjLink>
+  </Object>
+  <Object>
+    <ObjCls>13</ObjCls>
+    <ObjName>WWClientes</ObjName>
+    <ObjDesc>Clientes</ObjDesc>
+    <ObjLink>wwclientes.aspx</ObjLink>
+  </Object>
+  <Object>
+    <ObjCls>13</ObjCls>
+    <ObjName>WWDetalleFactura</ObjName>
+    <ObjDesc>Detalle Facturas</ObjDesc>
+    <ObjLink>wwdetallefactura.aspx</ObjLink>
+  </Object>
+  <Object>
+    <ObjCls>13</ObjCls>
+    <ObjName>WWEmpleados</ObjName>
+    <ObjDesc>Empleadoss</ObjDesc>
+    <ObjLink>wwempleados.aspx</ObjLink>
+  </Object>
+  <Object>
+    <ObjCls>13</ObjCls>
+    <ObjName>WWFacturas</ObjName>
+    <ObjDesc>Facturas</ObjDesc>
+    <ObjLink>wwfacturas.aspx</ObjLink>
+  </Object>
+  <Object>
+    <ObjCls>13</ObjCls>
+    <ObjName>WWProveedores</ObjName>
+    <ObjDesc>Proveedores</ObjDesc>
+    <ObjLink>wwproveedores.aspx</ObjLink>
+  </Object>
+  <Dashboards>
+    <Android>
+      <Name>
+      </Name>
+      <URI>https://trialapps3.genexus.com/Id1c6c5692abc303f31880b531937fa5b4/.apk</URI>
+    </Android>
+  </Dashboards>
+</Objects>

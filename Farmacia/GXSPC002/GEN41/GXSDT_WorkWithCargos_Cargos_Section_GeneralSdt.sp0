@@ -1,0 +1,39 @@
+ 
+spec_i([ sdt,[ 26,1000000,0 ],'WorkWithCargos_Cargos_Section_GeneralSdt','WorkWithCargos_Cargos_Section_GeneralSdt',0,eng,'18_0_10-184260' ]).
+ 
+struct_dt_i([ 26,1000000,0 ],name,'WorkWithCargos_Cargos_Section_GeneralSdt').
+struct_dt_i([ 26,1000000,0 ],camelname,'WorkWithCargos_Cargos_Section_GeneralSdt').
+struct_dt_i([ 26,1000000,0 ],camelnameex,'WorkWithCargos_Cargos_Section_GeneralSdt').
+struct_dt_i([ 26,1000000,0 ],collection,'False').
+struct_dt_i([ 26,1000000,0 ],wwsd_sdt,'True').
+struct_dt_i([ 26,1000000,0 ],panel,[ 'Cargos.Section.General' ]).
+struct_dt_i([ 26,1000000,0 ],key,[ 5,[ 17 ],[ 5,1,'Cargos' ] ]).
+struct_dt_i([ 26,1000000,0 ],modified,yes).
+struct_dt_i([ 26,1000000,0 ],fullname,'WorkWithCargos_Cargos_Section_GeneralSdt').
+ 
+struct_dt_elem_i([ 26,1000000,0 ],1,name,'Cargoscodigo').
+struct_dt_elem_i([ 26,1000000,0 ],1,camelname,'CargosCodigo').
+struct_dt_elem_i([ 26,1000000,0 ],1,type,[ 4,8,0 ]).
+struct_dt_elem_i([ 26,1000000,0 ],1,length,8).
+struct_dt_elem_i([ 26,1000000,0 ],1,decimals,0).
+struct_dt_elem_i([ 26,1000000,0 ],1,sign,0).
+struct_dt_elem_i([ 26,1000000,0 ],1,collection,'False').
+struct_dt_elem_i([ 26,1000000,0 ],1,islevel,'False').
+struct_dt_elem_i([ 26,1000000,0 ],2,name,'Cargoscargo').
+struct_dt_elem_i([ 26,1000000,0 ],2,camelname,'CargosCargo').
+struct_dt_elem_i([ 26,1000000,0 ],2,type,[ 5,30,0 ]).
+struct_dt_elem_i([ 26,1000000,0 ],2,length,30).
+struct_dt_elem_i([ 26,1000000,0 ],2,decimals,0).
+struct_dt_elem_i([ 26,1000000,0 ],2,sign,0).
+struct_dt_elem_i([ 26,1000000,0 ],2,collection,'False').
+struct_dt_elem_i([ 26,1000000,0 ],2,islevel,'False').
+struct_dt_elem_i([ 26,1000000,0 ],1,attributeid,'17').
+struct_dt_elem_i([ 26,1000000,0 ],2,attributeid,'16').
+ 
+ 
+ 
+ 
+ 
+ 
+module_info_i('GeneXus\SD','CSHARP_NAME_SPACE','GeneXus.Core').
+module_info_i('GeneXus\SD','AssemblyName','GeneXus.dll').

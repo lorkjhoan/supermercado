@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Dependencies type="name" name="WorkWithClientes_Clientes_Section_General">
+  <Table name="Clientes" />
+</Dependencies>

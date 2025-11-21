@@ -1,0 +1,134 @@
+
+<SdtSpec>
+<mainid>[ 26,1000000,0 ]</mainid>
+<Level>
+<id>[ 26,1000000,0 ]</id>
+<name>Gx0080sd_Level_Detail_Grid1Sdt</name>
+<camelname>Gx0080sd_Level_Detail_Grid1Sdt</camelname>
+<camelnameex>Gx0080sd_Level_Detail_Grid1Sdt</camelnameex>
+<collection>True</collection>
+<datatype>[ 26,1000000,1 ]</datatype>
+<JsonCollectionSerialization>idXmlCollectionSequence</JsonCollectionSerialization>
+<wwsd_sdt>True</wwsd_sdt>
+<panel>[ 'Level.Detail' ]</panel>
+<key>[ 8,[ 29 ],[ 7,1,'Facturas' ] ]</key>
+<modified>yes</modified>
+<fullname>Gx0080sd_Level_Detail_Grid1Sdt</fullname></Level>
+<Level>
+<id>[ 26,1000000,1 ]</id>
+<name>Item</name>
+<camelname>Item</camelname>
+<camelnameex>Item</camelnameex>
+<modified>yes</modified>
+<fullname>Gx0080sd_Level_Detail_Grid1Sdt.Item</fullname>
+<members>
+<member>
+<name>Facturascodigo</name>
+<camelname>FacturasCodigo</camelname>
+<type>[ 4,8,0 ]</type>
+<length>8</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>29</attributeid></member>
+<member>
+<name>Facturasfecha</name>
+<camelname>FacturasFecha</camelname>
+<type>[ 6,8,0 ]</type>
+<length>8</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>30</attributeid></member>
+<member>
+<name>Facturastotal</name>
+<camelname>FacturasTotal</camelname>
+<type>[ 4,9,2 ]</type>
+<length>9</length>
+<decimals>2</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>31</attributeid></member>
+<member>
+<name>Clientesdocumento</name>
+<camelname>ClientesDocumento</camelname>
+<type>[ 4,8,0 ]</type>
+<length>8</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>18</attributeid></member></members></Level>
+<Services>
+<AfterFilter>
+<PromptName>Gx0060sd</PromptName>
+<AfterPromptName>AfterFilterClientesDocumento</AfterPromptName>
+<Inputs>
+<Attribute>
+<AttriId>18</AttriId>
+<AttriName>ClientesDocumento</AttriName>
+<Description>Clientes Documento</Description></Attribute></Inputs>
+<Outputs>
+<Attribute>
+<AttriId>19</AttriId>
+<AttriName>ClientesNombres</AttriName>
+<Description>Clientes Nombres</Description></Attribute></Outputs></AfterFilter>
+<AfterFilter>
+<PromptName>Gx0040sd</PromptName>
+<AfterPromptName>AfterFilterEmpleadosCodigo</AfterPromptName>
+<Inputs>
+<Attribute>
+<AttriId>12</AttriId>
+<AttriName>EmpleadosCodigo</AttriName>
+<Description>Empleados Codigo</Description></Attribute></Inputs>
+<Outputs>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>EmpleadosNombres</AttriName>
+<Description>Empleados Nombres</Description></Attribute></Outputs></AfterFilter></Services>
+<Prompts>
+<FilterPrompt>
+<PromptName>Gx0060sd</PromptName>
+<TableId>6</TableId>
+<TableName>Clientes</TableName>
+<Parameter>
+<Type>Out</Type>
+<Attribute>
+<AttriId>18</AttriId>
+<AttriName>ClientesDocumento</AttriName>
+<Description>Clientes Documento</Description></Attribute></Parameter>
+<Parameter>
+<Type>Extra</Type>
+<Attribute>
+<AttriId>19</AttriId>
+<AttriName>ClientesNombres</AttriName>
+<Description>Clientes Nombres</Description></Attribute></Parameter></FilterPrompt>
+<FilterPrompt>
+<PromptName>Gx0040sd</PromptName>
+<TableId>4</TableId>
+<TableName>Empleados</TableName>
+<Parameter>
+<Type>Out</Type>
+<Attribute>
+<AttriId>12</AttriId>
+<AttriName>EmpleadosCodigo</AttriName>
+<Description>Empleados Codigo</Description></Attribute></Parameter>
+<Parameter>
+<Type>Extra</Type>
+<Attribute>
+<AttriId>13</AttriId>
+<AttriName>EmpleadosNombres</AttriName>
+<Description>Empleados Nombres</Description></Attribute></Parameter></FilterPrompt></Prompts>
+<TableAccess>
+<Table>
+<Id>8</Id>
+<Name>Facturas</Name>
+<Read>y</Read>
+<Insert>n</Insert>
+<Update>n</Update>
+<Delete>n</Delete>
+<IsBase>y</IsBase></Table></TableAccess>
+<XRef></XRef></SdtSpec>

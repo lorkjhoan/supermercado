@@ -1,0 +1,7 @@
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_Gx0010sd_Level_Detail\bin\Release\net8.0\sdsvc_gx0010sd_level_detail.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_Gx0010sd_Level_Detail\obj\Release\net8.0\sdsvc_Gx0010sd_Level_Detail.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_Gx0010sd_Level_Detail\obj\Release\net8.0\sdsvc_Gx0010sd_Level_Detail.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_Gx0010sd_Level_Detail\obj\Release\net8.0\sdsvc_Gx0010sd_Level_Detail.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_Gx0010sd_Level_Detail\obj\Release\net8.0\sdsvc_gx0010sd_level_detail.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_Gx0010sd_Level_Detail\obj\Release\net8.0\refint\sdsvc_gx0010sd_level_detail.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_Gx0010sd_Level_Detail\obj\Release\net8.0\ref\sdsvc_gx0010sd_level_detail.dll

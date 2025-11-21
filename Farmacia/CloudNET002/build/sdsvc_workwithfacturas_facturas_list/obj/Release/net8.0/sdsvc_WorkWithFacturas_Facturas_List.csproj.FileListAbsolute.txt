@@ -1,0 +1,7 @@
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithFacturas_Facturas_List\bin\Release\net8.0\sdsvc_workwithfacturas_facturas_list.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithFacturas_Facturas_List\obj\Release\net8.0\sdsvc_WorkWithFacturas_Facturas_List.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithFacturas_Facturas_List\obj\Release\net8.0\sdsvc_WorkWithFacturas_Facturas_List.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithFacturas_Facturas_List\obj\Release\net8.0\sdsvc_WorkWithFacturas_Facturas_List.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithFacturas_Facturas_List\obj\Release\net8.0\sdsvc_workwithfacturas_facturas_list.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithFacturas_Facturas_List\obj\Release\net8.0\refint\sdsvc_workwithfacturas_facturas_list.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithFacturas_Facturas_List\obj\Release\net8.0\ref\sdsvc_workwithfacturas_facturas_list.dll

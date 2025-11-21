@@ -1,0 +1,58 @@
+swagger: '2.0'
+info:
+  title: "sdsvc_WorkWithProducto_Producto_List"
+  description: "sdsvc_WorkWithProducto_Producto_List"
+  version: "20251118050847"
+host: trialapps3.genexus.com
+schemes:
+  - https
+basePath: /Id1c6c5692abc303f31880b531937fa5b4/
+produces:
+  - application/json
+paths:
+  /sdsvc_WorkWithProducto_Producto_List/AfterFilterCategoriaProductoCodigo:
+    get:
+      tags:
+        - sdsvc_WorkWithProducto_Producto_List  
+      operationId: "sdsvc_WorkWithProducto_Producto_List.AfterFilterCategoriaProductoCodigo"
+      summary: "AfterFilterCategoriaProductoCodigo"
+      parameters:
+        - name: "Pmpt_Categoriaproductocodigo"
+          in: "query"
+          required: false
+          type: "integer"
+          format: "int32"
+      
+      responses:
+        200:
+          description: "Successful operation"
+          schema:
+            type: "string"
+
+        404:
+          description: "Not found"
+
+  /sdsvc_WorkWithProducto_Producto_List/AfterFilterProveedoresCodigo:
+    get:
+      tags:
+        - sdsvc_WorkWithProducto_Producto_List  
+      operationId: "sdsvc_WorkWithProducto_Producto_List.AfterFilterProveedoresCodigo"
+      summary: "AfterFilterProveedoresCodigo"
+      parameters:
+        - name: "Pmpt_Proveedorescodigo"
+          in: "query"
+          required: false
+          type: "integer"
+          format: "int64"
+      
+      responses:
+        200:
+          description: "Successful operation"
+          schema:
+            type: "string"
+
+        404:
+          description: "Not found"
+
+definitions:
+  

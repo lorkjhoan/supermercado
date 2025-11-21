@@ -1,0 +1,4276 @@
+openapi: 3.0.0
+info:
+  title: "Farmacia"
+  version: "20251118050847"
+servers:
+  - url: https://trialapps3.genexus.com/Id1c6c5692abc303f31880b531937fa5b4/rest
+paths:
+  /Cargos/{CargosCodigo}:
+    get:
+      tags:
+        - Cargos
+      operationId: "GetCargos"
+      summary: "Find an existing Cargos"
+      parameters:
+        - name: "CargosCodigo"
+          in: "path"
+          description: "Cargos Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Cargos"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+    post:
+      tags:
+        - Cargos
+      operationId: "InsertCargos"
+      summary: "Add a new Cargos"
+      parameters:
+        - name: "CargosCodigo"
+          in: "path"
+          description: "Cargos Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      requestBody:
+        description: "Cargos properties"
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/Cargos"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Cargos"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        201:
+          description: "Created"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Cargos"
+    put:
+      tags:
+        - Cargos
+      operationId: "UpdateCargos"
+      summary: "Update an existing Cargos"
+      parameters:
+        - name: "CargosCodigo"
+          in: "path"
+          description: "Cargos Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      requestBody:
+        description: "Cargos properties"
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/Cargos"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Cargos"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        409:
+          description: "Cargos was changed"
+    delete:
+      tags:
+        - Cargos
+      operationId: "DeleteCargos"
+      summary: "Delete an existing Cargos"
+      parameters:
+        - name: "CargosCodigo"
+          in: "path"
+          description: "Cargos Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Cargos"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        204:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Cargos"
+  /CategoriaProducto/{CategoriaProductoCodigo}:
+    get:
+      tags:
+        - CategoriaProducto
+      operationId: "GetCategoriaProducto"
+      summary: "Find an existing CategoriaProducto"
+      parameters:
+        - name: "CategoriaProductoCodigo"
+          in: "path"
+          description: "Categoria Producto Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int32"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CategoriaProducto"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+    post:
+      tags:
+        - CategoriaProducto
+      operationId: "InsertCategoriaProducto"
+      summary: "Add a new CategoriaProducto"
+      parameters:
+        - name: "CategoriaProductoCodigo"
+          in: "path"
+          description: "Categoria Producto Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int32"
+      requestBody:
+        description: "CategoriaProducto properties"
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CategoriaProducto"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CategoriaProducto"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        201:
+          description: "Created"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CategoriaProducto"
+    put:
+      tags:
+        - CategoriaProducto
+      operationId: "UpdateCategoriaProducto"
+      summary: "Update an existing CategoriaProducto"
+      parameters:
+        - name: "CategoriaProductoCodigo"
+          in: "path"
+          description: "Categoria Producto Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int32"
+      requestBody:
+        description: "CategoriaProducto properties"
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CategoriaProducto"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CategoriaProducto"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        409:
+          description: "CategoriaProducto was changed"
+    delete:
+      tags:
+        - CategoriaProducto
+      operationId: "DeleteCategoriaProducto"
+      summary: "Delete an existing CategoriaProducto"
+      parameters:
+        - name: "CategoriaProductoCodigo"
+          in: "path"
+          description: "Categoria Producto Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int32"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CategoriaProducto"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        204:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CategoriaProducto"
+  /Clientes/{ClientesDocumento}:
+    get:
+      tags:
+        - Clientes
+      operationId: "GetClientes"
+      summary: "Find an existing Clientes"
+      parameters:
+        - name: "ClientesDocumento"
+          in: "path"
+          description: "Clientes Documento"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Clientes"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+    post:
+      tags:
+        - Clientes
+      operationId: "InsertClientes"
+      summary: "Add a new Clientes"
+      parameters:
+        - name: "ClientesDocumento"
+          in: "path"
+          description: "Clientes Documento"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      requestBody:
+        description: "Clientes properties"
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/Clientes"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Clientes"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        201:
+          description: "Created"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Clientes"
+    put:
+      tags:
+        - Clientes
+      operationId: "UpdateClientes"
+      summary: "Update an existing Clientes"
+      parameters:
+        - name: "ClientesDocumento"
+          in: "path"
+          description: "Clientes Documento"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      requestBody:
+        description: "Clientes properties"
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/Clientes"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Clientes"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        409:
+          description: "Clientes was changed"
+    delete:
+      tags:
+        - Clientes
+      operationId: "DeleteClientes"
+      summary: "Delete an existing Clientes"
+      parameters:
+        - name: "ClientesDocumento"
+          in: "path"
+          description: "Clientes Documento"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Clientes"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        204:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Clientes"
+  /DetalleFactura/{DetalleFacturaCodigo}:
+    get:
+      tags:
+        - DetalleFactura
+      operationId: "GetDetalleFactura"
+      summary: "Find an existing DetalleFactura"
+      parameters:
+        - name: "DetalleFacturaCodigo"
+          in: "path"
+          description: "Detalle Factura Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DetalleFactura"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+    post:
+      tags:
+        - DetalleFactura
+      operationId: "InsertDetalleFactura"
+      summary: "Add a new DetalleFactura"
+      parameters:
+        - name: "DetalleFacturaCodigo"
+          in: "path"
+          description: "Detalle Factura Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      requestBody:
+        description: "DetalleFactura properties"
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/DetalleFactura"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DetalleFactura"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        201:
+          description: "Created"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DetalleFactura"
+    put:
+      tags:
+        - DetalleFactura
+      operationId: "UpdateDetalleFactura"
+      summary: "Update an existing DetalleFactura"
+      parameters:
+        - name: "DetalleFacturaCodigo"
+          in: "path"
+          description: "Detalle Factura Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      requestBody:
+        description: "DetalleFactura properties"
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/DetalleFactura"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DetalleFactura"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        409:
+          description: "DetalleFactura was changed"
+    delete:
+      tags:
+        - DetalleFactura
+      operationId: "DeleteDetalleFactura"
+      summary: "Delete an existing DetalleFactura"
+      parameters:
+        - name: "DetalleFacturaCodigo"
+          in: "path"
+          description: "Detalle Factura Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DetalleFactura"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        204:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DetalleFactura"
+  /Empleados/{EmpleadosCodigo}:
+    get:
+      tags:
+        - Empleados
+      operationId: "GetEmpleados"
+      summary: "Find an existing Empleados"
+      parameters:
+        - name: "EmpleadosCodigo"
+          in: "path"
+          description: "Empleados Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Empleados"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+    post:
+      tags:
+        - Empleados
+      operationId: "InsertEmpleados"
+      summary: "Add a new Empleados"
+      parameters:
+        - name: "EmpleadosCodigo"
+          in: "path"
+          description: "Empleados Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      requestBody:
+        description: "Empleados properties"
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/Empleados"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Empleados"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        201:
+          description: "Created"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Empleados"
+    put:
+      tags:
+        - Empleados
+      operationId: "UpdateEmpleados"
+      summary: "Update an existing Empleados"
+      parameters:
+        - name: "EmpleadosCodigo"
+          in: "path"
+          description: "Empleados Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      requestBody:
+        description: "Empleados properties"
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/Empleados"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Empleados"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        409:
+          description: "Empleados was changed"
+    delete:
+      tags:
+        - Empleados
+      operationId: "DeleteEmpleados"
+      summary: "Delete an existing Empleados"
+      parameters:
+        - name: "EmpleadosCodigo"
+          in: "path"
+          description: "Empleados Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Empleados"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        204:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Empleados"
+  /Facturas/{FacturasCodigo}:
+    get:
+      tags:
+        - Facturas
+      operationId: "GetFacturas"
+      summary: "Find an existing Facturas"
+      parameters:
+        - name: "FacturasCodigo"
+          in: "path"
+          description: "Facturas Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Facturas"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+    post:
+      tags:
+        - Facturas
+      operationId: "InsertFacturas"
+      summary: "Add a new Facturas"
+      parameters:
+        - name: "FacturasCodigo"
+          in: "path"
+          description: "Facturas Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      requestBody:
+        description: "Facturas properties"
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/Facturas"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Facturas"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        201:
+          description: "Created"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Facturas"
+    put:
+      tags:
+        - Facturas
+      operationId: "UpdateFacturas"
+      summary: "Update an existing Facturas"
+      parameters:
+        - name: "FacturasCodigo"
+          in: "path"
+          description: "Facturas Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      requestBody:
+        description: "Facturas properties"
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/Facturas"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Facturas"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        409:
+          description: "Facturas was changed"
+    delete:
+      tags:
+        - Facturas
+      operationId: "DeleteFacturas"
+      summary: "Delete an existing Facturas"
+      parameters:
+        - name: "FacturasCodigo"
+          in: "path"
+          description: "Facturas Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Facturas"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        204:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Facturas"
+  /Producto/gxobject:
+    post:
+      tags:
+        - Producto
+      operationId: "UploadProducto"
+      summary: "Upload a binary for Producto"
+      responses:
+        200:
+          description: "Successful operation"
+        400:
+          description: "Bad request"
+        500:
+          description: "Internal Server Error"
+  /Producto/{ProductoCodigo}:
+    get:
+      tags:
+        - Producto
+      operationId: "GetProducto"
+      summary: "Find an existing Producto"
+      parameters:
+        - name: "ProductoCodigo"
+          in: "path"
+          description: "Producto Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Producto"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+    post:
+      tags:
+        - Producto
+      operationId: "InsertProducto"
+      summary: "Add a new Producto"
+      parameters:
+        - name: "ProductoCodigo"
+          in: "path"
+          description: "Producto Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      requestBody:
+        description: "Producto properties"
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/Producto"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Producto"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        201:
+          description: "Created"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Producto"
+    put:
+      tags:
+        - Producto
+      operationId: "UpdateProducto"
+      summary: "Update an existing Producto"
+      parameters:
+        - name: "ProductoCodigo"
+          in: "path"
+          description: "Producto Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      requestBody:
+        description: "Producto properties"
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/Producto"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Producto"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        409:
+          description: "Producto was changed"
+    delete:
+      tags:
+        - Producto
+      operationId: "DeleteProducto"
+      summary: "Delete an existing Producto"
+      parameters:
+        - name: "ProductoCodigo"
+          in: "path"
+          description: "Producto Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Producto"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        204:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Producto"
+  /Proveedores/{ProveedoresCodigo}:
+    get:
+      tags:
+        - Proveedores
+      operationId: "GetProveedores"
+      summary: "Find an existing Proveedores"
+      parameters:
+        - name: "ProveedoresCodigo"
+          in: "path"
+          description: "Proveedores Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Proveedores"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+    post:
+      tags:
+        - Proveedores
+      operationId: "InsertProveedores"
+      summary: "Add a new Proveedores"
+      parameters:
+        - name: "ProveedoresCodigo"
+          in: "path"
+          description: "Proveedores Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      requestBody:
+        description: "Proveedores properties"
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/Proveedores"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Proveedores"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        201:
+          description: "Created"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Proveedores"
+    put:
+      tags:
+        - Proveedores
+      operationId: "UpdateProveedores"
+      summary: "Update an existing Proveedores"
+      parameters:
+        - name: "ProveedoresCodigo"
+          in: "path"
+          description: "Proveedores Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      requestBody:
+        description: "Proveedores properties"
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/Proveedores"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Proveedores"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        409:
+          description: "Proveedores was changed"
+    delete:
+      tags:
+        - Proveedores
+      operationId: "DeleteProveedores"
+      summary: "Delete an existing Proveedores"
+      parameters:
+        - name: "ProveedoresCodigo"
+          in: "path"
+          description: "Proveedores Codigo"
+          required: true
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Proveedores"
+        404:
+          description: "Data with the specified key could not be found"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        400:
+          description: "Bad request"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        500:
+          description: "Internal server error"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GxJsonError"
+        204:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Proveedores"
+  /General/Services/DirectionsServiceRequest:
+    post:
+      tags:
+        - General.Services
+      operationId: "General.Services.DirectionsServiceRequest"
+      summary: "Directions Service Request"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/General.Services.DirectionsServiceRequestInput"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/General.Services.DirectionsServiceRequestOutput"
+        404:
+          description: "Not found"
+  /General/Services/GxAfterEventReplicator:
+    post:
+      tags:
+        - General.Services
+      operationId: "General.Services.GxAfterEventReplicator"
+      summary: "Gx After Event Replicator"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/General.Services.GxAfterEventReplicatorInput"
+      responses:
+        200:
+          description: "Successful operation"
+        404:
+          description: "Not found"
+  /General/Services/GxBeforeEventReplicator:
+    post:
+      tags:
+        - General.Services
+      operationId: "General.Services.GxBeforeEventReplicator"
+      summary: "Gx Before Event Replicator"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/General.Services.GxBeforeEventReplicatorInput"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/General.Services.GxBeforeEventReplicatorOutput"
+        404:
+          description: "Not found"
+  /General/Services/GxOnPendingEventFailed:
+    post:
+      tags:
+        - General.Services
+      operationId: "General.Services.GxOnPendingEventFailed"
+      summary: "Gx On Pending Event Failed"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/General.Services.GxOnPendingEventFailedInput"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/General.Services.GxOnPendingEventFailedOutput"
+        404:
+          description: "Not found"
+  /General/Services/NotificationsRegistrationHandler:
+    post:
+      tags:
+        - General.Services
+      operationId: "General.Services.NotificationsRegistrationHandler"
+      summary: "Notifications Registration Handler"
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/General.Services.NotificationsRegistrationHandlerInput"
+      responses:
+        200:
+          description: "Successful operation"
+        404:
+          description: "Not found"
+  /Gx0010sd_Level_Detail_Grid1:
+    get:
+      tags:
+        - Gx0010sd_Level_Detail_Grid1
+      operationId: "Gx0010sd_Level_Detail_Grid1"
+      summary: "Gx0010sd_Level_Detail_Grid1"
+      parameters:
+        - name: "Pproductocodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Searchtext"
+          in: "query"
+          required: false
+          schema:
+            type: "string"
+        - name: "Cproductocodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Cproductoprecio"
+          in: "query"
+          required: false
+          schema:
+            type: "number"
+            format: "double"
+        - name: "Cproductocantidad"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int32"
+        - name: "Ccategoriaproductocodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int32"
+        - name: "Cproveedorescodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Start"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Count"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Gx0010sd_Level_Detail_Grid1Sdt_Item"  
+        404:
+          description: "Not found"
+  /Gx0020sd_Level_Detail_Grid1:
+    get:
+      tags:
+        - Gx0020sd_Level_Detail_Grid1
+      operationId: "Gx0020sd_Level_Detail_Grid1"
+      summary: "Gx0020sd_Level_Detail_Grid1"
+      parameters:
+        - name: "Pcategoriaproductocodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int32"
+        - name: "Ccategoriaproductocodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int32"
+        - name: "Start"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Count"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Gx0020sd_Level_Detail_Grid1Sdt_Item"  
+        404:
+          description: "Not found"
+  /Gx0040sd_Level_Detail_Grid1:
+    get:
+      tags:
+        - Gx0040sd_Level_Detail_Grid1
+      operationId: "Gx0040sd_Level_Detail_Grid1"
+      summary: "Gx0040sd_Level_Detail_Grid1"
+      parameters:
+        - name: "Pempleadoscodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Searchtext"
+          in: "query"
+          required: false
+          schema:
+            type: "string"
+        - name: "Cempleadoscodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Ccargoscodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Start"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Count"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Gx0040sd_Level_Detail_Grid1Sdt_Item"  
+        404:
+          description: "Not found"
+  /Gx0050sd_Level_Detail_Grid1:
+    get:
+      tags:
+        - Gx0050sd_Level_Detail_Grid1
+      operationId: "Gx0050sd_Level_Detail_Grid1"
+      summary: "Gx0050sd_Level_Detail_Grid1"
+      parameters:
+        - name: "Pcargoscodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Searchtext"
+          in: "query"
+          required: false
+          schema:
+            type: "string"
+        - name: "Ccargoscodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Start"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Count"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Gx0050sd_Level_Detail_Grid1Sdt_Item"  
+        404:
+          description: "Not found"
+  /Gx0060sd_Level_Detail_Grid1:
+    get:
+      tags:
+        - Gx0060sd_Level_Detail_Grid1
+      operationId: "Gx0060sd_Level_Detail_Grid1"
+      summary: "Gx0060sd_Level_Detail_Grid1"
+      parameters:
+        - name: "Pclientesdocumento"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Searchtext"
+          in: "query"
+          required: false
+          schema:
+            type: "string"
+        - name: "Cclientesdocumento"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Start"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Count"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Gx0060sd_Level_Detail_Grid1Sdt_Item"  
+        404:
+          description: "Not found"
+  /Gx0070sd_Level_Detail_Grid1:
+    get:
+      tags:
+        - Gx0070sd_Level_Detail_Grid1
+      operationId: "Gx0070sd_Level_Detail_Grid1"
+      summary: "Gx0070sd_Level_Detail_Grid1"
+      parameters:
+        - name: "Pproveedorescodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Searchtext"
+          in: "query"
+          required: false
+          schema:
+            type: "string"
+        - name: "Cproveedorescodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Start"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Count"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Gx0070sd_Level_Detail_Grid1Sdt_Item"  
+        404:
+          description: "Not found"
+  /Gx0080sd_Level_Detail_Grid1:
+    get:
+      tags:
+        - Gx0080sd_Level_Detail_Grid1
+      operationId: "Gx0080sd_Level_Detail_Grid1"
+      summary: "Gx0080sd_Level_Detail_Grid1"
+      parameters:
+        - name: "Pfacturascodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Cfacturascodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Cfacturasfecha"
+          in: "query"
+          required: false
+          schema:
+            type: "string"
+            format: "date"
+        - name: "Cfacturastotal"
+          in: "query"
+          required: false
+          schema:
+            type: "number"
+            format: "double"
+        - name: "Cclientesdocumento"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Cempleadoscodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Start"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Count"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Gx0080sd_Level_Detail_Grid1Sdt_Item"  
+        404:
+          description: "Not found"
+  /WorkWithCargos_Cargos_List_Grid1:
+    get:
+      tags:
+        - WorkWithCargos_Cargos_List_Grid1
+      operationId: "WorkWithCargos_Cargos_List_Grid1"
+      summary: "WorkWithCargos_Cargos_List_Grid1"
+      parameters:
+        - name: "Searchtext"
+          in: "query"
+          required: false
+          schema:
+            type: "string"
+        - name: "Start"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Count"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/WorkWithCargos_Cargos_List_Grid1Sdt_Item"  
+        404:
+          description: "Not found"
+  /WorkWithCargos_Cargos_Detail:
+    get:
+      tags:
+        - WorkWithCargos_Cargos_Detail
+      operationId: "WorkWithCargos_Cargos_Detail"
+      summary: "WorkWithCargos_Cargos_Detail"
+      parameters:
+        - name: "Mode"
+          in: "query"
+          required: false
+          schema:
+            type: "string"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WorkWithCargos_Cargos_DetailSdt"  
+        404:
+          description: "Not found"
+  /WorkWithCargos_Cargos_Section_General:
+    get:
+      tags:
+        - WorkWithCargos_Cargos_Section_General
+      operationId: "WorkWithCargos_Cargos_Section_General"
+      summary: "WorkWithCargos_Cargos_Section_General"
+      parameters:
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WorkWithCargos_Cargos_Section_GeneralSdt"  
+        404:
+          description: "Not found"
+  /WorkWithCargos_Cargos_Section_Empleados_Grid1:
+    get:
+      tags:
+        - WorkWithCargos_Cargos_Section_Empleados_Grid1
+      operationId: "WorkWithCargos_Cargos_Section_Empleados_Grid1"
+      summary: "WorkWithCargos_Cargos_Section_Empleados_Grid1"
+      parameters:
+        - name: "Start"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Count"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/WorkWithCargos_Cargos_Section_Empleados_Grid1Sdt_Item"  
+        404:
+          description: "Not found"
+  /WorkWithCategoriaProducto_CategoriaProducto_List_Grid1:
+    get:
+      tags:
+        - WorkWithCategoriaProducto_CategoriaProducto_List_Grid1
+      operationId: "WorkWithCategoriaProducto_CategoriaProducto_List_Grid1"
+      summary: "WorkWithCategoriaProducto_CategoriaProducto_List_Grid1"
+      parameters:
+        - name: "Searchtext"
+          in: "query"
+          required: false
+          schema:
+            type: "string"
+        - name: "Start"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Count"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/WorkWithCategoriaProducto_CategoriaProducto_List_Grid1Sdt_Item"  
+        404:
+          description: "Not found"
+  /WorkWithCategoriaProducto_CategoriaProducto_Detail:
+    get:
+      tags:
+        - WorkWithCategoriaProducto_CategoriaProducto_Detail
+      operationId: "WorkWithCategoriaProducto_CategoriaProducto_Detail"
+      summary: "WorkWithCategoriaProducto_CategoriaProducto_Detail"
+      parameters:
+        - name: "Mode"
+          in: "query"
+          required: false
+          schema:
+            type: "string"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WorkWithCategoriaProducto_CategoriaProducto_DetailSdt"  
+        404:
+          description: "Not found"
+  /WorkWithCategoriaProducto_CategoriaProducto_Section_General:
+    get:
+      tags:
+        - WorkWithCategoriaProducto_CategoriaProducto_Section_General
+      operationId: "WorkWithCategoriaProducto_CategoriaProducto_Section_General"
+      summary: "WorkWithCategoriaProducto_CategoriaProducto_Section_General"
+      parameters:
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WorkWithCategoriaProducto_CategoriaProducto_Section_GeneralSdt"  
+        404:
+          description: "Not found"
+  /WorkWithCategoriaProducto_CategoriaProducto_Section_Producto_Grid1:
+    get:
+      tags:
+        - WorkWithCategoriaProducto_CategoriaProducto_Section_Producto_Grid1
+      operationId: "WorkWithCategoriaProducto_CategoriaProducto_Section_Producto_Grid1"
+      summary: "WorkWithCategoriaProducto_CategoriaProducto_Section_Producto_Grid1"
+      parameters:
+        - name: "Start"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Count"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/WorkWithCategoriaProducto_CategoriaProducto_Section_Producto_Grid1Sdt_Item"  
+        404:
+          description: "Not found"
+  /WorkWithClientes_Clientes_List_Grid1:
+    get:
+      tags:
+        - WorkWithClientes_Clientes_List_Grid1
+      operationId: "WorkWithClientes_Clientes_List_Grid1"
+      summary: "WorkWithClientes_Clientes_List_Grid1"
+      parameters:
+        - name: "Searchtext"
+          in: "query"
+          required: false
+          schema:
+            type: "string"
+        - name: "Start"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Count"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/WorkWithClientes_Clientes_List_Grid1Sdt_Item"  
+        404:
+          description: "Not found"
+  /WorkWithClientes_Clientes_Detail:
+    get:
+      tags:
+        - WorkWithClientes_Clientes_Detail
+      operationId: "WorkWithClientes_Clientes_Detail"
+      summary: "WorkWithClientes_Clientes_Detail"
+      parameters:
+        - name: "Mode"
+          in: "query"
+          required: false
+          schema:
+            type: "string"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WorkWithClientes_Clientes_DetailSdt"  
+        404:
+          description: "Not found"
+  /WorkWithClientes_Clientes_Section_General:
+    get:
+      tags:
+        - WorkWithClientes_Clientes_Section_General
+      operationId: "WorkWithClientes_Clientes_Section_General"
+      summary: "WorkWithClientes_Clientes_Section_General"
+      parameters:
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WorkWithClientes_Clientes_Section_GeneralSdt"  
+        404:
+          description: "Not found"
+  /WorkWithClientes_Clientes_Section_Facturas_Grid1:
+    get:
+      tags:
+        - WorkWithClientes_Clientes_Section_Facturas_Grid1
+      operationId: "WorkWithClientes_Clientes_Section_Facturas_Grid1"
+      summary: "WorkWithClientes_Clientes_Section_Facturas_Grid1"
+      parameters:
+        - name: "Start"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Count"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/WorkWithClientes_Clientes_Section_Facturas_Grid1Sdt_Item"  
+        404:
+          description: "Not found"
+  /WorkWithDetalleFactura_DetalleFactura_List_Grid1:
+    get:
+      tags:
+        - WorkWithDetalleFactura_DetalleFactura_List_Grid1
+      operationId: "WorkWithDetalleFactura_DetalleFactura_List_Grid1"
+      summary: "WorkWithDetalleFactura_DetalleFactura_List_Grid1"
+      parameters:
+        - name: "Cfacturascodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Cproductocodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Start"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Count"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/WorkWithDetalleFactura_DetalleFactura_List_Grid1Sdt_Item"  
+        404:
+          description: "Not found"
+  /WorkWithDetalleFactura_DetalleFactura_Detail:
+    get:
+      tags:
+        - WorkWithDetalleFactura_DetalleFactura_Detail
+      operationId: "WorkWithDetalleFactura_DetalleFactura_Detail"
+      summary: "WorkWithDetalleFactura_DetalleFactura_Detail"
+      parameters:
+        - name: "Mode"
+          in: "query"
+          required: false
+          schema:
+            type: "string"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WorkWithDetalleFactura_DetalleFactura_DetailSdt"  
+        404:
+          description: "Not found"
+  /WorkWithDetalleFactura_DetalleFactura_Section_General:
+    get:
+      tags:
+        - WorkWithDetalleFactura_DetalleFactura_Section_General
+      operationId: "WorkWithDetalleFactura_DetalleFactura_Section_General"
+      summary: "WorkWithDetalleFactura_DetalleFactura_Section_General"
+      parameters:
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WorkWithDetalleFactura_DetalleFactura_Section_GeneralSdt"  
+        404:
+          description: "Not found"
+  /WorkWithEmpleados_Empleados_List_Grid1:
+    get:
+      tags:
+        - WorkWithEmpleados_Empleados_List_Grid1
+      operationId: "WorkWithEmpleados_Empleados_List_Grid1"
+      summary: "WorkWithEmpleados_Empleados_List_Grid1"
+      parameters:
+        - name: "Searchtext"
+          in: "query"
+          required: false
+          schema:
+            type: "string"
+        - name: "Ccargoscodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Start"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Count"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/WorkWithEmpleados_Empleados_List_Grid1Sdt_Item"  
+        404:
+          description: "Not found"
+  /WorkWithEmpleados_Empleados_Detail:
+    get:
+      tags:
+        - WorkWithEmpleados_Empleados_Detail
+      operationId: "WorkWithEmpleados_Empleados_Detail"
+      summary: "WorkWithEmpleados_Empleados_Detail"
+      parameters:
+        - name: "Mode"
+          in: "query"
+          required: false
+          schema:
+            type: "string"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WorkWithEmpleados_Empleados_DetailSdt"  
+        404:
+          description: "Not found"
+  /WorkWithEmpleados_Empleados_Section_General:
+    get:
+      tags:
+        - WorkWithEmpleados_Empleados_Section_General
+      operationId: "WorkWithEmpleados_Empleados_Section_General"
+      summary: "WorkWithEmpleados_Empleados_Section_General"
+      parameters:
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WorkWithEmpleados_Empleados_Section_GeneralSdt"  
+        404:
+          description: "Not found"
+  /WorkWithEmpleados_Empleados_Section_Facturas_Grid1:
+    get:
+      tags:
+        - WorkWithEmpleados_Empleados_Section_Facturas_Grid1
+      operationId: "WorkWithEmpleados_Empleados_Section_Facturas_Grid1"
+      summary: "WorkWithEmpleados_Empleados_Section_Facturas_Grid1"
+      parameters:
+        - name: "Start"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Count"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/WorkWithEmpleados_Empleados_Section_Facturas_Grid1Sdt_Item"  
+        404:
+          description: "Not found"
+  /WorkWithFacturas_Facturas_List_Grid1:
+    get:
+      tags:
+        - WorkWithFacturas_Facturas_List_Grid1
+      operationId: "WorkWithFacturas_Facturas_List_Grid1"
+      summary: "WorkWithFacturas_Facturas_List_Grid1"
+      parameters:
+        - name: "Cfacturasfechafrom"
+          in: "query"
+          required: false
+          schema:
+            type: "string"
+            format: "date"
+        - name: "Cfacturasfechato"
+          in: "query"
+          required: false
+          schema:
+            type: "string"
+            format: "date"
+        - name: "Cclientesdocumento"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Cempleadoscodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Start"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Count"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/WorkWithFacturas_Facturas_List_Grid1Sdt_Item"  
+        404:
+          description: "Not found"
+  /WorkWithFacturas_Facturas_Detail:
+    get:
+      tags:
+        - WorkWithFacturas_Facturas_Detail
+      operationId: "WorkWithFacturas_Facturas_Detail"
+      summary: "WorkWithFacturas_Facturas_Detail"
+      parameters:
+        - name: "Mode"
+          in: "query"
+          required: false
+          schema:
+            type: "string"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WorkWithFacturas_Facturas_DetailSdt"  
+        404:
+          description: "Not found"
+  /WorkWithFacturas_Facturas_Section_General:
+    get:
+      tags:
+        - WorkWithFacturas_Facturas_Section_General
+      operationId: "WorkWithFacturas_Facturas_Section_General"
+      summary: "WorkWithFacturas_Facturas_Section_General"
+      parameters:
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WorkWithFacturas_Facturas_Section_GeneralSdt"  
+        404:
+          description: "Not found"
+  /WorkWithFacturas_Facturas_Section_DetalleFactura_Grid1:
+    get:
+      tags:
+        - WorkWithFacturas_Facturas_Section_DetalleFactura_Grid1
+      operationId: "WorkWithFacturas_Facturas_Section_DetalleFactura_Grid1"
+      summary: "WorkWithFacturas_Facturas_Section_DetalleFactura_Grid1"
+      parameters:
+        - name: "Start"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Count"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/WorkWithFacturas_Facturas_Section_DetalleFactura_Grid1Sdt_Item"  
+        404:
+          description: "Not found"
+  /WorkWithProducto_Producto_List_Grid1:
+    get:
+      tags:
+        - WorkWithProducto_Producto_List_Grid1
+      operationId: "WorkWithProducto_Producto_List_Grid1"
+      summary: "WorkWithProducto_Producto_List_Grid1"
+      parameters:
+        - name: "Searchtext"
+          in: "query"
+          required: false
+          schema:
+            type: "string"
+        - name: "Ccategoriaproductocodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int32"
+        - name: "Cproveedorescodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Start"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Count"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/WorkWithProducto_Producto_List_Grid1Sdt_Item"  
+        404:
+          description: "Not found"
+  /WorkWithProducto_Producto_Detail:
+    get:
+      tags:
+        - WorkWithProducto_Producto_Detail
+      operationId: "WorkWithProducto_Producto_Detail"
+      summary: "WorkWithProducto_Producto_Detail"
+      parameters:
+        - name: "Mode"
+          in: "query"
+          required: false
+          schema:
+            type: "string"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WorkWithProducto_Producto_DetailSdt"  
+        404:
+          description: "Not found"
+  /WorkWithProducto_Producto_Section_General:
+    get:
+      tags:
+        - WorkWithProducto_Producto_Section_General
+      operationId: "WorkWithProducto_Producto_Section_General"
+      summary: "WorkWithProducto_Producto_Section_General"
+      parameters:
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WorkWithProducto_Producto_Section_GeneralSdt"  
+        404:
+          description: "Not found"
+  /WorkWithProducto_Producto_Section_DetalleFactura_Grid1:
+    get:
+      tags:
+        - WorkWithProducto_Producto_Section_DetalleFactura_Grid1
+      operationId: "WorkWithProducto_Producto_Section_DetalleFactura_Grid1"
+      summary: "WorkWithProducto_Producto_Section_DetalleFactura_Grid1"
+      parameters:
+        - name: "Start"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Count"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/WorkWithProducto_Producto_Section_DetalleFactura_Grid1Sdt_Item"  
+        404:
+          description: "Not found"
+  /WorkWithProveedores_Proveedores_List_Grid1:
+    get:
+      tags:
+        - WorkWithProveedores_Proveedores_List_Grid1
+      operationId: "WorkWithProveedores_Proveedores_List_Grid1"
+      summary: "WorkWithProveedores_Proveedores_List_Grid1"
+      parameters:
+        - name: "Searchtext"
+          in: "query"
+          required: false
+          schema:
+            type: "string"
+        - name: "Start"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Count"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/WorkWithProveedores_Proveedores_List_Grid1Sdt_Item"  
+        404:
+          description: "Not found"
+  /WorkWithProveedores_Proveedores_Detail:
+    get:
+      tags:
+        - WorkWithProveedores_Proveedores_Detail
+      operationId: "WorkWithProveedores_Proveedores_Detail"
+      summary: "WorkWithProveedores_Proveedores_Detail"
+      parameters:
+        - name: "Mode"
+          in: "query"
+          required: false
+          schema:
+            type: "string"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WorkWithProveedores_Proveedores_DetailSdt"  
+        404:
+          description: "Not found"
+  /WorkWithProveedores_Proveedores_Section_General:
+    get:
+      tags:
+        - WorkWithProveedores_Proveedores_Section_General
+      operationId: "WorkWithProveedores_Proveedores_Section_General"
+      summary: "WorkWithProveedores_Proveedores_Section_General"
+      parameters:
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WorkWithProveedores_Proveedores_Section_GeneralSdt"  
+        404:
+          description: "Not found"
+  /WorkWithProveedores_Proveedores_Section_Producto_Grid1:
+    get:
+      tags:
+        - WorkWithProveedores_Proveedores_Section_Producto_Grid1
+      operationId: "WorkWithProveedores_Proveedores_Section_Producto_Grid1"
+      summary: "WorkWithProveedores_Proveedores_Section_Producto_Grid1"
+      parameters:
+        - name: "Start"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Count"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+        - name: "Gxid"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/WorkWithProveedores_Proveedores_Section_Producto_Grid1Sdt_Item"  
+        404:
+          description: "Not found"
+  /sdsvc_Gx0010sd_Level_Detail/AfterFilterCategoriaProductoCodigo:
+    get:
+      tags:
+        - sdsvc_Gx0010sd_Level_Detail  
+      operationId: "sdsvc_Gx0010sd_Level_Detail.AfterFilterCategoriaProductoCodigo"
+      summary: "AfterFilterCategoriaProductoCodigo"
+      parameters:
+        - name: "Pmpt_Categoriaproductocodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int32"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: "string"
+        404:
+          description: "Not found"
+  /sdsvc_Gx0010sd_Level_Detail/AfterFilterProveedoresCodigo:
+    get:
+      tags:
+        - sdsvc_Gx0010sd_Level_Detail  
+      operationId: "sdsvc_Gx0010sd_Level_Detail.AfterFilterProveedoresCodigo"
+      summary: "AfterFilterProveedoresCodigo"
+      parameters:
+        - name: "Pmpt_Proveedorescodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: "string"
+        404:
+          description: "Not found"
+  /sdsvc_Gx0040sd_Level_Detail/AfterFilterCargosCodigo:
+    get:
+      tags:
+        - sdsvc_Gx0040sd_Level_Detail  
+      operationId: "sdsvc_Gx0040sd_Level_Detail.AfterFilterCargosCodigo"
+      summary: "AfterFilterCargosCodigo"
+      parameters:
+        - name: "Pmpt_Cargoscodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: "string"
+        404:
+          description: "Not found"
+  /sdsvc_Gx0080sd_Level_Detail/AfterFilterClientesDocumento:
+    get:
+      tags:
+        - sdsvc_Gx0080sd_Level_Detail  
+      operationId: "sdsvc_Gx0080sd_Level_Detail.AfterFilterClientesDocumento"
+      summary: "AfterFilterClientesDocumento"
+      parameters:
+        - name: "Pmpt_Clientesdocumento"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: "string"
+        404:
+          description: "Not found"
+  /sdsvc_Gx0080sd_Level_Detail/AfterFilterEmpleadosCodigo:
+    get:
+      tags:
+        - sdsvc_Gx0080sd_Level_Detail  
+      operationId: "sdsvc_Gx0080sd_Level_Detail.AfterFilterEmpleadosCodigo"
+      summary: "AfterFilterEmpleadosCodigo"
+      parameters:
+        - name: "Pmpt_Empleadoscodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: "string"
+        404:
+          description: "Not found"
+  /sdsvc_WorkWithDetalleFactura_DetalleFactura_List/AfterFilterFacturasCodigo:
+    get:
+      tags:
+        - sdsvc_WorkWithDetalleFactura_DetalleFactura_List  
+      operationId: "sdsvc_WorkWithDetalleFactura_DetalleFactura_List.AfterFilterFacturasCodigo"
+      summary: "AfterFilterFacturasCodigo"
+      parameters:
+        - name: "Pmpt_Facturascodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: "string"
+        404:
+          description: "Not found"
+  /sdsvc_WorkWithDetalleFactura_DetalleFactura_List/AfterFilterProductoCodigo:
+    get:
+      tags:
+        - sdsvc_WorkWithDetalleFactura_DetalleFactura_List  
+      operationId: "sdsvc_WorkWithDetalleFactura_DetalleFactura_List.AfterFilterProductoCodigo"
+      summary: "AfterFilterProductoCodigo"
+      parameters:
+        - name: "Pmpt_Productocodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: "string"
+        404:
+          description: "Not found"
+  /sdsvc_WorkWithDetalleFactura_DetalleFactura_Section_General/AfterAttProductoCodigo:
+    get:
+      tags:
+        - sdsvc_WorkWithDetalleFactura_DetalleFactura_Section_General  
+      operationId: "sdsvc_WorkWithDetalleFactura_DetalleFactura_Section_General.AfterAttProductoCodigo"
+      summary: "AfterAttProductoCodigo"
+      parameters:
+        - name: "Pmpt_Productocodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: "string"
+        404:
+          description: "Not found"
+  /sdsvc_WorkWithEmpleados_Empleados_List/AfterFilterCargosCodigo:
+    get:
+      tags:
+        - sdsvc_WorkWithEmpleados_Empleados_List  
+      operationId: "sdsvc_WorkWithEmpleados_Empleados_List.AfterFilterCargosCodigo"
+      summary: "AfterFilterCargosCodigo"
+      parameters:
+        - name: "Pmpt_Cargoscodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: "string"
+        404:
+          description: "Not found"
+  /sdsvc_WorkWithEmpleados_Empleados_Section_General/AfterAttCargosCodigo:
+    get:
+      tags:
+        - sdsvc_WorkWithEmpleados_Empleados_Section_General  
+      operationId: "sdsvc_WorkWithEmpleados_Empleados_Section_General.AfterAttCargosCodigo"
+      summary: "AfterAttCargosCodigo"
+      parameters:
+        - name: "Pmpt_Cargoscodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: "string"
+        404:
+          description: "Not found"
+  /sdsvc_WorkWithFacturas_Facturas_List/AfterFilterClientesDocumento:
+    get:
+      tags:
+        - sdsvc_WorkWithFacturas_Facturas_List  
+      operationId: "sdsvc_WorkWithFacturas_Facturas_List.AfterFilterClientesDocumento"
+      summary: "AfterFilterClientesDocumento"
+      parameters:
+        - name: "Pmpt_Clientesdocumento"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: "string"
+        404:
+          description: "Not found"
+  /sdsvc_WorkWithFacturas_Facturas_List/AfterFilterEmpleadosCodigo:
+    get:
+      tags:
+        - sdsvc_WorkWithFacturas_Facturas_List  
+      operationId: "sdsvc_WorkWithFacturas_Facturas_List.AfterFilterEmpleadosCodigo"
+      summary: "AfterFilterEmpleadosCodigo"
+      parameters:
+        - name: "Pmpt_Empleadoscodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: "string"
+        404:
+          description: "Not found"
+  /sdsvc_WorkWithFacturas_Facturas_Section_General/AfterAttClientesDocumento:
+    get:
+      tags:
+        - sdsvc_WorkWithFacturas_Facturas_Section_General  
+      operationId: "sdsvc_WorkWithFacturas_Facturas_Section_General.AfterAttClientesDocumento"
+      summary: "AfterAttClientesDocumento"
+      parameters:
+        - name: "Pmpt_Clientesdocumento"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: "string"
+        404:
+          description: "Not found"
+  /sdsvc_WorkWithFacturas_Facturas_Section_General/AfterAttEmpleadosCodigo:
+    get:
+      tags:
+        - sdsvc_WorkWithFacturas_Facturas_Section_General  
+      operationId: "sdsvc_WorkWithFacturas_Facturas_Section_General.AfterAttEmpleadosCodigo"
+      summary: "AfterAttEmpleadosCodigo"
+      parameters:
+        - name: "Pmpt_Empleadoscodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: "string"
+        404:
+          description: "Not found"
+  /sdsvc_WorkWithProducto_Producto_List/AfterFilterCategoriaProductoCodigo:
+    get:
+      tags:
+        - sdsvc_WorkWithProducto_Producto_List  
+      operationId: "sdsvc_WorkWithProducto_Producto_List.AfterFilterCategoriaProductoCodigo"
+      summary: "AfterFilterCategoriaProductoCodigo"
+      parameters:
+        - name: "Pmpt_Categoriaproductocodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int32"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: "string"
+        404:
+          description: "Not found"
+  /sdsvc_WorkWithProducto_Producto_List/AfterFilterProveedoresCodigo:
+    get:
+      tags:
+        - sdsvc_WorkWithProducto_Producto_List  
+      operationId: "sdsvc_WorkWithProducto_Producto_List.AfterFilterProveedoresCodigo"
+      summary: "AfterFilterProveedoresCodigo"
+      parameters:
+        - name: "Pmpt_Proveedorescodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: "string"
+        404:
+          description: "Not found"
+  /sdsvc_WorkWithProducto_Producto_Section_General/AfterAttCategoriaProductoCodigo:
+    get:
+      tags:
+        - sdsvc_WorkWithProducto_Producto_Section_General  
+      operationId: "sdsvc_WorkWithProducto_Producto_Section_General.AfterAttCategoriaProductoCodigo"
+      summary: "AfterAttCategoriaProductoCodigo"
+      parameters:
+        - name: "Pmpt_Categoriaproductocodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int32"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: "string"
+        404:
+          description: "Not found"
+  /sdsvc_WorkWithProducto_Producto_Section_General/AfterAttProveedoresCodigo:
+    get:
+      tags:
+        - sdsvc_WorkWithProducto_Producto_Section_General  
+      operationId: "sdsvc_WorkWithProducto_Producto_Section_General.AfterAttProveedoresCodigo"
+      summary: "AfterAttProveedoresCodigo"
+      parameters:
+        - name: "Pmpt_Proveedorescodigo"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            format: "int64"
+      responses:
+        200:
+          description: "Successful operation"
+          content:
+            application/json:
+              schema:
+                type: "string"
+        404:
+          description: "Not found"
+components:
+  schemas:
+    Cargos:
+      properties:
+        CargosCodigo:
+          description: "Cargos Codigo"
+          type: "integer"
+          format: "int64"
+        CargosCargo:
+          description: "Cargos Cargo"
+          type: "string"
+        gx_md5_hash:
+          description: "gx_md5_hash is an identifier for a specific version of a resource, it is used for optimistic concurrency check. It is required for update and delete operations and  ignored on insert."
+          type: "string"
+      required:
+        - gx_md5_hash
+    CategoriaProducto:
+      properties:
+        CategoriaProductoCodigo:
+          description: "Categoria Producto Codigo"
+          type: "integer"
+          format: "int32"
+        CategoriaProductoNombre:
+          description: "Categoria Producto Nombre"
+          type: "string"
+        gx_md5_hash:
+          description: "gx_md5_hash is an identifier for a specific version of a resource, it is used for optimistic concurrency check. It is required for update and delete operations and  ignored on insert."
+          type: "string"
+      required:
+        - gx_md5_hash
+    Clientes:
+      properties:
+        ClientesDocumento:
+          description: "Clientes Documento"
+          type: "integer"
+          format: "int64"
+        ClientesNombres:
+          description: "Clientes Nombres"
+          type: "string"
+        ClientesApellidos:
+          description: "Clientes Apellidos"
+          type: "string"
+        ClientesCorreo:
+          description: "Clientes Correo"
+          type: "string"
+        ClientesTelefono:
+          description: "Clientes Telefono"
+          type: "string"
+        gx_md5_hash:
+          description: "gx_md5_hash is an identifier for a specific version of a resource, it is used for optimistic concurrency check. It is required for update and delete operations and  ignored on insert."
+          type: "string"
+      required:
+        - gx_md5_hash
+    DetalleFactura:
+      properties:
+        DetalleFacturaCodigo:
+          description: "Detalle Factura Codigo"
+          type: "integer"
+          format: "int64"
+        FacturasCodigo:
+          description: "Facturas Codigo"
+          type: "integer"
+          format: "int64"
+        ProductoCodigo:
+          description: "Producto Codigo"
+          type: "integer"
+          format: "int64"
+        productoNombre:
+          description: "producto Nombre"
+          type: "string"
+        DetalleFacturaCantidad:
+          description: "Cantidad de producto"
+          type: "integer"
+          format: "int32"
+        ProductoCantidadDisponible:
+          description: "Producto Cantidad Disponible"
+          type: "integer"
+          format: "int32"
+        gx_md5_hash:
+          description: "gx_md5_hash is an identifier for a specific version of a resource, it is used for optimistic concurrency check. It is required for update and delete operations and  ignored on insert."
+          type: "string"
+      required:
+        - gx_md5_hash
+    Empleados:
+      properties:
+        EmpleadosCodigo:
+          description: "Empleados Codigo"
+          type: "integer"
+          format: "int64"
+        EmpleadosNombres:
+          description: "Empleados Nombres"
+          type: "string"
+        EmpleadosApellidos:
+          description: "Empleados Apellidos"
+          type: "string"
+        CargosCodigo:
+          description: "Cargos Codigo"
+          type: "integer"
+          format: "int64"
+        CargosCargo:
+          description: "Cargos Cargo"
+          type: "string"
+        gx_md5_hash:
+          description: "gx_md5_hash is an identifier for a specific version of a resource, it is used for optimistic concurrency check. It is required for update and delete operations and  ignored on insert."
+          type: "string"
+      required:
+        - gx_md5_hash
+    Facturas:
+      properties:
+        FacturasCodigo:
+          description: "Facturas Codigo"
+          type: "integer"
+          format: "int64"
+        FacturasFecha:
+          description: "Facturas Fecha"
+          type: "string"
+          format: "date"
+        FacturasTotal:
+          description: "Facturas Total"
+          type: "number"
+          format: "double"
+        ClientesDocumento:
+          description: "Clientes Documento"
+          type: "integer"
+          format: "int64"
+        ClientesNombres:
+          description: "Clientes Nombres"
+          type: "string"
+        EmpleadosCodigo:
+          description: "Empleados Codigo"
+          type: "integer"
+          format: "int64"
+        EmpleadosNombres:
+          description: "Empleados Nombres"
+          type: "string"
+        gx_md5_hash:
+          description: "gx_md5_hash is an identifier for a specific version of a resource, it is used for optimistic concurrency check. It is required for update and delete operations and  ignored on insert."
+          type: "string"
+      required:
+        - gx_md5_hash
+    Producto:
+      properties:
+        ProductoCodigo:
+          description: "Producto Codigo"
+          type: "integer"
+          format: "int64"
+        productoNombre:
+          description: "producto Nombre"
+          type: "string"
+        ProductoCodigoBarras:
+          description: "Producto Codigo Barras"
+          type: "string"
+        ProductoPrecio:
+          description: "Producto Precio"
+          type: "number"
+          format: "double"
+        ProductoCantidad:
+          description: "Producto Cantidad"
+          type: "integer"
+          format: "int32"
+        CategoriaProductoCodigo:
+          description: "Categoria Producto Codigo"
+          type: "integer"
+          format: "int32"
+        CategoriaProductoNombre:
+          description: "Categoria Producto Nombre"
+          type: "string"
+        ProductoImagen:
+          description: "Producto Imagen"
+          type: "string"
+        ProveedoresCodigo:
+          description: "Proveedores Codigo"
+          type: "integer"
+          format: "int64"
+        ProveedoresNombre:
+          description: "Proveedores Nombre"
+          type: "string"
+        gx_md5_hash:
+          description: "gx_md5_hash is an identifier for a specific version of a resource, it is used for optimistic concurrency check. It is required for update and delete operations and  ignored on insert."
+          type: "string"
+      required:
+        - gx_md5_hash
+    Proveedores:
+      properties:
+        ProveedoresCodigo:
+          description: "Proveedores Codigo"
+          type: "integer"
+          format: "int64"
+        ProveedoresNombre:
+          description: "Proveedores Nombre"
+          type: "string"
+        ProveedoresTelefono:
+          description: "Proveedores Telefono"
+          type: "string"
+        ProveedoresCorreo:
+          description: "Proveedores Correo"
+          type: "string"
+        ProveedoresDireccion:
+          description: "Proveedores Direccion"
+          type: "string"
+        gx_md5_hash:
+          description: "gx_md5_hash is an identifier for a specific version of a resource, it is used for optimistic concurrency check. It is required for update and delete operations and  ignored on insert."
+          type: "string"
+      required:
+        - gx_md5_hash
+    General.Services.DirectionsServiceRequestOutput:
+      properties:
+        Routes:
+          description: "Route"
+          type: array
+          items:
+            $ref: "#/components/schemas/GeneXus.Common.Route"
+        errorMessages:
+          description: "Messages"
+          type: array
+          items:
+            $ref: "#/components/schemas/GeneXus.Common.Messages_Message"
+    General.Services.GxBeforeEventReplicatorOutput:
+      properties:
+        GxPendingEvents:
+          description: "Synchronization Event List"
+          type: array
+          items:
+            $ref: "#/components/schemas/GeneXus.SD.Synchronization.SynchronizationEventList_SynchronizationEventListItem"
+        EventResults:
+          description: "Synchronization Event Result List"
+          type: array
+          items:
+            $ref: "#/components/schemas/GeneXus.SD.Synchronization.SynchronizationEventResultList_SynchronizationEventResultListItem"
+    General.Services.GxOnPendingEventFailedOutput:
+      properties:
+        Continue:
+          type: "boolean"
+    General.Services.DirectionsServiceRequestInput:  
+      properties:
+        DirectionsServiceProvider:
+          type: "string"
+        DirectionsRequestParameters:
+          description: "Directions Request Parameters"
+          $ref: "#/components/schemas/GeneXus.Common.DirectionsRequestParameters"
+    General.Services.GxAfterEventReplicatorInput:  
+      properties:
+        EventResults:
+          description: "Synchronization Event Result List"
+          type: array
+          items:
+            $ref: "#/components/schemas/GeneXus.SD.Synchronization.SynchronizationEventResultList_SynchronizationEventResultListItem"
+        GxSynchroInfo:
+          description: "Synchronization Info"
+          $ref: "#/components/schemas/GeneXus.SD.Synchronization.SynchronizationInfo"
+    General.Services.GxBeforeEventReplicatorInput:  
+      properties:
+        GxPendingEvents:
+          description: "Synchronization Event List"
+          type: array
+          items:
+            $ref: "#/components/schemas/GeneXus.SD.Synchronization.SynchronizationEventList_SynchronizationEventListItem"
+        GxSyncroInfo:
+          description: "Synchronization Info"
+          $ref: "#/components/schemas/GeneXus.SD.Synchronization.SynchronizationInfo"
+        EventResults:
+          description: "Synchronization Event Result List"
+          type: array
+          items:
+            $ref: "#/components/schemas/GeneXus.SD.Synchronization.SynchronizationEventResultList_SynchronizationEventResultListItem"
+    General.Services.GxOnPendingEventFailedInput:  
+      properties:
+        PendingEvent:
+          description: "Synchronization Event List"
+          type: array
+          items:
+            $ref: "#/components/schemas/GeneXus.SD.Synchronization.SynchronizationEventList_SynchronizationEventListItem"
+        BCName:
+          type: "string"
+        BCJson:
+          type: "string"
+        EventResult:
+          description: "Synchronization Event Result List"
+          type: array
+          items:
+            $ref: "#/components/schemas/GeneXus.SD.Synchronization.SynchronizationEventResultList_SynchronizationEventResultListItem"
+        GxSyncroInfo:
+          description: "Synchronization Info"
+          $ref: "#/components/schemas/GeneXus.SD.Synchronization.SynchronizationInfo"
+    General.Services.NotificationsRegistrationHandlerInput:  
+      properties:
+        DeviceType:
+          type: "integer"
+          format: "int32"
+        DeviceId:
+          type: "string"
+        DeviceToken:
+          type: "string"
+        DeviceName:
+          type: "string"
+    GeneXus.Common.DirectionsRequestParameters:
+      properties:
+        sourceLocation:
+          description: "Source Location"
+          type: "string"
+        destinationLocation:
+          description: "Destination Location"
+          type: "string"
+        waypoints:
+          description: "Intermediate waypoints"
+          type: array
+          items:
+            type: "string"
+        optimizeWaypoints:
+          description: "optimize Waypoints"
+          type: "boolean"
+        transportType:
+          description: "transport Type"
+          type: "string"
+        requestAlternateRoutes:
+          description: "request Alternate Routes"
+          type: "boolean"
+        additionalParameters:
+          description: "Configuration Property"
+          type: array
+          items:
+            $ref: "#/components/schemas/GeneXus.Common.Notifications.ConfigurationProperty"
+    GeneXus.Common.Messages_Message:
+      properties:
+        Id:
+          description: "Id"
+          type: "string"
+        Type:
+          description: "Type"
+          type: "integer"
+          format: "int32"
+        Description:
+          description: "Description"
+          type: "string"
+    GeneXus.Common.Notifications.ConfigurationProperty:
+      properties:
+        PropertyName:
+          description: "Property Name"
+          type: "string"
+        PropertyValue:
+          description: "Property Value"
+          type: "string"
+    GeneXus.Common.Route:
+      properties:
+        name:
+          description: "The expected travel time in seconds"
+          type: "string"
+        advisoryNotices:
+          description: "A collection of advisory notice strings for the route"
+          type: array
+          items:
+            type: "string"
+        distance:
+          description: "The route distance in meters"
+          type: "number"
+          format: "double"
+        expectedTravelTime:
+          description: "The expected travel time in seconds"
+          type: "number"
+          format: "double"
+        transportType:
+          description: "The overall route transport type"
+          type: "string"
+        geoline:
+          description: "The route geometry"
+          type: "string"
+    GeneXus.SD.Synchronization.SynchronizationEventList_SynchronizationEventListItem:
+      properties:
+        EventId:
+          description: "Pending Event Id"
+          type: "string"
+          format: "uuid"
+        EventTimestamp:
+          description: "Pending Event Timestamp"
+          type: "string"
+          format: "date-time"
+        EventBC:
+          description: "Pending Event BC"
+          type: "string"
+        EventAction:
+          description: "Pending Event Action"
+          type: "integer"
+          format: "int32"
+        EventData:
+          description: "Pending Event Data"
+          type: "string"
+        EventStatus:
+          description: "Pending Event Status"
+          type: "integer"
+          format: "int32"
+        EventErrors:
+          description: "Pending Event Extras"
+          type: "string"
+    GeneXus.SD.Synchronization.SynchronizationEventResultList_SynchronizationEventResultListItem:
+      properties:
+        EventId:
+          description: "Pending Event Id"
+          type: "string"
+          format: "uuid"
+        EventTimestamp:
+          description: "Pending Event Timestamp"
+          type: "string"
+          format: "date-time"
+        EventStatus:
+          description: "Pending Event Status"
+          type: "integer"
+          format: "int32"
+        EventErrors:
+          description: "Pending Event Errors"
+          type: "string"
+        Mappings:
+          type: array
+          items:
+            description: MappingsItem
+            $ref: "#/components/schemas/GeneXus.SD.Synchronization.SynchronizationEventResultList.Mappings_MappingsItem"
+    GeneXus.SD.Synchronization.SynchronizationEventResultList.Mappings_MappingsItem:
+      properties:
+        Table:
+          description: "Table"
+          type: "string"
+        Updates:
+          description: "Updates"
+          type: "string"
+        Conditions:
+          description: "Conditions"
+          type: "string"
+      x-gx-level: "SynchronizationEventResultList"
+    GeneXus.SD.Synchronization.SynchronizationInfo:
+      properties:
+        GxAppVersion:
+          description: "Application Version"
+          type: "string"
+        Synchronizer:
+          description: "Synchronizer"
+          type: "string"
+    Gx0010sd_Level_Detail_Grid1Sdt_Item:
+      properties:
+        ProductoCodigo:
+          description: "Producto Codigo"
+          type: "integer"
+          format: "int64"
+        productoNombre:
+          description: "producto Nombre"
+          type: "string"
+    Gx0020sd_Level_Detail_Grid1Sdt_Item:
+      properties:
+        CategoriaProductoCodigo:
+          description: "Categoria Producto Codigo"
+          type: "integer"
+          format: "int32"
+    Gx0040sd_Level_Detail_Grid1Sdt_Item:
+      properties:
+        EmpleadosCodigo:
+          description: "Empleados Codigo"
+          type: "integer"
+          format: "int64"
+        EmpleadosNombres:
+          description: "Empleados Nombres"
+          type: "string"
+        CargosCodigo:
+          description: "Cargos Codigo"
+          type: "integer"
+          format: "int64"
+    Gx0050sd_Level_Detail_Grid1Sdt_Item:
+      properties:
+        CargosCodigo:
+          description: "Cargos Codigo"
+          type: "integer"
+          format: "int64"
+        CargosCargo:
+          description: "Cargos Cargo"
+          type: "string"
+    Gx0060sd_Level_Detail_Grid1Sdt_Item:
+      properties:
+        ClientesDocumento:
+          description: "Clientes Documento"
+          type: "integer"
+          format: "int64"
+        ClientesNombres:
+          description: "Clientes Nombres"
+          type: "string"
+    Gx0070sd_Level_Detail_Grid1Sdt_Item:
+      properties:
+        ProveedoresCodigo:
+          description: "Proveedores Codigo"
+          type: "integer"
+          format: "int64"
+        ProveedoresNombre:
+          description: "Proveedores Nombre"
+          type: "string"
+    Gx0080sd_Level_Detail_Grid1Sdt_Item:
+      properties:
+        FacturasCodigo:
+          description: "Facturas Codigo"
+          type: "integer"
+          format: "int64"
+        FacturasFecha:
+          description: "Facturas Fecha"
+          type: "string"
+          format: "date"
+        FacturasTotal:
+          description: "Facturas Total"
+          type: "number"
+          format: "double"
+        ClientesDocumento:
+          description: "Clientes Documento"
+          type: "integer"
+          format: "int64"
+    WorkWithCargos_Cargos_List_Grid1Sdt_Item:
+      properties:
+        CargosCodigo:
+          description: "Cargos Codigo"
+          type: "integer"
+          format: "int64"
+        CargosCargo:
+          description: "Cargos Cargo"
+          type: "string"
+    WorkWithCargos_Cargos_DetailSdt:
+      properties:
+        Gxdynprop:
+          description: "Gxdynprop"
+          type: "string"
+    WorkWithCargos_Cargos_Section_GeneralSdt:
+      properties:
+        CargosCodigo:
+          description: "Cargos Codigo"
+          type: "integer"
+          format: "int64"
+        CargosCargo:
+          description: "Cargos Cargo"
+          type: "string"
+    WorkWithCargos_Cargos_Section_Empleados_Grid1Sdt_Item:
+      properties:
+        EmpleadosCodigo:
+          description: "Empleados Codigo"
+          type: "integer"
+          format: "int64"
+        EmpleadosNombres:
+          description: "Empleados Nombres"
+          type: "string"
+    WorkWithCategoriaProducto_CategoriaProducto_List_Grid1Sdt_Item:
+      properties:
+        CategoriaProductoCodigo:
+          description: "Categoria Producto Codigo"
+          type: "integer"
+          format: "int32"
+        CategoriaProductoNombre:
+          description: "Categoria Producto Nombre"
+          type: "string"
+    WorkWithCategoriaProducto_CategoriaProducto_DetailSdt:
+      properties:
+        Gxdynprop:
+          description: "Gxdynprop"
+          type: "string"
+    WorkWithCategoriaProducto_CategoriaProducto_Section_GeneralSdt:
+      properties:
+        CategoriaProductoCodigo:
+          description: "Categoria Producto Codigo"
+          type: "integer"
+          format: "int32"
+        CategoriaProductoNombre:
+          description: "Categoria Producto Nombre"
+          type: "string"
+    WorkWithCategoriaProducto_CategoriaProducto_Section_Producto_Grid1Sdt_Item:
+      properties:
+        ProductoCodigo:
+          description: "Producto Codigo"
+          type: "integer"
+          format: "int64"
+        ProductoImagen:
+          description: "Producto Imagen"
+          type: "string"
+        ProductoImagen_GXI:
+          description: "Producto Imagen_GXI"
+          type: "string"
+        productoNombre:
+          description: "producto Nombre"
+          type: "string"
+    WorkWithClientes_Clientes_List_Grid1Sdt_Item:
+      properties:
+        ClientesDocumento:
+          description: "Clientes Documento"
+          type: "integer"
+          format: "int64"
+        ClientesNombres:
+          description: "Clientes Nombres"
+          type: "string"
+    WorkWithClientes_Clientes_DetailSdt:
+      properties:
+        Gxdynprop:
+          description: "Gxdynprop"
+          type: "string"
+    WorkWithClientes_Clientes_Section_GeneralSdt:
+      properties:
+        ClientesDocumento:
+          description: "Clientes Documento"
+          type: "integer"
+          format: "int64"
+        ClientesNombres:
+          description: "Clientes Nombres"
+          type: "string"
+        ClientesApellidos:
+          description: "Clientes Apellidos"
+          type: "string"
+        ClientesCorreo:
+          description: "Clientes Correo"
+          type: "string"
+        ClientesTelefono:
+          description: "Clientes Telefono"
+          type: "string"
+    WorkWithClientes_Clientes_Section_Facturas_Grid1Sdt_Item:
+      properties:
+        FacturasCodigo:
+          description: "Facturas Codigo"
+          type: "integer"
+          format: "int64"
+        FacturasFecha:
+          description: "Facturas Fecha"
+          type: "string"
+          format: "date"
+    WorkWithDetalleFactura_DetalleFactura_List_Grid1Sdt_Item:
+      properties:
+        DetalleFacturaCodigo:
+          description: "Detalle Factura Codigo"
+          type: "integer"
+          format: "int64"
+        DetalleFacturaCantidad:
+          description: "Detalle Factura Cantidad"
+          type: "integer"
+          format: "int32"
+    WorkWithDetalleFactura_DetalleFactura_DetailSdt:
+      properties:
+        Gxdynprop:
+          description: "Gxdynprop"
+          type: "string"
+    WorkWithDetalleFactura_DetalleFactura_Section_GeneralSdt:
+      properties:
+        DetalleFacturaCodigo:
+          description: "Detalle Factura Codigo"
+          type: "integer"
+          format: "int64"
+        FacturasCodigo:
+          description: "Facturas Codigo"
+          type: "integer"
+          format: "int64"
+        ProductoCodigo:
+          description: "Producto Codigo"
+          type: "integer"
+          format: "int64"
+        productoNombre:
+          description: "producto Nombre"
+          type: "string"
+        DetalleFacturaCantidad:
+          description: "Detalle Factura Cantidad"
+          type: "integer"
+          format: "int32"
+        ProductoCantidadDisponible:
+          description: "Producto Cantidad Disponible"
+          type: "integer"
+          format: "int32"
+    WorkWithEmpleados_Empleados_List_Grid1Sdt_Item:
+      properties:
+        EmpleadosCodigo:
+          description: "Empleados Codigo"
+          type: "integer"
+          format: "int64"
+        EmpleadosNombres:
+          description: "Empleados Nombres"
+          type: "string"
+    WorkWithEmpleados_Empleados_DetailSdt:
+      properties:
+        Gxdynprop:
+          description: "Gxdynprop"
+          type: "string"
+    WorkWithEmpleados_Empleados_Section_GeneralSdt:
+      properties:
+        EmpleadosCodigo:
+          description: "Empleados Codigo"
+          type: "integer"
+          format: "int64"
+        EmpleadosNombres:
+          description: "Empleados Nombres"
+          type: "string"
+        EmpleadosApellidos:
+          description: "Empleados Apellidos"
+          type: "string"
+        CargosCodigo:
+          description: "Cargos Codigo"
+          type: "integer"
+          format: "int64"
+        CargosCargo:
+          description: "Cargos Cargo"
+          type: "string"
+    WorkWithEmpleados_Empleados_Section_Facturas_Grid1Sdt_Item:
+      properties:
+        FacturasCodigo:
+          description: "Facturas Codigo"
+          type: "integer"
+          format: "int64"
+        FacturasFecha:
+          description: "Facturas Fecha"
+          type: "string"
+          format: "date"
+    WorkWithFacturas_Facturas_List_Grid1Sdt_Item:
+      properties:
+        FacturasCodigo:
+          description: "Facturas Codigo"
+          type: "integer"
+          format: "int64"
+        FacturasFecha:
+          description: "Facturas Fecha"
+          type: "string"
+          format: "date"
+    WorkWithFacturas_Facturas_DetailSdt:
+      properties:
+        Gxdynprop:
+          description: "Gxdynprop"
+          type: "string"
+    WorkWithFacturas_Facturas_Section_GeneralSdt:
+      properties:
+        FacturasCodigo:
+          description: "Facturas Codigo"
+          type: "integer"
+          format: "int64"
+        FacturasFecha:
+          description: "Facturas Fecha"
+          type: "string"
+          format: "date"
+        FacturasTotal:
+          description: "Facturas Total"
+          type: "number"
+          format: "double"
+        ClientesDocumento:
+          description: "Clientes Documento"
+          type: "integer"
+          format: "int64"
+        ClientesNombres:
+          description: "Clientes Nombres"
+          type: "string"
+        EmpleadosNombres:
+          description: "Empleados Nombres"
+          type: "string"
+        EmpleadosCodigo:
+          description: "Empleados Codigo"
+          type: "integer"
+          format: "int64"
+    WorkWithFacturas_Facturas_Section_DetalleFactura_Grid1Sdt_Item:
+      properties:
+        DetalleFacturaCodigo:
+          description: "Detalle Factura Codigo"
+          type: "integer"
+          format: "int64"
+        DetalleFacturaCantidad:
+          description: "Detalle Factura Cantidad"
+          type: "integer"
+          format: "int32"
+    WorkWithProducto_Producto_List_Grid1Sdt_Item:
+      properties:
+        ProductoCodigo:
+          description: "Producto Codigo"
+          type: "integer"
+          format: "int64"
+        ProductoImagen:
+          description: "Producto Imagen"
+          type: "string"
+        ProductoImagen_GXI:
+          description: "Producto Imagen_GXI"
+          type: "string"
+        productoNombre:
+          description: "producto Nombre"
+          type: "string"
+    WorkWithProducto_Producto_DetailSdt:
+      properties:
+        Gxdynprop:
+          description: "Gxdynprop"
+          type: "string"
+    WorkWithProducto_Producto_Section_GeneralSdt:
+      properties:
+        ProductoCodigo:
+          description: "Producto Codigo"
+          type: "integer"
+          format: "int64"
+        productoNombre:
+          description: "producto Nombre"
+          type: "string"
+        ProductoCodigoBarras:
+          description: "Producto Codigo Barras"
+          type: "string"
+        ProductoPrecio:
+          description: "Producto Precio"
+          type: "number"
+          format: "double"
+        ProductoCantidad:
+          description: "Producto Cantidad"
+          type: "integer"
+          format: "int32"
+        CategoriaProductoCodigo:
+          description: "Categoria Producto Codigo"
+          type: "integer"
+          format: "int32"
+        CategoriaProductoNombre:
+          description: "Categoria Producto Nombre"
+          type: "string"
+        ProductoImagen:
+          description: "Producto Imagen"
+          type: "string"
+        ProductoImagen_GXI:
+          description: "Producto Imagen_GXI"
+          type: "string"
+        ProveedoresCodigo:
+          description: "Proveedores Codigo"
+          type: "integer"
+          format: "int64"
+        ProveedoresNombre:
+          description: "Proveedores Nombre"
+          type: "string"
+    WorkWithProducto_Producto_Section_DetalleFactura_Grid1Sdt_Item:
+      properties:
+        DetalleFacturaCodigo:
+          description: "Detalle Factura Codigo"
+          type: "integer"
+          format: "int64"
+        DetalleFacturaCantidad:
+          description: "Detalle Factura Cantidad"
+          type: "integer"
+          format: "int32"
+    WorkWithProveedores_Proveedores_List_Grid1Sdt_Item:
+      properties:
+        ProveedoresCodigo:
+          description: "Proveedores Codigo"
+          type: "integer"
+          format: "int64"
+        ProveedoresNombre:
+          description: "Proveedores Nombre"
+          type: "string"
+    WorkWithProveedores_Proveedores_DetailSdt:
+      properties:
+        Gxdynprop:
+          description: "Gxdynprop"
+          type: "string"
+    WorkWithProveedores_Proveedores_Section_GeneralSdt:
+      properties:
+        ProveedoresCodigo:
+          description: "Proveedores Codigo"
+          type: "integer"
+          format: "int64"
+        ProveedoresNombre:
+          description: "Proveedores Nombre"
+          type: "string"
+        ProveedoresTelefono:
+          description: "Proveedores Telefono"
+          type: "string"
+        ProveedoresCorreo:
+          description: "Proveedores Correo"
+          type: "string"
+        ProveedoresDireccion:
+          description: "Proveedores Direccion"
+          type: "string"
+    WorkWithProveedores_Proveedores_Section_Producto_Grid1Sdt_Item:
+      properties:
+        ProductoCodigo:
+          description: "Producto Codigo"
+          type: "integer"
+          format: "int64"
+        ProductoImagen:
+          description: "Producto Imagen"
+          type: "string"
+        ProductoImagen_GXI:
+          description: "Producto Imagen_GXI"
+          type: "string"
+        productoNombre:
+          description: "producto Nombre"
+          type: "string"
+    GxJsonError:
+      properties:
+        error:
+          $ref: "#/components/schemas/GxJsonError.error"
+    GxJsonError.error:
+      properties:
+        code:
+          type: "string"
+        message:
+          type: "string"
+      x-gx-level: "GxJsonError"

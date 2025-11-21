@@ -1,0 +1,8 @@
+bc_dt_elem_i([ 0,8,0 ],'Detallefacturacodigo',allownulls,no).
+bc_dt_elem_i([ 0,8,0 ],'Facturascodigo',allownulls,no).
+bc_dt_elem_i([ 0,8,0 ],'Productocodigo',allownulls,no).
+bc_dt_elem_i([ 0,8,0 ],'Productonombre',readonly,yes).
+bc_dt_elem_i([ 0,8,0 ],'Productonombre',allownulls,no).
+bc_dt_elem_i([ 0,8,0 ],'Detallefacturacantidad',allownulls,no).
+bc_dt_elem_i([ 0,8,0 ],'Productocantidaddisponible',readonly,yes).
+ 

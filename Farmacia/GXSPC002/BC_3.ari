@@ -1,0 +1,6 @@
+bc_dt_elem_i([ 0,3,0 ],'Clientesdocumento',allownulls,no).
+bc_dt_elem_i([ 0,3,0 ],'Clientesnombres',allownulls,no).
+bc_dt_elem_i([ 0,3,0 ],'Clientesapellidos',allownulls,no).
+bc_dt_elem_i([ 0,3,0 ],'Clientescorreo',allownulls,no).
+bc_dt_elem_i([ 0,3,0 ],'Clientestelefono',allownulls,no).
+ 

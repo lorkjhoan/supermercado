@@ -1,0 +1,7 @@
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.gxbeforeeventreplicator\bin\Release\net8.0\general.services.gxbeforeeventreplicator.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.gxbeforeeventreplicator\obj\Release\net8.0\general.services.gxbeforeeventreplicator.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.gxbeforeeventreplicator\obj\Release\net8.0\general.services.gxbeforeeventreplicator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.gxbeforeeventreplicator\obj\Release\net8.0\general.services.gxbeforeeventreplicator.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.gxbeforeeventreplicator\obj\Release\net8.0\general.services.gxbeforeeventreplicator.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.gxbeforeeventreplicator\obj\Release\net8.0\refint\general.services.gxbeforeeventreplicator.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\general.services.gxbeforeeventreplicator\obj\Release\net8.0\ref\general.services.gxbeforeeventreplicator.dll

@@ -1,0 +1,36 @@
+swagger: '2.0'
+info:
+  title: "sdsvc_WorkWithDetalleFactura_DetalleFactura_Section_General"
+  description: "sdsvc_WorkWithDetalleFactura_DetalleFactura_Section_General"
+  version: "20251118050847"
+host: trialapps3.genexus.com
+schemes:
+  - https
+basePath: /Id1c6c5692abc303f31880b531937fa5b4/
+produces:
+  - application/json
+paths:
+  /sdsvc_WorkWithDetalleFactura_DetalleFactura_Section_General/AfterAttProductoCodigo:
+    get:
+      tags:
+        - sdsvc_WorkWithDetalleFactura_DetalleFactura_Section_General  
+      operationId: "sdsvc_WorkWithDetalleFactura_DetalleFactura_Section_General.AfterAttProductoCodigo"
+      summary: "AfterAttProductoCodigo"
+      parameters:
+        - name: "Pmpt_Productocodigo"
+          in: "query"
+          required: false
+          type: "integer"
+          format: "int64"
+      
+      responses:
+        200:
+          description: "Successful operation"
+          schema:
+            type: "string"
+
+        404:
+          description: "Not found"
+
+definitions:
+  

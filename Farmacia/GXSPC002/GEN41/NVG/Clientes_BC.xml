@@ -1,0 +1,124 @@
+
+<ObjectSpec>
+<SpecVersion>18_0_10-184260</SpecVersion>
+<Object>
+<ObjClsGuid>1db606f2-af09-4cf9-a3b5-b481519d28f6</ObjClsGuid>
+<ObjCls>0</ObjCls>
+<ObjId>3</ObjId>
+<ObjName>Clientes_BC</ObjName>
+<ObjDesc>Clientes</ObjDesc>
+<ObjPgmName>Clientes_BC</ObjPgmName>
+<ObjClsName>Transaction</ObjClsName></Object>
+<Result>nogenreq</Result>
+<Warnings></Warnings>
+<Errors></Errors>
+<Generator>
+<GenId>41</GenId>
+<GenName>Default (.NET)</GenName></Generator>
+<FormClass>HTML</FormClass>
+<Parameters></Parameters>
+<Levels>
+<Level>
+<LevelType>Trn</LevelType>
+<LevelNumber>6</LevelNumber>
+<BaseTable>
+<Table>
+<TableId>6</TableId>
+<TableName>Clientes</TableName>
+<Description>Clientes</Description></Table></BaseTable>
+<NavigationTree>
+<Table>
+<TableId>6</TableId>
+<TableName>Clientes</TableName>
+<Description>Clientes</Description>
+<Updated>Yes</Updated>
+<RecordsToRead>many</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>18</AttriId>
+<AttriName>ClientesDocumento</AttriName>
+<Description>Clientes Documento</Description></Attribute></KeyAttributes>
+<Tables></Tables></Table></NavigationTree>
+<Formulas>
+<VerticalFormulas></VerticalFormulas>
+<AggSelFormulas></AggSelFormulas></Formulas>
+<DynamicLoads></DynamicLoads>
+<Rules></Rules>
+<AfterAttributeRules></AfterAttributeRules>
+<AfterConfirmRules></AfterConfirmRules>
+<TablesToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>6</TableId>
+<TableName>Clientes</TableName>
+<Description>Clientes</Description></Table>
+<TableAction>insert</TableAction>
+<AttrisToUpdate>
+<Attribute>
+<AttriId>18</AttriId>
+<AttriName>ClientesDocumento</AttriName>
+<Description>Clientes Documento</Description></Attribute>
+<Attribute>
+<AttriId>19</AttriId>
+<AttriName>ClientesNombres</AttriName>
+<Description>Clientes Nombres</Description></Attribute>
+<Attribute>
+<AttriId>20</AttriId>
+<AttriName>ClientesApellidos</AttriName>
+<Description>Clientes Apellidos</Description></Attribute>
+<Attribute>
+<AttriId>21</AttriId>
+<AttriName>ClientesCorreo</AttriName>
+<Description>Clientes Correo</Description></Attribute>
+<Attribute>
+<AttriId>22</AttriId>
+<AttriName>ClientesTelefono</AttriName>
+<Description>Clientes Telefono</Description></Attribute></AttrisToUpdate></TableToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>6</TableId>
+<TableName>Clientes</TableName>
+<Description>Clientes</Description></Table>
+<TableAction>update</TableAction>
+<AttrisToUpdate>
+<Attribute>
+<AttriId>19</AttriId>
+<AttriName>ClientesNombres</AttriName>
+<Description>Clientes Nombres</Description></Attribute>
+<Attribute>
+<AttriId>20</AttriId>
+<AttriName>ClientesApellidos</AttriName>
+<Description>Clientes Apellidos</Description></Attribute>
+<Attribute>
+<AttriId>21</AttriId>
+<AttriName>ClientesCorreo</AttriName>
+<Description>Clientes Correo</Description></Attribute>
+<Attribute>
+<AttriId>22</AttriId>
+<AttriName>ClientesTelefono</AttriName>
+<Description>Clientes Telefono</Description></Attribute></AttrisToUpdate></TableToUpdate>
+<TableToUpdate>
+<Table>
+<TableId>6</TableId>
+<TableName>Clientes</TableName>
+<Description>Clientes</Description></Table>
+<TableAction>delete</TableAction>
+<AttrisToUpdate></AttrisToUpdate></TableToUpdate></TablesToUpdate>
+<AfterInsertRules></AfterInsertRules>
+<AfterUpdateRules></AfterUpdateRules>
+<AfterDeleteRules></AfterDeleteRules>
+<TablesToControlOnDelete>
+<Table>
+<TableId>8</TableId>
+<TableName>Facturas</TableName>
+<Description>Facturas</Description>
+<RecordsToRead>one</RecordsToRead>
+<KeyAttributes>
+<Attribute>
+<AttriId>18</AttriId>
+<AttriName>ClientesDocumento</AttriName>
+<Description>Clientes Documento</Description></Attribute></KeyAttributes></Table></TablesToControlOnDelete>
+<Levels></Levels>
+<AfterTrnRules></AfterTrnRules>
+<AfterLevelRules></AfterLevelRules></Level></Levels>
+<Suggests></Suggests></ObjectSpec>

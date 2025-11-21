@@ -1,0 +1,1 @@
+<%@ServiceHost Service= "GeneXus.Programs.sdsvc_gx0080sd_level_detail,sdsvc_gx0080sd_level_detail" %>

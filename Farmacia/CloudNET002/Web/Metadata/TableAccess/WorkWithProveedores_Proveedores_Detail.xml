@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Dependencies type="name" name="WorkWithProveedores_Proveedores_Detail">
+  <Table name="Proveedores" />
+</Dependencies>

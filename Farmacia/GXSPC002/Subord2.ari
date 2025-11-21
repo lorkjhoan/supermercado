@@ -1,0 +1,9 @@
+dir_subordinates_i(2,8,[ [ 9,[ 29 ] ] ]).
+dir_subordinates_i(2,6,[ [ 8,[ 18 ] ] ]).
+dir_subordinates_i(2,4,[ [ 8,[ 12 ] ] ]).
+dir_subordinates_i(2,9,[]).
+dir_subordinates_i(2,1,[ [ 9,[ 1 ] ] ]).
+dir_subordinates_i(2,2,[ [ 1,[ 5 ] ] ]).
+dir_subordinates_i(2,7,[ [ 1,[ 23 ] ] ]).
+dir_subordinates_i(2,5,[ [ 4,[ 17 ] ] ]).
+ 

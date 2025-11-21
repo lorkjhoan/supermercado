@@ -1,0 +1,882 @@
+spec_i([ mnproc,0,'WorkWithProducto_Producto_Section_DetalleFactura_Grid1','WorkWithProducto_Producto_Section_DetalleFactura_Grid1',0,eng,'18_0_10-184260' ]).
+ 
+struct_i(2,1,[ 1 ],[]).
+ 
+level_i(2,[ 9,[ [ 9,many ] ],[],[],[ [ [ 9 ],[ 1,32,35 ] ] ],[ [ [ 9 ],[] ] ],[ 1 ],'IDETALLEFACTURA1',[ 9,[ [ [],1,1 ] ] ],[] ]).
+ 
+tw_i(2,[]).
+ 
+lwi_i(2,[ [] ]).
+ 
+ 
+ 
+level_option_i(2,server_paging,[ y,[] ]).
+level_option_i(2,lvl_paging,[ [ t('Start',23) ],[ t('Count',23) ] ]).
+ 
+ta_i(2,[ [ [ 9,1 ],[ 9,32 ],[ 9,35 ] ] ]).
+ 
+las_i(2,[ [ 1,32,35 ] ]).
+ 
+lac_i(2,[ [] ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+rule_i(0,datastore(1,'DS_LAST_CHANGE','')).
+rule_i(0,datastore(1,'LOCK_RETRY','10')).
+rule_i(0,datastore(1,'WAIT_RECORD','0')).
+rule_i(0,datastore(1,'ISOLATION_LEVEL','CR')).
+rule_i(0,datastore(1,'SQLSERVER_VERSION','10')).
+rule_i(0,datastore(1,'COMMENT_ON','No')).
+rule_i(0,datastore(1,'DFT_TMP_TBLSPACE','')).
+rule_i(0,datastore(1,'DFT_IDX_TBLSPACE','')).
+rule_i(0,datastore(1,'DFT_TBL_TBLSPACE','')).
+rule_i(0,datastore(1,'DCL_REF_INT_DB','Yes')).
+rule_i(0,datastore(1,'PRIMARY_KEY_TYPE','PK')).
+rule_i(0,datastore(1,'CS_SCHEMA','')).
+rule_i(0,datastore(1,'SORT_ATTRIBUTES','Yes')).
+rule_i(0,datastore(1,'JRN400','QSQJRN')).
+rule_i(0,datastore(1,'CREATE_SAVF','Yes')).
+rule_i(0,datastore(1,'PGMLIB','')).
+rule_i(0,datastore(1,'DTALIB','')).
+rule_i(0,datastore(1,'RecycleRWMin','30')).
+rule_i(0,datastore(1,'RecycleRWType','1')).
+rule_i(0,datastore(1,'RecycleRW','-1')).
+rule_i(0,datastore(1,'POOL_STARTUP','No')).
+rule_i(0,datastore(1,'POOLSIZE_RW','10')).
+rule_i(0,datastore(1,'UnlimitedRWPool','-1')).
+rule_i(0,datastore(1,'PoolRWEnabled','-1')).
+rule_i(0,datastore(1,'CS_RPCPGML','')).
+rule_i(0,datastore(1,'DS_READ_REPLICA','No')).
+rule_i(0,datastore(1,'JDBC_DATASOURCE','')).
+rule_i(0,datastore(1,'USE_JDBC_DATASOURCE','0')).
+rule_i(0,datastore(1,'DS_DBMS_ADDINFO','Timeout=120')).
+rule_i(0,datastore(1,'USER_PASSWORD','ud⁄.Ã=Í8iÃ9UÅkbn|d⁄1Ã9')).
+rule_i(0,datastore(1,'USER_ID',uW9KpGe1eVdr23RS)).
+rule_i(0,datastore(1,'TRUSTED_CONNECTION','No')).
+rule_i(0,datastore(1,'CS_CONNECT','First')).
+rule_i(0,datastore(1,'DBMS_PORT','')).
+rule_i(0,datastore(1,'CS_SERVER','trialapps3.genexus.com')).
+rule_i(0,datastore(1,'CS_DBNAME','Id1c6c5692abc303f31880b531937fa5b4')).
+rule_i(0,datastore(1,'CS_FLEDSNAME','')).
+rule_i(0,datastore(1,'CS_DRVNAME','sql server')).
+rule_i(0,datastore(1,'CS_DSNAME','')).
+rule_i(0,datastore(1,'DB_URL','')).
+rule_i(0,datastore(1,'JDBC_CUSTOM_URL','0')).
+rule_i(0,datastore(1,'JDBC_CUSTOM_DRIVER','')).
+rule_i(0,datastore(1,'JDBC_DRIVER','com.microsoft.sqlserver.jdbc.SQLServerDriver')).
+rule_i(0,datastore(1,'CONNECT_METHOD','OPSYS')).
+rule_i(0,datastore(1,'ACCESS_TECHNO','ADONET')).
+rule_i(0,datastore(1,'MAIN_DS','-1')).
+rule_i(0,datastore(1,'REORG_GEN','8')).
+rule_i(0,datastore(1,'HelpKeyword','20')).
+rule_i(0,datastore(1,'DBMS',12)).
+rule_i(0,datastore(1,'NAME','Default')).
+rule_i(0,prop(idNULLS_BEHAVIOR,idNB_Current)).
+rule_i(0,prop('FullyQualifiedName','WorkWithProducto_Producto_Section_DetalleFactura_Grid1')).
+rule_i(0,prop('STD_FUNC_OBJECT','Yes')).
+rule_i(0,prop('CacheCheckForNewData','CacheCheckForNewDataEveryTime')).
+rule_i(0,prop('CacheEnabled','-1')).
+rule_i(0,prop('SPC_WARNINGS_DISABLED','spc0096 spc0107 spc0142')).
+rule_i(0,prop(idConnectivitySupport,idInherit)).
+rule_i(0,prop('AUTO_REFRESH','VARS_CHANGE')).
+rule_i(0,prop('MasterPanel','')).
+rule_i(0,prop('IsMain','0')).
+rule_i(0,prop('AutoUpdate','-1')).
+rule_i(0,prop('ObjectVisibility','KnowledgeBase')).
+rule_i(0,prop('Description','Work With Producto')).
+rule_i(0,prop('Name','WorkWithProducto')).
+rule_i(0,rule([ a(22,[ 'Rfr','"Refresh"','5' ]) ],[],[],[])).
+rule_i(0,maingen(41)).
+rule_i(0,prop('DPRV_WSPROTOCOL','REST')).
+rule_i(0,prop(idISWEBSERVICE,'-1')).
+rule_i(0,prop('ObjName','WorkWithProducto_Producto_Section_DetalleFactura_Grid1')).
+rule_i(0,prop('IntegratedSecurityLevel','SecurityNone')).
+rule_i(0,prop('SDPanel','True')).
+rule_i(0,parm([ 1,'Start','Count','Gxid','GXM2RootCol' ],[ 1 ])).
+rule_i(0,parmio([ [ 1,in ],[ 'Start',in ],[ 'Count',in ],[ 'Gxid',in ],[ 'GXM2RootCol',out ] ])).
+rule_i(0,prop('OutputSDT',o(26,'WorkWithProducto_Producto_Section_DetalleFactura_Grid1Sdt'))).
+ 
+a_i(1,2,t,9,[],[ [ [ [],1,1 ] ],'IDETALLEFACTURA1',[] ]).
+ 
+v_i(t,i,1,1).
+v_i(t,o,1,32).
+v_i(t,o,1,35).
+ 
+ 
+ 
+ 
+ 
+ 
+attri_i(1,[ 'ProductoCodigo',int,10,0,'ZZZZZZZZZ9',0,'Producto Codigo','',0 ]).
+attri_i(32,[ 'DetalleFacturaCodigo',int,9,0,'ZZZZZZZZ9',0,'Detalle Factura Codigo','',0 ]).
+attri_i(35,[ 'DetalleFacturaCantidad',int,4,0,'ZZZ9',0,'Cantidad de producto','',0 ]).
+attri_i('GXM1WorkWithProducto_Producto_Section_DetalleFactura_Grid1Sdt',[ 'GXM1WorkWithProducto_Producto_Section_DetalleFactura_Grid1Sdt',o('WorkWithProducto_Producto_Section_DetalleFactura_Grid1Sdt.Item'),0,0,'',0,'GXM1WorkWithProducto_Producto_Section_DetalleFactura_Grid1Sdt','',10 ]).
+attri_i('GXM2RootCol',[ 'GXM2RootCol',o(objectcollection('WorkWithProducto_Producto_Section_DetalleFactura_Grid1Sdt.Item')),0,0,'',0,'GXM2RootCol','',9 ]).
+attri_i('Count',[ count,int,10,0,'',0,'Count','',8 ]).
+attri_i('Start',[ start,int,10,0,'',0,'Start','',7 ]).
+attri_i('Gxid',[ gxid,int,8,0,'',0,'Gxid','',6 ]).
+ 
+table_i(9,[ 'DetalleFactura',[ 32,1,35 ],'Detalle Factura','DetalleFactura' ]).
+ 
+index_i(9,[ 'IDETALLEFACTURA',u,[ 32 ],'IDetalleFactura' ]).
+index_i(9,[ 'IDETALLEFACTURA1',d,[ 1 ],'IDetalleFactura1' ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+add_att_i(bits,2,40000,34,'ProductoImagen_GXI',[ svchar,2048,0,0 ]).
+ 
+ 
+ 
+ 
+start_i(2,0,0,[ [ [ 1,2,1,= ] ],many ]).
+ 
+end_i(2,0,0,[ [ [ t(1,2),t(=,10),t(1,23) ] ] ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+break_i(2,nvg,1,[],[ [ 35,32 ],[],[] ]).
+break_i(1,rpt,0,[],[ [],[],[] ]).
+ 
+b_group_i(1,1,lit,0,1,2).
+b_group_i(1,2,nvg,2,2,2).
+b_group_i(2,1,lit,0,3,3).
+b_group_i(1,3,lit,0,6,0).
+ 
+b_line_i(2,2,1,cmd,3,[ t('',121,2,0) ]).
+b_line_i([ 2,2 ],2,1,cmd,2,[ t('',107,2,0),t('GXM1WorkWithProducto_Producto_Section_DetalleFactura_Grid1Sdt',23,2,0),t(=,10,2,0),t([ 'WorkWithProducto_Producto_Section_DetalleFactura_Grid1Sdt.Item',[ t('(',0,2,0),t(')',4,2,0) ],n ],46,2,0) ]).
+b_line_i([ 2,3 ],2,1,cmd,2,[ t('',107,2,0),t([ t('GXM2RootCol',23,2,0),t('add(',1,2,0) ],31,2,0),t('GXM1WorkWithProducto_Producto_Section_DetalleFactura_Grid1Sdt',23,2,0),t(')',4,2,0) ]).
+b_line_i(3,2,1,cmd,3,[ t('',107,3,0),t([ t('GXM1WorkWithProducto_Producto_Section_DetalleFactura_Grid1Sdt',23,3,0),t('Detallefacturacodigo',3,3,0) ],29,3,0),t(=,10,3,0),t(32,2,3,0) ]).
+b_line_i(4,2,1,cmd,3,[ t('',107,4,0),t([ t('GXM1WorkWithProducto_Producto_Section_DetalleFactura_Grid1Sdt',23,3,0),t('Detallefacturacantidad',3,3,0) ],29,3,0),t(=,10,3,0),t(35,2,3,0) ]).
+b_line_i(5,2,1,cmd,3,[ t('',128,5,0) ]).
+ 
+sf_break_i(4,2).
+ 
+ 
+ 
+ 
+ 
+page_layout_i([ 66,0,6 ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+lit_i(4,0,s(4),[ ctlname('Grid1') ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+calling_main_i(36,1).
+ 
+att_prop_i(2,35,'ExternalName','DetalleFacturaCantidad',d).
+att_prop_i(2,35,'ExternalNamespace','Farmacia',d).
+att_prop_i(2,35,'EmptyAsNull','Yes',d).
+att_prop_i(2,35,idBasedOn,'',d).
+att_prop_i(2,35,'AUTONUMBER','0',d).
+att_prop_i(2,35,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,35,'AttRegEx','',d).
+att_prop_i(2,35,'AttValidationFailedMsg','',d).
+att_prop_i(2,35,'DownloadOffline','0',d).
+att_prop_i(2,35,'VarServiceExtName','',d).
+att_prop_i(2,35,'FullName','DetalleFacturaCantidad',v).
+att_prop_i(2,32,'ExternalName','DetalleFacturaCodigo',d).
+att_prop_i(2,32,'ExternalNamespace','Farmacia',d).
+att_prop_i(2,32,'EmptyAsNull','Yes',d).
+att_prop_i(2,32,idBasedOn,'',d).
+att_prop_i(2,32,'AUTONUMBER','-1',v).
+att_prop_i(2,32,'AUTONUMBER_START','1',d).
+att_prop_i(2,32,'AUTONUMBER_STEP','1',d).
+att_prop_i(2,32,'AUTONUMBER_FORREPLICATION','-1',d).
+att_prop_i(2,32,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,32,'AttRegEx','',d).
+att_prop_i(2,32,'AttValidationFailedMsg','',d).
+att_prop_i(2,32,'DownloadOffline','0',d).
+att_prop_i(2,32,'VarServiceExtName','',d).
+att_prop_i(2,32,'FullName','DetalleFacturaCodigo',v).
+att_prop_i(2,1,'ExternalName','ProductoCodigo',d).
+att_prop_i(2,1,'ExternalNamespace','Farmacia',d).
+att_prop_i(2,1,'EmptyAsNull','Yes',d).
+att_prop_i(2,1,idBasedOn,'',d).
+att_prop_i(2,1,'AUTONUMBER','-1',v).
+att_prop_i(2,1,'AUTONUMBER_START','1',d).
+att_prop_i(2,1,'AUTONUMBER_STEP','1',d).
+att_prop_i(2,1,'AUTONUMBER_FORREPLICATION','-1',d).
+att_prop_i(2,1,'ATT_INITIAL_VALUE','',d).
+att_prop_i(2,1,'AttRegEx','',d).
+att_prop_i(2,1,'AttValidationFailedMsg','',d).
+att_prop_i(2,1,'DownloadOffline','0',d).
+att_prop_i(2,1,'VarServiceExtName','',d).
+att_prop_i(2,1,'FullName','ProductoCodigo',v).
+ 
+ 
+tbl_att_prop_i(2,9,32,'AllowNulls',n).
+tbl_att_prop_i(2,9,32,'AUTONUMBER',y).
+tbl_att_prop_i(2,9,1,'AllowNulls',n).
+tbl_att_prop_i(2,9,35,'AllowNulls',n).
+ 
+ 
+ 
+ 
+ 
+ 
+struct_dt_i([ 14,44,0 ],name,'GeneXus\SD\Actions').
+struct_dt_i([ 14,44,0 ],'ObjName','Actions').
+struct_dt_i([ 14,44,0 ],'ObjDesc','Actions').
+struct_dt_i([ 14,44,0 ],'ExoType','0').
+struct_dt_i([ 14,44,0 ],'ObjNamespace','').
+struct_dt_i([ 14,44,0 ],'ExoImporterVersion','').
+struct_dt_i([ 14,44,0 ],'ExoSourceURI','').
+struct_dt_i([ 14,44,0 ],'AssemblyName','').
+struct_dt_i([ 14,44,0 ],'ExoNameNETCORE','').
+struct_dt_i([ 14,44,0 ],'NetCoreAssemblyName','').
+struct_dt_i([ 14,44,0 ],'NetCorePackageName','').
+struct_dt_i([ 14,44,0 ],'ExoConstructorParametersNETCORE','').
+struct_dt_i([ 14,44,0 ],'PackageName','').
+struct_dt_i([ 14,44,0 ],'ExoNameANDROID','').
+struct_dt_i([ 14,44,0 ],'AndroidPackageName','').
+struct_dt_i([ 14,44,0 ],'ExoNameJS','').
+struct_dt_i([ 14,44,0 ],'ExoReferencedFilesJS','').
+struct_dt_i([ 14,44,0 ],'ExoJsModuleName','').
+struct_dt_i([ 14,44,0 ],'ExoJsModulePath','').
+struct_dt_i([ 14,44,0 ],'ExoJsModuleReference','').
+struct_dt_i([ 14,44,0 ],'Folder',o(120,'GeneXus\SD')).
+struct_dt_i([ 14,44,0 ],'FullyQualifiedName','GeneXus.SD.Actions').
+struct_dt_i([ 14,44,0 ],'ObjectVisibility','Public').
+struct_dt_i([ 14,44,0 ],isexternal,'True').
+struct_dt_i([ 26,43,0 ],name,'GeneXus\SD\LoginExternalAdditionalParameters').
+struct_dt_i([ 26,43,0 ],namespace,'GeneXus').
+struct_dt_i([ 26,43,0 ],'ObjName','LoginExternalAdditionalParameters').
+struct_dt_i([ 26,43,0 ],'ObjDesc','Login External Additional Parameters').
+struct_dt_i([ 26,43,0 ],'ExternalName','LoginExternalAdditionalParameters').
+struct_dt_i([ 26,43,0 ],'ExternalNamespace','GeneXus').
+struct_dt_i([ 26,43,0 ],'JsonInputFormat','JsonInputWrapped').
+struct_dt_i([ 26,43,0 ],'JsonInclude',idJsonNoProperty).
+struct_dt_i([ 26,43,0 ],isexternal,'True').
+struct_dt_i([ 26,43,69 ],name,'Property').
+struct_dt_i([ 26,43,69 ],namespace,'GeneXus.LoginExternalAdditionalParameters').
+struct_dt_i([ 14,44,0 ],fullname,'GeneXus\SD\Actions').
+struct_dt_i([ 26,43,0 ],fullname,'GeneXus\SD\LoginExternalAdditionalParameters').
+struct_dt_i([ 26,43,69 ],fullname,'GeneXus\SD\LoginExternalAdditionalParameters.Property').
+struct_dt_i([ 14,44,0 ],camelname,'GeneXus\SD\Actions').
+struct_dt_i([ 26,43,0 ],camelname,'GeneXus\SD\LoginExternalAdditionalParameters').
+struct_dt_i([ 26,43,69 ],camelname,'Property').
+struct_dt_i([ 26,1000000,0 ],name,'WorkWithProducto_Producto_Section_DetalleFactura_Grid1Sdt').
+struct_dt_i([ 26,1000000,0 ],camelname,'WorkWithProducto_Producto_Section_DetalleFactura_Grid1Sdt').
+struct_dt_i([ 26,1000000,0 ],camelnameex,'WorkWithProducto_Producto_Section_DetalleFactura_Grid1Sdt').
+struct_dt_i([ 26,1000000,1 ],name,'Item').
+struct_dt_i([ 26,1000000,1 ],camelname,'Item').
+struct_dt_i([ 26,1000000,1 ],camelnameex,'Item').
+struct_dt_i([ 26,1000000,0 ],collection,'True').
+struct_dt_i([ 26,1000000,0 ],datatype,[ 26,1000000,1 ]).
+struct_dt_i([ 26,1000000,0 ],'JsonCollectionSerialization',idXmlCollectionSequence).
+struct_dt_i([ 26,1000000,0 ],wwsd_sdt,'True').
+struct_dt_i([ 26,1000000,0 ],panel,[ 'Producto.Section.DetalleFactura' ]).
+struct_dt_i([ 26,1000000,0 ],key,[ 9,[ 32 ],[ 8,1,'DetalleFactura' ] ]).
+struct_dt_i([ 26,1000000,0 ],fullname,'WorkWithProducto_Producto_Section_DetalleFactura_Grid1Sdt').
+struct_dt_i([ 26,1000000,1 ],fullname,'WorkWithProducto_Producto_Section_DetalleFactura_Grid1Sdt.Item').
+ 
+struct_dt_elem_i([ 26,43,0 ],1,name,'Repository').
+struct_dt_elem_i([ 26,43,0 ],1,camelname,'Repository').
+struct_dt_elem_i([ 26,43,0 ],1,length,40).
+struct_dt_elem_i([ 26,43,0 ],1,decimals,0).
+struct_dt_elem_i([ 26,43,0 ],1,type,[ 5,40,0 ]).
+struct_dt_elem_i([ 26,43,0 ],1,pic,'').
+struct_dt_elem_i([ 26,43,0 ],1,collection,'False').
+struct_dt_elem_i([ 26,43,0 ],1,'ExternalName','Repository').
+struct_dt_elem_i([ 26,43,0 ],1,'ExternalNamespace','Farmacia').
+struct_dt_elem_i([ 26,43,0 ],1,'XmlType','Element').
+struct_dt_elem_i([ 26,43,0 ],1,'XmlName','').
+struct_dt_elem_i([ 26,43,0 ],1,'XmlNamespace','').
+struct_dt_elem_i([ 26,43,0 ],1,soaptype,'').
+struct_dt_elem_i([ 26,43,0 ],1,'XmlInclude',idXmlIncludeAlways).
+struct_dt_elem_i([ 26,43,0 ],1,'JsonName','').
+struct_dt_elem_i([ 26,43,0 ],1,'JsonInclude',idJsonEmpty).
+struct_dt_elem_i([ 26,43,0 ],2,name,'Authenticationtypename').
+struct_dt_elem_i([ 26,43,0 ],2,camelname,'AuthenticationTypeName').
+struct_dt_elem_i([ 26,43,0 ],2,length,60).
+struct_dt_elem_i([ 26,43,0 ],2,decimals,0).
+struct_dt_elem_i([ 26,43,0 ],2,type,[ 5,60,0 ]).
+struct_dt_elem_i([ 26,43,0 ],2,pic,'').
+struct_dt_elem_i([ 26,43,0 ],2,collection,'False').
+struct_dt_elem_i([ 26,43,0 ],2,'ExternalName','AuthenticationTypeName').
+struct_dt_elem_i([ 26,43,0 ],2,'ExternalNamespace','Farmacia').
+struct_dt_elem_i([ 26,43,0 ],2,'XmlType','Element').
+struct_dt_elem_i([ 26,43,0 ],2,'XmlName','').
+struct_dt_elem_i([ 26,43,0 ],2,'XmlNamespace','').
+struct_dt_elem_i([ 26,43,0 ],2,soaptype,'').
+struct_dt_elem_i([ 26,43,0 ],2,'XmlInclude',idXmlIncludeAlways).
+struct_dt_elem_i([ 26,43,0 ],2,'JsonName','').
+struct_dt_elem_i([ 26,43,0 ],2,'JsonInclude',idJsonEmpty).
+struct_dt_elem_i([ 26,43,0 ],3,name,'Usetwofactorauthentication').
+struct_dt_elem_i([ 26,43,0 ],3,camelname,'UseTwoFactorAuthentication').
+struct_dt_elem_i([ 26,43,0 ],3,length,4).
+struct_dt_elem_i([ 26,43,0 ],3,decimals,0).
+struct_dt_elem_i([ 26,43,0 ],3,type,[ 15,4,0 ]).
+struct_dt_elem_i([ 26,43,0 ],3,pic,'').
+struct_dt_elem_i([ 26,43,0 ],3,collection,'False').
+struct_dt_elem_i([ 26,43,0 ],3,'ExternalName','UseTwoFactorAuthentication').
+struct_dt_elem_i([ 26,43,0 ],3,'ExternalNamespace','Farmacia').
+struct_dt_elem_i([ 26,43,0 ],3,'XmlType','Element').
+struct_dt_elem_i([ 26,43,0 ],3,'XmlName','').
+struct_dt_elem_i([ 26,43,0 ],3,'XmlNamespace','').
+struct_dt_elem_i([ 26,43,0 ],3,soaptype,'').
+struct_dt_elem_i([ 26,43,0 ],3,'XmlInclude',idXmlIncludeAlways).
+struct_dt_elem_i([ 26,43,0 ],3,'JsonName','').
+struct_dt_elem_i([ 26,43,0 ],3,'JsonInclude',idJsonEmpty).
+struct_dt_elem_i([ 26,43,0 ],4,name,'Otpstep').
+struct_dt_elem_i([ 26,43,0 ],4,camelname,'OTPStep').
+struct_dt_elem_i([ 26,43,0 ],4,length,1).
+struct_dt_elem_i([ 26,43,0 ],4,decimals,0).
+struct_dt_elem_i([ 26,43,0 ],4,sign,0).
+struct_dt_elem_i([ 26,43,0 ],4,type,[ 4,1,0 ]).
+struct_dt_elem_i([ 26,43,0 ],4,pic,'9').
+struct_dt_elem_i([ 26,43,0 ],4,collection,'False').
+struct_dt_elem_i([ 26,43,0 ],4,'ExternalName','OTPStep').
+struct_dt_elem_i([ 26,43,0 ],4,'ExternalNamespace','Farmacia').
+struct_dt_elem_i([ 26,43,0 ],4,'XmlType','Element').
+struct_dt_elem_i([ 26,43,0 ],4,'XmlName','').
+struct_dt_elem_i([ 26,43,0 ],4,'XmlNamespace','').
+struct_dt_elem_i([ 26,43,0 ],4,soaptype,'').
+struct_dt_elem_i([ 26,43,0 ],4,'XmlInclude',idXmlIncludeAlways).
+struct_dt_elem_i([ 26,43,0 ],4,'JsonName','').
+struct_dt_elem_i([ 26,43,0 ],4,'JsonInclude',idJsonEmpty).
+struct_dt_elem_i([ 26,43,0 ],5,name,'Properties').
+struct_dt_elem_i([ 26,43,0 ],5,camelname,'Properties').
+struct_dt_elem_i([ 26,43,0 ],5,type,[ [ 26,43,69 ],0,0 ]).
+struct_dt_elem_i([ 26,43,0 ],5,pic,'').
+struct_dt_elem_i([ 26,43,0 ],5,collection,'True').
+struct_dt_elem_i([ 26,43,0 ],5,'ObjName','Properties').
+struct_dt_elem_i([ 26,43,0 ],5,'ObjDesc','Properties').
+struct_dt_elem_i([ 26,43,0 ],5,'CollectionItemName','Property').
+struct_dt_elem_i([ 26,43,0 ],5,'XmlName','').
+struct_dt_elem_i([ 26,43,0 ],5,'XmlCollectionItemName','').
+struct_dt_elem_i([ 26,43,0 ],5,'XmlNamespace','').
+struct_dt_elem_i([ 26,43,0 ],5,'CollectionSerialization',idXmlCollectionWrapped).
+struct_dt_elem_i([ 26,43,0 ],5,'XmlInclude',idXmlIncludeAlways).
+struct_dt_elem_i([ 26,43,0 ],5,'JsonName','').
+struct_dt_elem_i([ 26,43,0 ],5,'JsonInclude',idJsonNoProperty).
+struct_dt_elem_i([ 26,43,0 ],5,'JsonCollectionSerialization',idXmlCollectionWrapped).
+struct_dt_elem_i([ 26,43,69 ],1,name,'Id').
+struct_dt_elem_i([ 26,43,69 ],1,camelname,'Id').
+struct_dt_elem_i([ 26,43,69 ],1,length,40).
+struct_dt_elem_i([ 26,43,69 ],1,decimals,0).
+struct_dt_elem_i([ 26,43,69 ],1,type,[ 5,40,0 ]).
+struct_dt_elem_i([ 26,43,69 ],1,pic,'').
+struct_dt_elem_i([ 26,43,69 ],1,collection,'False').
+struct_dt_elem_i([ 26,43,69 ],1,'ExternalName','Id').
+struct_dt_elem_i([ 26,43,69 ],1,'ExternalNamespace','Farmacia').
+struct_dt_elem_i([ 26,43,69 ],1,'XmlType','Element').
+struct_dt_elem_i([ 26,43,69 ],1,'XmlName','').
+struct_dt_elem_i([ 26,43,69 ],1,'XmlNamespace','').
+struct_dt_elem_i([ 26,43,69 ],1,soaptype,'').
+struct_dt_elem_i([ 26,43,69 ],1,'XmlInclude',idXmlIncludeAlways).
+struct_dt_elem_i([ 26,43,69 ],1,'JsonName','').
+struct_dt_elem_i([ 26,43,69 ],1,'JsonInclude',idJsonEmpty).
+struct_dt_elem_i([ 26,43,69 ],2,name,'Value').
+struct_dt_elem_i([ 26,43,69 ],2,camelname,'Value').
+struct_dt_elem_i([ 26,43,69 ],2,length,40).
+struct_dt_elem_i([ 26,43,69 ],2,decimals,0).
+struct_dt_elem_i([ 26,43,69 ],2,type,[ 5,40,0 ]).
+struct_dt_elem_i([ 26,43,69 ],2,pic,'').
+struct_dt_elem_i([ 26,43,69 ],2,collection,'False').
+struct_dt_elem_i([ 26,43,69 ],2,'ExternalName','Value').
+struct_dt_elem_i([ 26,43,69 ],2,'ExternalNamespace','Farmacia').
+struct_dt_elem_i([ 26,43,69 ],2,'XmlType','Element').
+struct_dt_elem_i([ 26,43,69 ],2,'XmlName','').
+struct_dt_elem_i([ 26,43,69 ],2,'XmlNamespace','').
+struct_dt_elem_i([ 26,43,69 ],2,soaptype,'').
+struct_dt_elem_i([ 26,43,69 ],2,'XmlInclude',idXmlIncludeAlways).
+struct_dt_elem_i([ 26,43,69 ],2,'JsonName','').
+struct_dt_elem_i([ 26,43,69 ],2,'JsonInclude',idJsonEmpty).
+struct_dt_elem_i([ 26,1000000,1 ],1,name,'Detallefacturacodigo').
+struct_dt_elem_i([ 26,1000000,1 ],1,camelname,'DetalleFacturaCodigo').
+struct_dt_elem_i([ 26,1000000,1 ],1,type,[ 4,9,0 ]).
+struct_dt_elem_i([ 26,1000000,1 ],1,length,9).
+struct_dt_elem_i([ 26,1000000,1 ],1,decimals,0).
+struct_dt_elem_i([ 26,1000000,1 ],1,sign,0).
+struct_dt_elem_i([ 26,1000000,1 ],1,collection,'False').
+struct_dt_elem_i([ 26,1000000,1 ],1,islevel,'False').
+struct_dt_elem_i([ 26,1000000,1 ],2,name,'Detallefacturacantidad').
+struct_dt_elem_i([ 26,1000000,1 ],2,camelname,'DetalleFacturaCantidad').
+struct_dt_elem_i([ 26,1000000,1 ],2,type,[ 4,4,0 ]).
+struct_dt_elem_i([ 26,1000000,1 ],2,length,4).
+struct_dt_elem_i([ 26,1000000,1 ],2,decimals,0).
+struct_dt_elem_i([ 26,1000000,1 ],2,sign,0).
+struct_dt_elem_i([ 26,1000000,1 ],2,collection,'False').
+struct_dt_elem_i([ 26,1000000,1 ],2,islevel,'False').
+struct_dt_elem_i([ 26,1000000,1 ],1,attributeid,'32').
+struct_dt_elem_i([ 26,1000000,1 ],2,attributeid,'35').
+ 
+struct_dt_method_i([ 14,44,0 ],1,name,login).
+struct_dt_method_i([ 14,44,0 ],1,camelname,'Login').
+struct_dt_method_i([ 14,44,0 ],1,externalType,'').
+struct_dt_method_i([ 14,44,0 ],1,length,4).
+struct_dt_method_i([ 14,44,0 ],1,decimals,0).
+struct_dt_method_i([ 14,44,0 ],1,type,[ 15,4,0 ]).
+struct_dt_method_i([ 14,44,0 ],1,'IntName','Login').
+struct_dt_method_i([ 14,44,0 ],1,'ExoItemDesc','Call this action to execute the standard batch login against the OAuth server.').
+struct_dt_method_i([ 14,44,0 ],1,'ExoItemType','Boolean').
+struct_dt_method_i([ 14,44,0 ],1,basedon,'').
+struct_dt_method_i([ 14,44,0 ],1,'XmlName','').
+struct_dt_method_i([ 14,44,0 ],1,'ExoMethodIsStatic','-1').
+struct_dt_method_i([ 14,44,0 ],1,'ExoExternalMember',idExoExternalMemberDefault).
+struct_dt_method_i([ 14,44,0 ],1,'ExoNameNETCORE','').
+struct_dt_method_i([ 14,44,0 ],1,'ExoItemExtTypeNETCORE','').
+struct_dt_method_i([ 14,44,0 ],1,'ExoMethodThrows','NO').
+struct_dt_method_i([ 14,44,0 ],1,'ExoNameJS','').
+struct_dt_method_i([ 14,44,0 ],1,'ExoExtNameJSModule','').
+struct_dt_method_i([ 14,44,0 ],1,'ExoMemberJsModulePath','').
+struct_dt_method_i([ 14,44,0 ],1,'ExoAsyncJSModule','0').
+struct_dt_method_i([ 14,44,0 ],2,name,login).
+struct_dt_method_i([ 14,44,0 ],2,camelname,'Login').
+struct_dt_method_i([ 14,44,0 ],2,externalType,'').
+struct_dt_method_i([ 14,44,0 ],2,length,4).
+struct_dt_method_i([ 14,44,0 ],2,decimals,0).
+struct_dt_method_i([ 14,44,0 ],2,type,[ 15,4,0 ]).
+struct_dt_method_i([ 14,44,0 ],2,'IntName','Login').
+struct_dt_method_i([ 14,44,0 ],2,'ExoItemDesc','Call this action to execute the standard batch login against the OAuth server.').
+struct_dt_method_i([ 14,44,0 ],2,'ExoItemType','Boolean').
+struct_dt_method_i([ 14,44,0 ],2,basedon,'').
+struct_dt_method_i([ 14,44,0 ],2,'XmlName','').
+struct_dt_method_i([ 14,44,0 ],2,'ExoMethodIsStatic','-1').
+struct_dt_method_i([ 14,44,0 ],2,'ExoExternalMember',idExoExternalMemberDefault).
+struct_dt_method_i([ 14,44,0 ],2,'ExoNameNETCORE','').
+struct_dt_method_i([ 14,44,0 ],2,'ExoItemExtTypeNETCORE','').
+struct_dt_method_i([ 14,44,0 ],2,'ExoMethodThrows','NO').
+struct_dt_method_i([ 14,44,0 ],2,'ExoNameJS','').
+struct_dt_method_i([ 14,44,0 ],2,'ExoExtNameJSModule','').
+struct_dt_method_i([ 14,44,0 ],2,'ExoMemberJsModulePath','').
+struct_dt_method_i([ 14,44,0 ],2,'ExoAsyncJSModule','0').
+struct_dt_method_i([ 14,44,0 ],3,name,loginexternal).
+struct_dt_method_i([ 14,44,0 ],3,camelname,'LoginExternal').
+struct_dt_method_i([ 14,44,0 ],3,externalType,'').
+struct_dt_method_i([ 14,44,0 ],3,length,4).
+struct_dt_method_i([ 14,44,0 ],3,decimals,0).
+struct_dt_method_i([ 14,44,0 ],3,type,[ 15,4,0 ]).
+struct_dt_method_i([ 14,44,0 ],3,'IntName','LoginExternal').
+struct_dt_method_i([ 14,44,0 ],3,'ExoItemDesc','Call this action to execute the batch login against the OAuth server for a External login type.').
+struct_dt_method_i([ 14,44,0 ],3,'ExoItemType','Boolean').
+struct_dt_method_i([ 14,44,0 ],3,basedon,'').
+struct_dt_method_i([ 14,44,0 ],3,'XmlName','').
+struct_dt_method_i([ 14,44,0 ],3,'ExoMethodIsStatic','-1').
+struct_dt_method_i([ 14,44,0 ],3,'ExoExternalMember',idExoExternalMemberDefault).
+struct_dt_method_i([ 14,44,0 ],3,'ExoNameNETCORE','').
+struct_dt_method_i([ 14,44,0 ],3,'ExoItemExtTypeNETCORE','').
+struct_dt_method_i([ 14,44,0 ],3,'ExoMethodThrows','NO').
+struct_dt_method_i([ 14,44,0 ],3,'ExoNameJS','').
+struct_dt_method_i([ 14,44,0 ],3,'ExoExtNameJSModule','').
+struct_dt_method_i([ 14,44,0 ],3,'ExoMemberJsModulePath','').
+struct_dt_method_i([ 14,44,0 ],3,'ExoAsyncJSModule','0').
+struct_dt_method_i([ 14,44,0 ],4,name,loginexternal).
+struct_dt_method_i([ 14,44,0 ],4,camelname,'LoginExternal').
+struct_dt_method_i([ 14,44,0 ],4,externalType,'').
+struct_dt_method_i([ 14,44,0 ],4,length,4).
+struct_dt_method_i([ 14,44,0 ],4,decimals,0).
+struct_dt_method_i([ 14,44,0 ],4,type,[ 15,4,0 ]).
+struct_dt_method_i([ 14,44,0 ],4,'IntName','LoginExternal').
+struct_dt_method_i([ 14,44,0 ],4,'ExoItemDesc','Call this action to execute the batch login against the OAuth server for a External login type.').
+struct_dt_method_i([ 14,44,0 ],4,'ExoItemType','Boolean').
+struct_dt_method_i([ 14,44,0 ],4,basedon,'').
+struct_dt_method_i([ 14,44,0 ],4,'XmlName','').
+struct_dt_method_i([ 14,44,0 ],4,'ExoMethodIsStatic','-1').
+struct_dt_method_i([ 14,44,0 ],4,'ExoExternalMember',idExoExternalMemberDefault).
+struct_dt_method_i([ 14,44,0 ],4,'ExoNameNETCORE','').
+struct_dt_method_i([ 14,44,0 ],4,'ExoItemExtTypeNETCORE','').
+struct_dt_method_i([ 14,44,0 ],4,'ExoMethodThrows','NO').
+struct_dt_method_i([ 14,44,0 ],4,'ExoNameJS','').
+struct_dt_method_i([ 14,44,0 ],4,'ExoExtNameJSModule','').
+struct_dt_method_i([ 14,44,0 ],4,'ExoMemberJsModulePath','').
+struct_dt_method_i([ 14,44,0 ],4,'ExoAsyncJSModule','0').
+struct_dt_method_i([ 14,44,0 ],5,name,logout).
+struct_dt_method_i([ 14,44,0 ],5,camelname,'Logout').
+struct_dt_method_i([ 14,44,0 ],5,externalType,'').
+struct_dt_method_i([ 14,44,0 ],5,length,8).
+struct_dt_method_i([ 14,44,0 ],5,decimals,0).
+struct_dt_method_i([ 14,44,0 ],5,type,[ 257,8,0 ]).
+struct_dt_method_i([ 14,44,0 ],5,'IntName','Logout').
+struct_dt_method_i([ 14,44,0 ],5,'ExoItemDesc','Call this action to execute the standard logout against the OAuth server.').
+struct_dt_method_i([ 14,44,0 ],5,'ExoItemType','None').
+struct_dt_method_i([ 14,44,0 ],5,basedon,'').
+struct_dt_method_i([ 14,44,0 ],5,'XmlName','').
+struct_dt_method_i([ 14,44,0 ],5,'ExoMethodIsStatic','-1').
+struct_dt_method_i([ 14,44,0 ],5,'ExoExternalMember',idExoExternalMemberDefault).
+struct_dt_method_i([ 14,44,0 ],5,'ExoNameNETCORE','').
+struct_dt_method_i([ 14,44,0 ],5,'ExoItemExtTypeNETCORE','').
+struct_dt_method_i([ 14,44,0 ],5,'ExoMethodThrows','NO').
+struct_dt_method_i([ 14,44,0 ],5,'ExoNameJS','').
+struct_dt_method_i([ 14,44,0 ],5,'ExoExtNameJSModule','').
+struct_dt_method_i([ 14,44,0 ],5,'ExoMemberJsModulePath','').
+struct_dt_method_i([ 14,44,0 ],5,'ExoAsyncJSModule','0').
+struct_dt_method_i([ 14,44,0 ],6,name,gohome).
+struct_dt_method_i([ 14,44,0 ],6,camelname,'GoHome').
+struct_dt_method_i([ 14,44,0 ],6,externalType,'').
+struct_dt_method_i([ 14,44,0 ],6,length,8).
+struct_dt_method_i([ 14,44,0 ],6,decimals,0).
+struct_dt_method_i([ 14,44,0 ],6,type,[ 257,8,0 ]).
+struct_dt_method_i([ 14,44,0 ],6,'IntName','GoHome').
+struct_dt_method_i([ 14,44,0 ],6,'ExoItemDesc','Returns to the main object of the application, clearing the current call stack.').
+struct_dt_method_i([ 14,44,0 ],6,'ExoItemType','None').
+struct_dt_method_i([ 14,44,0 ],6,basedon,'').
+struct_dt_method_i([ 14,44,0 ],6,'XmlName','').
+struct_dt_method_i([ 14,44,0 ],6,'ExoMethodIsStatic','-1').
+struct_dt_method_i([ 14,44,0 ],6,'ExoExternalMember',idExoExternalMemberDefault).
+struct_dt_method_i([ 14,44,0 ],6,'ExoNameNETCORE','').
+struct_dt_method_i([ 14,44,0 ],6,'ExoItemExtTypeNETCORE','').
+struct_dt_method_i([ 14,44,0 ],6,'ExoMethodThrows','NO').
+struct_dt_method_i([ 14,44,0 ],6,'ExoNameJS','').
+struct_dt_method_i([ 14,44,0 ],6,'ExoExtNameJSModule','').
+struct_dt_method_i([ 14,44,0 ],6,'ExoMemberJsModulePath','').
+struct_dt_method_i([ 14,44,0 ],6,'ExoAsyncJSModule','0').
+struct_dt_method_i([ 14,44,0 ],7,name,returnto).
+struct_dt_method_i([ 14,44,0 ],7,camelname,'ReturnTo').
+struct_dt_method_i([ 14,44,0 ],7,externalType,'').
+struct_dt_method_i([ 14,44,0 ],7,length,8).
+struct_dt_method_i([ 14,44,0 ],7,decimals,0).
+struct_dt_method_i([ 14,44,0 ],7,type,[ 257,8,0 ]).
+struct_dt_method_i([ 14,44,0 ],7,'IntName','ReturnTo').
+struct_dt_method_i([ 14,44,0 ],7,'ExoItemDesc','Returns to the object specified in the parameter. If it is present more than once in the call stack, it will return to the most recent instance.').
+struct_dt_method_i([ 14,44,0 ],7,'ExoItemType','None').
+struct_dt_method_i([ 14,44,0 ],7,basedon,'').
+struct_dt_method_i([ 14,44,0 ],7,'XmlName','').
+struct_dt_method_i([ 14,44,0 ],7,'ExoMethodIsStatic','-1').
+struct_dt_method_i([ 14,44,0 ],7,'ExoExternalMember',idExoExternalMemberDefault).
+struct_dt_method_i([ 14,44,0 ],7,'ExoNameNETCORE','').
+struct_dt_method_i([ 14,44,0 ],7,'ExoItemExtTypeNETCORE','').
+struct_dt_method_i([ 14,44,0 ],7,'ExoMethodThrows','NO').
+struct_dt_method_i([ 14,44,0 ],7,'ExoNameJS','').
+struct_dt_method_i([ 14,44,0 ],7,'ExoExtNameJSModule','').
+struct_dt_method_i([ 14,44,0 ],7,'ExoMemberJsModulePath','').
+struct_dt_method_i([ 14,44,0 ],7,'ExoAsyncJSModule','0').
+struct_dt_method_i([ 14,44,0 ],8,name,save).
+struct_dt_method_i([ 14,44,0 ],8,camelname,'Save').
+struct_dt_method_i([ 14,44,0 ],8,externalType,'').
+struct_dt_method_i([ 14,44,0 ],8,length,8).
+struct_dt_method_i([ 14,44,0 ],8,decimals,0).
+struct_dt_method_i([ 14,44,0 ],8,type,[ 257,8,0 ]).
+struct_dt_method_i([ 14,44,0 ],8,'IntName','Save').
+struct_dt_method_i([ 14,44,0 ],8,'ExoItemDesc','Call this action to execute the standard save in the edit form in the device.').
+struct_dt_method_i([ 14,44,0 ],8,'ExoItemType','None').
+struct_dt_method_i([ 14,44,0 ],8,basedon,'').
+struct_dt_method_i([ 14,44,0 ],8,'XmlName','').
+struct_dt_method_i([ 14,44,0 ],8,'ExoMethodIsStatic','-1').
+struct_dt_method_i([ 14,44,0 ],8,'ExoExternalMember',idExoExternalMemberDefault).
+struct_dt_method_i([ 14,44,0 ],8,'ExoNameNETCORE','').
+struct_dt_method_i([ 14,44,0 ],8,'ExoItemExtTypeNETCORE','').
+struct_dt_method_i([ 14,44,0 ],8,'ExoMethodThrows','NO').
+struct_dt_method_i([ 14,44,0 ],8,'ExoNameJS','').
+struct_dt_method_i([ 14,44,0 ],8,'ExoExtNameJSModule','').
+struct_dt_method_i([ 14,44,0 ],8,'ExoMemberJsModulePath','').
+struct_dt_method_i([ 14,44,0 ],8,'ExoAsyncJSModule','0').
+struct_dt_method_i([ 14,44,0 ],9,name,cancel).
+struct_dt_method_i([ 14,44,0 ],9,camelname,'Cancel').
+struct_dt_method_i([ 14,44,0 ],9,externalType,'').
+struct_dt_method_i([ 14,44,0 ],9,length,8).
+struct_dt_method_i([ 14,44,0 ],9,decimals,0).
+struct_dt_method_i([ 14,44,0 ],9,type,[ 257,8,0 ]).
+struct_dt_method_i([ 14,44,0 ],9,'IntName','Cancel').
+struct_dt_method_i([ 14,44,0 ],9,'ExoItemDesc','Call this action to execute the standard cancel in the edit form in the device.').
+struct_dt_method_i([ 14,44,0 ],9,'ExoItemType','None').
+struct_dt_method_i([ 14,44,0 ],9,basedon,'').
+struct_dt_method_i([ 14,44,0 ],9,'XmlName','').
+struct_dt_method_i([ 14,44,0 ],9,'ExoMethodIsStatic','-1').
+struct_dt_method_i([ 14,44,0 ],9,'ExoExternalMember',idExoExternalMemberDefault).
+struct_dt_method_i([ 14,44,0 ],9,'ExoNameNETCORE','').
+struct_dt_method_i([ 14,44,0 ],9,'ExoItemExtTypeNETCORE','').
+struct_dt_method_i([ 14,44,0 ],9,'ExoMethodThrows','NO').
+struct_dt_method_i([ 14,44,0 ],9,'ExoNameJS','').
+struct_dt_method_i([ 14,44,0 ],9,'ExoExtNameJSModule','').
+struct_dt_method_i([ 14,44,0 ],9,'ExoMemberJsModulePath','').
+struct_dt_method_i([ 14,44,0 ],9,'ExoAsyncJSModule','0').
+struct_dt_method_i([ 14,44,0 ],10,name,cancelto).
+struct_dt_method_i([ 14,44,0 ],10,camelname,'CancelTo').
+struct_dt_method_i([ 14,44,0 ],10,externalType,'').
+struct_dt_method_i([ 14,44,0 ],10,length,8).
+struct_dt_method_i([ 14,44,0 ],10,decimals,0).
+struct_dt_method_i([ 14,44,0 ],10,type,[ 257,8,0 ]).
+struct_dt_method_i([ 14,44,0 ],10,'IntName','CancelTo').
+struct_dt_method_i([ 14,44,0 ],10,'ExoItemDesc','Returns to the object specified in the parameter, like ReturnTo method, but with the behavior of Cancel method.').
+struct_dt_method_i([ 14,44,0 ],10,'ExoItemType','None').
+struct_dt_method_i([ 14,44,0 ],10,basedon,'').
+struct_dt_method_i([ 14,44,0 ],10,'XmlName','').
+struct_dt_method_i([ 14,44,0 ],10,'ExoMethodIsStatic','-1').
+struct_dt_method_i([ 14,44,0 ],10,'ExoExternalMember',idExoExternalMemberDefault).
+struct_dt_method_i([ 14,44,0 ],10,'ExoNameNETCORE','').
+struct_dt_method_i([ 14,44,0 ],10,'ExoItemExtTypeNETCORE','').
+struct_dt_method_i([ 14,44,0 ],10,'ExoMethodThrows','NO').
+struct_dt_method_i([ 14,44,0 ],10,'ExoNameJS','').
+struct_dt_method_i([ 14,44,0 ],10,'ExoExtNameJSModule','').
+struct_dt_method_i([ 14,44,0 ],10,'ExoMemberJsModulePath','').
+struct_dt_method_i([ 14,44,0 ],10,'ExoAsyncJSModule','0').
+struct_dt_method_i([ 14,44,0 ],11,name,delete).
+struct_dt_method_i([ 14,44,0 ],11,camelname,'Delete').
+struct_dt_method_i([ 14,44,0 ],11,externalType,'').
+struct_dt_method_i([ 14,44,0 ],11,length,8).
+struct_dt_method_i([ 14,44,0 ],11,decimals,0).
+struct_dt_method_i([ 14,44,0 ],11,type,[ 257,8,0 ]).
+struct_dt_method_i([ 14,44,0 ],11,'IntName','Delete').
+struct_dt_method_i([ 14,44,0 ],11,'ExoItemDesc','Call this action to execute the standard delete in the edit form in the device.').
+struct_dt_method_i([ 14,44,0 ],11,'ExoItemType','None').
+struct_dt_method_i([ 14,44,0 ],11,basedon,'').
+struct_dt_method_i([ 14,44,0 ],11,'XmlName','').
+struct_dt_method_i([ 14,44,0 ],11,'ExoMethodIsStatic','-1').
+struct_dt_method_i([ 14,44,0 ],11,'ExoExternalMember',idExoExternalMemberDefault).
+struct_dt_method_i([ 14,44,0 ],11,'ExoNameNETCORE','').
+struct_dt_method_i([ 14,44,0 ],11,'ExoItemExtTypeNETCORE','').
+struct_dt_method_i([ 14,44,0 ],11,'ExoMethodThrows','NO').
+struct_dt_method_i([ 14,44,0 ],11,'ExoNameJS','').
+struct_dt_method_i([ 14,44,0 ],11,'ExoExtNameJSModule','').
+struct_dt_method_i([ 14,44,0 ],11,'ExoMemberJsModulePath','').
+struct_dt_method_i([ 14,44,0 ],11,'ExoAsyncJSModule','0').
+struct_dt_method_i([ 14,44,0 ],12,name,takeapplicationscreenshot).
+struct_dt_method_i([ 14,44,0 ],12,camelname,'TakeApplicationScreenshot').
+struct_dt_method_i([ 14,44,0 ],12,externalType,'').
+struct_dt_method_i([ 14,44,0 ],12,length,4).
+struct_dt_method_i([ 14,44,0 ],12,decimals,0).
+struct_dt_method_i([ 14,44,0 ],12,type,[ 7,4,0 ]).
+struct_dt_method_i([ 14,44,0 ],12,'IntName','TakeApplicationScreenshot').
+struct_dt_method_i([ 14,44,0 ],12,'ExoItemDesc','Takes an application screenshot for further use like sharing, save in library, etc.').
+struct_dt_method_i([ 14,44,0 ],12,'ExoItemType','Image').
+struct_dt_method_i([ 14,44,0 ],12,basedon,'').
+struct_dt_method_i([ 14,44,0 ],12,'XmlName','').
+struct_dt_method_i([ 14,44,0 ],12,'ExoMethodIsStatic','-1').
+struct_dt_method_i([ 14,44,0 ],12,'ExoExternalMember',idExoExternalMemberDefault).
+struct_dt_method_i([ 14,44,0 ],12,'ExoNameNETCORE','').
+struct_dt_method_i([ 14,44,0 ],12,'ExoItemExtTypeNETCORE','').
+struct_dt_method_i([ 14,44,0 ],12,'ExoMethodThrows','NO').
+struct_dt_method_i([ 14,44,0 ],12,'ExoNameJS','').
+struct_dt_method_i([ 14,44,0 ],12,'ExoExtNameJSModule','').
+struct_dt_method_i([ 14,44,0 ],12,'ExoMemberJsModulePath','').
+struct_dt_method_i([ 14,44,0 ],12,'ExoAsyncJSModule','0').
+ 
+struct_dt_param_i([ 14,44,1 ],1,name,user).
+struct_dt_param_i([ 14,44,1 ],1,camelname,'User').
+struct_dt_param_i([ 14,44,1 ],1,externalType,'').
+struct_dt_param_i([ 14,44,1 ],1,length,40).
+struct_dt_param_i([ 14,44,1 ],1,decimals,0).
+struct_dt_param_i([ 14,44,1 ],1,type,[ 5,40,0 ]).
+struct_dt_param_i([ 14,44,1 ],1,'ExoParamAccessType',inout).
+struct_dt_param_i([ 14,44,1 ],1,'IntName','User').
+struct_dt_param_i([ 14,44,1 ],1,'ExoItemDesc','').
+struct_dt_param_i([ 14,44,1 ],1,'ExoItemType','Character').
+struct_dt_param_i([ 14,44,1 ],1,basedon,'').
+struct_dt_param_i([ 14,44,1 ],1,'ExoItemExtTypeNETCORE','').
+struct_dt_param_i([ 14,44,1 ],2,name,password).
+struct_dt_param_i([ 14,44,1 ],2,camelname,'Password').
+struct_dt_param_i([ 14,44,1 ],2,externalType,'').
+struct_dt_param_i([ 14,44,1 ],2,length,40).
+struct_dt_param_i([ 14,44,1 ],2,decimals,0).
+struct_dt_param_i([ 14,44,1 ],2,type,[ 5,40,0 ]).
+struct_dt_param_i([ 14,44,1 ],2,'ExoParamAccessType',inout).
+struct_dt_param_i([ 14,44,1 ],2,'IntName','Password').
+struct_dt_param_i([ 14,44,1 ],2,'ExoItemDesc','').
+struct_dt_param_i([ 14,44,1 ],2,'ExoItemType','Character').
+struct_dt_param_i([ 14,44,1 ],2,basedon,'').
+struct_dt_param_i([ 14,44,1 ],2,'ExoItemExtTypeNETCORE','').
+struct_dt_param_i([ 14,44,2 ],1,name,user).
+struct_dt_param_i([ 14,44,2 ],1,camelname,'User').
+struct_dt_param_i([ 14,44,2 ],1,externalType,'').
+struct_dt_param_i([ 14,44,2 ],1,length,20).
+struct_dt_param_i([ 14,44,2 ],1,decimals,0).
+struct_dt_param_i([ 14,44,2 ],1,type,[ 5,20,0 ]).
+struct_dt_param_i([ 14,44,2 ],1,'ExoParamAccessType',inout).
+struct_dt_param_i([ 14,44,2 ],1,'IntName','User').
+struct_dt_param_i([ 14,44,2 ],1,'ExoItemDesc','').
+struct_dt_param_i([ 14,44,2 ],1,'ExoItemType','Character').
+struct_dt_param_i([ 14,44,2 ],1,basedon,'').
+struct_dt_param_i([ 14,44,2 ],1,'ExoItemExtTypeNETCORE','').
+struct_dt_param_i([ 14,44,2 ],2,name,password).
+struct_dt_param_i([ 14,44,2 ],2,camelname,'Password').
+struct_dt_param_i([ 14,44,2 ],2,externalType,'').
+struct_dt_param_i([ 14,44,2 ],2,length,20).
+struct_dt_param_i([ 14,44,2 ],2,decimals,0).
+struct_dt_param_i([ 14,44,2 ],2,type,[ 5,20,0 ]).
+struct_dt_param_i([ 14,44,2 ],2,'ExoParamAccessType',inout).
+struct_dt_param_i([ 14,44,2 ],2,'IntName','Password').
+struct_dt_param_i([ 14,44,2 ],2,'ExoItemDesc','').
+struct_dt_param_i([ 14,44,2 ],2,'ExoItemType','Character').
+struct_dt_param_i([ 14,44,2 ],2,basedon,'').
+struct_dt_param_i([ 14,44,2 ],2,'ExoItemExtTypeNETCORE','').
+struct_dt_param_i([ 14,44,2 ],3,name,additionalparameters).
+struct_dt_param_i([ 14,44,2 ],3,camelname,'AdditionalParameters').
+struct_dt_param_i([ 14,44,2 ],3,externalType,'').
+struct_dt_param_i([ 14,44,2 ],3,length,0).
+struct_dt_param_i([ 14,44,2 ],3,decimals,0).
+struct_dt_param_i([ 14,44,2 ],3,type,[ [ 26,43,0 ],0,0 ]).
+struct_dt_param_i([ 14,44,2 ],3,'ExoParamAccessType',inout).
+struct_dt_param_i([ 14,44,2 ],3,'IntName','AdditionalParameters').
+struct_dt_param_i([ 14,44,2 ],3,'ExoItemDesc','').
+struct_dt_param_i([ 14,44,2 ],3,'ExoItemType','LoginExternalAdditionalParameters, GeneXus.SD').
+struct_dt_param_i([ 14,44,2 ],3,basedon,'').
+struct_dt_param_i([ 14,44,2 ],3,'ExoItemExtTypeNETCORE','').
+struct_dt_param_i([ 14,44,3 ],1,name,type).
+struct_dt_param_i([ 14,44,3 ],1,camelname,'Type').
+struct_dt_param_i([ 14,44,3 ],1,externalType,'').
+struct_dt_param_i([ 14,44,3 ],1,length,40).
+struct_dt_param_i([ 14,44,3 ],1,decimals,0).
+struct_dt_param_i([ 14,44,3 ],1,type,[ 5,40,0 ]).
+struct_dt_param_i([ 14,44,3 ],1,'ExoParamAccessType',inout).
+struct_dt_param_i([ 14,44,3 ],1,'IntName','Type').
+struct_dt_param_i([ 14,44,3 ],1,'ExoItemDesc','').
+struct_dt_param_i([ 14,44,3 ],1,'ExoItemType','Character').
+struct_dt_param_i([ 14,44,3 ],1,basedon,'').
+struct_dt_param_i([ 14,44,3 ],1,'ExoItemExtTypeNETCORE','').
+struct_dt_param_i([ 14,44,3 ],2,name,user).
+struct_dt_param_i([ 14,44,3 ],2,camelname,'User').
+struct_dt_param_i([ 14,44,3 ],2,externalType,'').
+struct_dt_param_i([ 14,44,3 ],2,length,40).
+struct_dt_param_i([ 14,44,3 ],2,decimals,0).
+struct_dt_param_i([ 14,44,3 ],2,type,[ 5,40,0 ]).
+struct_dt_param_i([ 14,44,3 ],2,'ExoParamAccessType',inout).
+struct_dt_param_i([ 14,44,3 ],2,'IntName','User').
+struct_dt_param_i([ 14,44,3 ],2,'ExoItemDesc','').
+struct_dt_param_i([ 14,44,3 ],2,'ExoItemType','Character').
+struct_dt_param_i([ 14,44,3 ],2,basedon,'').
+struct_dt_param_i([ 14,44,3 ],2,'ExoItemExtTypeNETCORE','').
+struct_dt_param_i([ 14,44,3 ],3,name,password).
+struct_dt_param_i([ 14,44,3 ],3,camelname,'Password').
+struct_dt_param_i([ 14,44,3 ],3,externalType,'').
+struct_dt_param_i([ 14,44,3 ],3,length,40).
+struct_dt_param_i([ 14,44,3 ],3,decimals,0).
+struct_dt_param_i([ 14,44,3 ],3,type,[ 5,40,0 ]).
+struct_dt_param_i([ 14,44,3 ],3,'ExoParamAccessType',inout).
+struct_dt_param_i([ 14,44,3 ],3,'IntName','Password').
+struct_dt_param_i([ 14,44,3 ],3,'ExoItemDesc','').
+struct_dt_param_i([ 14,44,3 ],3,'ExoItemType','Character').
+struct_dt_param_i([ 14,44,3 ],3,basedon,'').
+struct_dt_param_i([ 14,44,3 ],3,'ExoItemExtTypeNETCORE','').
+struct_dt_param_i([ 14,44,4 ],1,name,type).
+struct_dt_param_i([ 14,44,4 ],1,camelname,'Type').
+struct_dt_param_i([ 14,44,4 ],1,externalType,'').
+struct_dt_param_i([ 14,44,4 ],1,length,40).
+struct_dt_param_i([ 14,44,4 ],1,decimals,0).
+struct_dt_param_i([ 14,44,4 ],1,type,[ 5,40,0 ]).
+struct_dt_param_i([ 14,44,4 ],1,'ExoParamAccessType',inout).
+struct_dt_param_i([ 14,44,4 ],1,'IntName','Type').
+struct_dt_param_i([ 14,44,4 ],1,'ExoItemDesc','').
+struct_dt_param_i([ 14,44,4 ],1,'ExoItemType','Character').
+struct_dt_param_i([ 14,44,4 ],1,basedon,'').
+struct_dt_param_i([ 14,44,4 ],1,'ExoItemExtTypeNETCORE','').
+struct_dt_param_i([ 14,44,4 ],2,name,user).
+struct_dt_param_i([ 14,44,4 ],2,camelname,'User').
+struct_dt_param_i([ 14,44,4 ],2,externalType,'').
+struct_dt_param_i([ 14,44,4 ],2,length,40).
+struct_dt_param_i([ 14,44,4 ],2,decimals,0).
+struct_dt_param_i([ 14,44,4 ],2,type,[ 5,40,0 ]).
+struct_dt_param_i([ 14,44,4 ],2,'ExoParamAccessType',inout).
+struct_dt_param_i([ 14,44,4 ],2,'IntName','User').
+struct_dt_param_i([ 14,44,4 ],2,'ExoItemDesc','').
+struct_dt_param_i([ 14,44,4 ],2,'ExoItemType','Character').
+struct_dt_param_i([ 14,44,4 ],2,basedon,'').
+struct_dt_param_i([ 14,44,4 ],2,'ExoItemExtTypeNETCORE','').
+struct_dt_param_i([ 14,44,4 ],3,name,password).
+struct_dt_param_i([ 14,44,4 ],3,camelname,'Password').
+struct_dt_param_i([ 14,44,4 ],3,externalType,'').
+struct_dt_param_i([ 14,44,4 ],3,length,40).
+struct_dt_param_i([ 14,44,4 ],3,decimals,0).
+struct_dt_param_i([ 14,44,4 ],3,type,[ 5,40,0 ]).
+struct_dt_param_i([ 14,44,4 ],3,'ExoParamAccessType',inout).
+struct_dt_param_i([ 14,44,4 ],3,'IntName','Password').
+struct_dt_param_i([ 14,44,4 ],3,'ExoItemDesc','').
+struct_dt_param_i([ 14,44,4 ],3,'ExoItemType','Character').
+struct_dt_param_i([ 14,44,4 ],3,basedon,'').
+struct_dt_param_i([ 14,44,4 ],3,'ExoItemExtTypeNETCORE','').
+struct_dt_param_i([ 14,44,4 ],4,name,additionalparameters).
+struct_dt_param_i([ 14,44,4 ],4,camelname,'AdditionalParameters').
+struct_dt_param_i([ 14,44,4 ],4,externalType,'').
+struct_dt_param_i([ 14,44,4 ],4,length,0).
+struct_dt_param_i([ 14,44,4 ],4,decimals,0).
+struct_dt_param_i([ 14,44,4 ],4,type,[ [ 26,43,0 ],0,0 ]).
+struct_dt_param_i([ 14,44,4 ],4,'ExoParamAccessType',inout).
+struct_dt_param_i([ 14,44,4 ],4,'IntName','AdditionalParameters').
+struct_dt_param_i([ 14,44,4 ],4,'ExoItemDesc','').
+struct_dt_param_i([ 14,44,4 ],4,'ExoItemType','LoginExternalAdditionalParameters, GeneXus.SD').
+struct_dt_param_i([ 14,44,4 ],4,basedon,'').
+struct_dt_param_i([ 14,44,4 ],4,'ExoItemExtTypeNETCORE','').
+struct_dt_param_i([ 14,44,7 ],1,name,objectname).
+struct_dt_param_i([ 14,44,7 ],1,camelname,'ObjectName').
+struct_dt_param_i([ 14,44,7 ],1,externalType,'').
+struct_dt_param_i([ 14,44,7 ],1,length,256).
+struct_dt_param_i([ 14,44,7 ],1,decimals,0).
+struct_dt_param_i([ 14,44,7 ],1,type,[ 13,256,0 ]).
+struct_dt_param_i([ 14,44,7 ],1,'ExoParamAccessType',inout).
+struct_dt_param_i([ 14,44,7 ],1,'IntName','ObjectName').
+struct_dt_param_i([ 14,44,7 ],1,'ExoItemDesc','Object to return to.').
+struct_dt_param_i([ 14,44,7 ],1,'ExoItemType','VarChar').
+struct_dt_param_i([ 14,44,7 ],1,basedon,51).
+struct_dt_param_i([ 14,44,7 ],1,'ExoItemExtTypeNETCORE','').
+struct_dt_param_i([ 14,44,10 ],1,name,objectname).
+struct_dt_param_i([ 14,44,10 ],1,camelname,'ObjectName').
+struct_dt_param_i([ 14,44,10 ],1,externalType,'').
+struct_dt_param_i([ 14,44,10 ],1,length,256).
+struct_dt_param_i([ 14,44,10 ],1,decimals,0).
+struct_dt_param_i([ 14,44,10 ],1,type,[ 13,256,0 ]).
+struct_dt_param_i([ 14,44,10 ],1,'ExoParamAccessType',inout).
+struct_dt_param_i([ 14,44,10 ],1,'IntName','ObjectName').
+struct_dt_param_i([ 14,44,10 ],1,'ExoItemDesc','Object to return to.').
+struct_dt_param_i([ 14,44,10 ],1,'ExoItemType','VarChar').
+struct_dt_param_i([ 14,44,10 ],1,basedon,51).
+struct_dt_param_i([ 14,44,10 ],1,'ExoItemExtTypeNETCORE','').
+ 
+ 
+ 
+sub_info_i(146,'WorkWithProducto_Producto_Section_DetalleFactura_Grid1',0,0,[ [],[] ]).
+ 
+ 
+pgm_callprotocol_i(mnproc,0,'WORKWITHPRODUCTO_PRODUCTO_SECTION_DETALLEFACTURA_GRID1','INTERNAL','').
+ 
+ 
+ 
+ 
+ 
+module_info_i('GeneXus\SD','CSHARP_NAME_SPACE','GeneXus.Core').
+module_info_i('GeneXus\SD','AssemblyName','GeneXus.dll').
+ 
+ 
+service_i(input,[ [] ]).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

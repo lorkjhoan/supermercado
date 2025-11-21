@@ -1,0 +1,114 @@
+
+<SdtSpec>
+<mainid>[ 26,1000000,0 ]</mainid>
+<Level>
+<id>[ 26,1000000,0 ]</id>
+<name>WorkWithDetalleFactura_DetalleFactura_List_Grid1Sdt</name>
+<camelname>WorkWithDetalleFactura_DetalleFactura_List_Grid1Sdt</camelname>
+<camelnameex>WorkWithDetalleFactura_DetalleFactura_List_Grid1Sdt</camelnameex>
+<collection>True</collection>
+<datatype>[ 26,1000000,1 ]</datatype>
+<JsonCollectionSerialization>idXmlCollectionSequence</JsonCollectionSerialization>
+<wwsd_sdt>True</wwsd_sdt>
+<panel>[ 'DetalleFactura.List' ]</panel>
+<key>[ 9,[ 32 ],[ 8,1,'DetalleFactura' ] ]</key>
+<modified>yes</modified>
+<fullname>WorkWithDetalleFactura_DetalleFactura_List_Grid1Sdt</fullname></Level>
+<Level>
+<id>[ 26,1000000,1 ]</id>
+<name>Item</name>
+<camelname>Item</camelname>
+<camelnameex>Item</camelnameex>
+<modified>yes</modified>
+<fullname>WorkWithDetalleFactura_DetalleFactura_List_Grid1Sdt.Item</fullname>
+<members>
+<member>
+<name>Detallefacturacodigo</name>
+<camelname>DetalleFacturaCodigo</camelname>
+<type>[ 4,9,0 ]</type>
+<length>9</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>32</attributeid></member>
+<member>
+<name>Detallefacturacantidad</name>
+<camelname>DetalleFacturaCantidad</camelname>
+<type>[ 4,4,0 ]</type>
+<length>4</length>
+<decimals>0</decimals>
+<sign>0</sign>
+<collection>False</collection>
+<islevel>False</islevel>
+<attributeid>35</attributeid></member></members></Level>
+<Services>
+<AfterFilter>
+<PromptName>Gx0080sd</PromptName>
+<AfterPromptName>AfterFilterFacturasCodigo</AfterPromptName>
+<Inputs>
+<Attribute>
+<AttriId>29</AttriId>
+<AttriName>FacturasCodigo</AttriName>
+<Description>Facturas Codigo</Description></Attribute></Inputs>
+<Outputs>
+<Attribute>
+<AttriId>30</AttriId>
+<AttriName>FacturasFecha</AttriName>
+<Description>Facturas Fecha</Description></Attribute></Outputs></AfterFilter>
+<AfterFilter>
+<PromptName>Gx0010sd</PromptName>
+<AfterPromptName>AfterFilterProductoCodigo</AfterPromptName>
+<Inputs>
+<Attribute>
+<AttriId>1</AttriId>
+<AttriName>ProductoCodigo</AttriName>
+<Description>Producto Codigo</Description></Attribute></Inputs>
+<Outputs>
+<Attribute>
+<AttriId>2</AttriId>
+<AttriName>productoNombre</AttriName>
+<Description>producto Nombre</Description></Attribute></Outputs></AfterFilter></Services>
+<Prompts>
+<FilterPrompt>
+<PromptName>Gx0080sd</PromptName>
+<TableId>8</TableId>
+<TableName>Facturas</TableName>
+<Parameter>
+<Type>Out</Type>
+<Attribute>
+<AttriId>29</AttriId>
+<AttriName>FacturasCodigo</AttriName>
+<Description>Facturas Codigo</Description></Attribute></Parameter>
+<Parameter>
+<Type>Extra</Type>
+<Attribute>
+<AttriId>30</AttriId>
+<AttriName>FacturasFecha</AttriName>
+<Description>Facturas Fecha</Description></Attribute></Parameter></FilterPrompt>
+<FilterPrompt>
+<PromptName>Gx0010sd</PromptName>
+<TableId>1</TableId>
+<TableName>Producto</TableName>
+<Parameter>
+<Type>Out</Type>
+<Attribute>
+<AttriId>1</AttriId>
+<AttriName>ProductoCodigo</AttriName>
+<Description>Producto Codigo</Description></Attribute></Parameter>
+<Parameter>
+<Type>Extra</Type>
+<Attribute>
+<AttriId>2</AttriId>
+<AttriName>productoNombre</AttriName>
+<Description>producto Nombre</Description></Attribute></Parameter></FilterPrompt></Prompts>
+<TableAccess>
+<Table>
+<Id>9</Id>
+<Name>DetalleFactura</Name>
+<Read>y</Read>
+<Insert>n</Insert>
+<Update>n</Update>
+<Delete>n</Delete>
+<IsBase>y</IsBase></Table></TableAccess>
+<XRef></XRef></SdtSpec>

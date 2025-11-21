@@ -1,0 +1,7 @@
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\viewproveedores\bin\Release\net8.0\viewproveedores.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\viewproveedores\obj\Release\net8.0\viewproveedores.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\viewproveedores\obj\Release\net8.0\viewproveedores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\viewproveedores\obj\Release\net8.0\viewproveedores.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\viewproveedores\obj\Release\net8.0\viewproveedores.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\viewproveedores\obj\Release\net8.0\refint\viewproveedores.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\viewproveedores\obj\Release\net8.0\ref\viewproveedores.dll

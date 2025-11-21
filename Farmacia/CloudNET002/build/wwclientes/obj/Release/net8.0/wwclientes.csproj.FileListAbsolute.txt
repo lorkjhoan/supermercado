@@ -1,0 +1,7 @@
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\wwclientes\bin\Release\net8.0\wwclientes.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\wwclientes\obj\Release\net8.0\wwclientes.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\wwclientes\obj\Release\net8.0\wwclientes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\wwclientes\obj\Release\net8.0\wwclientes.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\wwclientes\obj\Release\net8.0\wwclientes.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\wwclientes\obj\Release\net8.0\refint\wwclientes.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\wwclientes\obj\Release\net8.0\ref\wwclientes.dll

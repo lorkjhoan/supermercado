@@ -1,0 +1,87 @@
+ 
+spec_i([ sdt,[ 0,8,0 ],'DetalleFactura','DetalleFactura',0,eng,'18_0_10-184260' ]).
+ 
+struct_dt_i([ 0,8,0 ],name,'DetalleFactura').
+struct_dt_i([ 0,8,0 ],namespace,'Farmacia').
+struct_dt_i([ 0,8,0 ],significantName,'DetalleFactura').
+struct_dt_i([ 0,8,0 ],'ObjName','DetalleFactura').
+struct_dt_i([ 0,8,0 ],'ObjDesc','Detalle Factura').
+struct_dt_i([ 0,8,0 ],'ExternalName','DetalleFactura').
+struct_dt_i([ 0,8,0 ],'ExternalNamespace','Farmacia').
+struct_dt_i([ 0,8,0 ],key,[ 32 ]).
+struct_dt_i([ 0,8,0 ],lvl,9).
+struct_dt_i([ 0,8,0 ],fullname,'DetalleFactura').
+ 
+struct_dt_elem_i([ 0,8,0 ],1,name,'Detallefacturacodigo').
+struct_dt_elem_i([ 0,8,0 ],1,camelname,'DetalleFacturaCodigo').
+struct_dt_elem_i([ 0,8,0 ],1,length,9).
+struct_dt_elem_i([ 0,8,0 ],1,decimals,0).
+struct_dt_elem_i([ 0,8,0 ],1,sign,0).
+struct_dt_elem_i([ 0,8,0 ],1,type,[ 4,9,0 ]).
+struct_dt_elem_i([ 0,8,0 ],1,pic,'ZZZZZZZZ9').
+struct_dt_elem_i([ 0,8,0 ],1,collection,'False').
+struct_dt_elem_i([ 0,8,0 ],1,attributeid,'32').
+struct_dt_elem_i([ 0,8,0 ],1,'ExternalName','DetalleFacturaCodigo').
+struct_dt_elem_i([ 0,8,0 ],1,'ExternalNamespace','Farmacia').
+struct_dt_elem_i([ 0,8,0 ],2,name,'Facturascodigo').
+struct_dt_elem_i([ 0,8,0 ],2,camelname,'FacturasCodigo').
+struct_dt_elem_i([ 0,8,0 ],2,length,8).
+struct_dt_elem_i([ 0,8,0 ],2,decimals,0).
+struct_dt_elem_i([ 0,8,0 ],2,sign,0).
+struct_dt_elem_i([ 0,8,0 ],2,type,[ 4,8,0 ]).
+struct_dt_elem_i([ 0,8,0 ],2,pic,'ZZZZZZZ9').
+struct_dt_elem_i([ 0,8,0 ],2,collection,'False').
+struct_dt_elem_i([ 0,8,0 ],2,attributeid,'29').
+struct_dt_elem_i([ 0,8,0 ],2,'ExternalName','FacturasCodigo').
+struct_dt_elem_i([ 0,8,0 ],2,'ExternalNamespace','Farmacia').
+struct_dt_elem_i([ 0,8,0 ],3,name,'Productocodigo').
+struct_dt_elem_i([ 0,8,0 ],3,camelname,'ProductoCodigo').
+struct_dt_elem_i([ 0,8,0 ],3,length,10).
+struct_dt_elem_i([ 0,8,0 ],3,decimals,0).
+struct_dt_elem_i([ 0,8,0 ],3,sign,0).
+struct_dt_elem_i([ 0,8,0 ],3,type,[ 4,10,0 ]).
+struct_dt_elem_i([ 0,8,0 ],3,pic,'ZZZZZZZZZ9').
+struct_dt_elem_i([ 0,8,0 ],3,collection,'False').
+struct_dt_elem_i([ 0,8,0 ],3,attributeid,'1').
+struct_dt_elem_i([ 0,8,0 ],3,'ExternalName','ProductoCodigo').
+struct_dt_elem_i([ 0,8,0 ],3,'ExternalNamespace','Farmacia').
+struct_dt_elem_i([ 0,8,0 ],4,name,'Productonombre').
+struct_dt_elem_i([ 0,8,0 ],4,camelname,productoNombre).
+struct_dt_elem_i([ 0,8,0 ],4,length,50).
+struct_dt_elem_i([ 0,8,0 ],4,decimals,0).
+struct_dt_elem_i([ 0,8,0 ],4,type,[ 5,50,0 ]).
+struct_dt_elem_i([ 0,8,0 ],4,pic,'').
+struct_dt_elem_i([ 0,8,0 ],4,collection,'False').
+struct_dt_elem_i([ 0,8,0 ],4,attributeid,'2').
+struct_dt_elem_i([ 0,8,0 ],4,'ExternalName',productoNombre).
+struct_dt_elem_i([ 0,8,0 ],4,'ExternalNamespace','Farmacia').
+struct_dt_elem_i([ 0,8,0 ],5,name,'Detallefacturacantidad').
+struct_dt_elem_i([ 0,8,0 ],5,camelname,'DetalleFacturaCantidad').
+struct_dt_elem_i([ 0,8,0 ],5,length,4).
+struct_dt_elem_i([ 0,8,0 ],5,decimals,0).
+struct_dt_elem_i([ 0,8,0 ],5,sign,0).
+struct_dt_elem_i([ 0,8,0 ],5,type,[ 4,4,0 ]).
+struct_dt_elem_i([ 0,8,0 ],5,pic,'ZZZ9').
+struct_dt_elem_i([ 0,8,0 ],5,collection,'False').
+struct_dt_elem_i([ 0,8,0 ],5,attributeid,'35').
+struct_dt_elem_i([ 0,8,0 ],5,'ExternalName','DetalleFacturaCantidad').
+struct_dt_elem_i([ 0,8,0 ],5,'ExternalNamespace','Farmacia').
+struct_dt_elem_i([ 0,8,0 ],6,name,'Productocantidaddisponible').
+struct_dt_elem_i([ 0,8,0 ],6,camelname,'ProductoCantidadDisponible').
+struct_dt_elem_i([ 0,8,0 ],6,length,4).
+struct_dt_elem_i([ 0,8,0 ],6,decimals,0).
+struct_dt_elem_i([ 0,8,0 ],6,sign,0).
+struct_dt_elem_i([ 0,8,0 ],6,type,[ 4,4,0 ]).
+struct_dt_elem_i([ 0,8,0 ],6,pic,'ZZZ9').
+struct_dt_elem_i([ 0,8,0 ],6,collection,'False').
+struct_dt_elem_i([ 0,8,0 ],6,attributeid,'37').
+struct_dt_elem_i([ 0,8,0 ],6,'ExternalName','ProductoCantidadDisponible').
+struct_dt_elem_i([ 0,8,0 ],6,'ExternalNamespace','Farmacia').
+ 
+ 
+ 
+ 
+ 
+ 
+module_info_i('GeneXus\Common','CSHARP_NAME_SPACE','GeneXus.Core').
+module_info_i('GeneXus\Common','AssemblyName','GeneXus.dll').

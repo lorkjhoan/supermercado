@@ -1,0 +1,7 @@
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithProducto_Producto_Section_General\bin\Release\net8.0\sdsvc_workwithproducto_producto_section_general.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithProducto_Producto_Section_General\obj\Release\net8.0\sdsvc_WorkWithProducto_Producto_Section_General.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithProducto_Producto_Section_General\obj\Release\net8.0\sdsvc_WorkWithProducto_Producto_Section_General.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithProducto_Producto_Section_General\obj\Release\net8.0\sdsvc_WorkWithProducto_Producto_Section_General.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithProducto_Producto_Section_General\obj\Release\net8.0\sdsvc_workwithproducto_producto_section_general.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithProducto_Producto_Section_General\obj\Release\net8.0\refint\sdsvc_workwithproducto_producto_section_general.dll
+C:\Users\ADMIN\Documents\farm\Farmacia\CloudNET002\build\sdsvc_WorkWithProducto_Producto_Section_General\obj\Release\net8.0\ref\sdsvc_workwithproducto_producto_section_general.dll

@@ -1,0 +1,1 @@
+<%@ServiceHost Service= "GeneXus.Programs.sdsvc_workwithfacturas_facturas_list,sdsvc_workwithfacturas_facturas_list" %>

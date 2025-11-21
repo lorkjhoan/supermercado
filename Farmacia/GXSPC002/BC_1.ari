@@ -1,0 +1,14 @@
+bc_dt_elem_i([ 0,1,0 ],'Productocodigo',allownulls,no).
+bc_dt_elem_i([ 0,1,0 ],'Productonombre',allownulls,no).
+bc_dt_elem_i([ 0,1,0 ],'Productocodigobarras',allownulls,no).
+bc_dt_elem_i([ 0,1,0 ],'Productoprecio',allownulls,no).
+bc_dt_elem_i([ 0,1,0 ],'Productocantidad',allownulls,no).
+bc_dt_elem_i([ 0,1,0 ],'Categoriaproductocodigo',allownulls,no).
+bc_dt_elem_i([ 0,1,0 ],'Categoriaproductonombre',readonly,yes).
+bc_dt_elem_i([ 0,1,0 ],'Categoriaproductonombre',allownulls,no).
+bc_dt_elem_i([ 0,1,0 ],'Productoimagen',allownulls,no).
+bc_dt_elem_i([ 0,1,0 ],'Proveedorescodigo',allownulls,no).
+bc_dt_elem_i([ 0,1,0 ],'Proveedoresnombre',readonly,yes).
+bc_dt_elem_i([ 0,1,0 ],'Proveedoresnombre',allownulls,no).
+bc_dt_elem_i([ 0,1,0 ],'Productoimagen_gxi',allownulls,no).
+ 

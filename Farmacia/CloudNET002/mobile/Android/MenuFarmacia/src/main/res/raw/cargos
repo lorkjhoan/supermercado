@@ -1,0 +1,4 @@
+{
+
+"GxObject":{"ObjectType":"BusinessComponent","Name":"Cargos","idConnectivitySupport":"idInherit","Structure":{"Levels":[{"Name":"Cargos","ParentLevel":"","LevelName":"Cargos","Description":"Cargos","Attributes":[{"Name":"CargosCodigo","Caption":"Cargos Codigo","default":"0","AutoNumber":"true","IsKey":"true","ReadOnly":"false","AttributeType":"int","Description":"Cargos Codigo","Length":"8","Decimals":"0","Signed":"false","AllowDBNulls":"false","InternalName":"CargosCodigo","InputPicture":"ZZZZZZZ9","Type":"xs:int"},{"Name":"CargosCargo","Caption":"Cargos Cargo","default":"","IsKey":"false","ReadOnly":"false","AttributeType":"char","Description":"Cargos Cargo","Length":"30","Decimals":"0","Signed":"false","AllowDBNulls":"false","InternalName":"CargosCargo","DescriptionAtt":"true","InputPicture":"","Type":"xs:string"}]}]},"Relations":{"ManyToOne":{"references":[]}}}
+}

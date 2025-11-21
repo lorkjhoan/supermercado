@@ -1,0 +1,58 @@
+swagger: '2.0'
+info:
+  title: "sdsvc_Gx0080sd_Level_Detail"
+  description: "sdsvc_Gx0080sd_Level_Detail"
+  version: "20251118050847"
+host: trialapps3.genexus.com
+schemes:
+  - https
+basePath: /Id1c6c5692abc303f31880b531937fa5b4/
+produces:
+  - application/json
+paths:
+  /sdsvc_Gx0080sd_Level_Detail/AfterFilterClientesDocumento:
+    get:
+      tags:
+        - sdsvc_Gx0080sd_Level_Detail  
+      operationId: "sdsvc_Gx0080sd_Level_Detail.AfterFilterClientesDocumento"
+      summary: "AfterFilterClientesDocumento"
+      parameters:
+        - name: "Pmpt_Clientesdocumento"
+          in: "query"
+          required: false
+          type: "integer"
+          format: "int64"
+      
+      responses:
+        200:
+          description: "Successful operation"
+          schema:
+            type: "string"
+
+        404:
+          description: "Not found"
+
+  /sdsvc_Gx0080sd_Level_Detail/AfterFilterEmpleadosCodigo:
+    get:
+      tags:
+        - sdsvc_Gx0080sd_Level_Detail  
+      operationId: "sdsvc_Gx0080sd_Level_Detail.AfterFilterEmpleadosCodigo"
+      summary: "AfterFilterEmpleadosCodigo"
+      parameters:
+        - name: "Pmpt_Empleadoscodigo"
+          in: "query"
+          required: false
+          type: "integer"
+          format: "int64"
+      
+      responses:
+        200:
+          description: "Successful operation"
+          schema:
+            type: "string"
+
+        404:
+          description: "Not found"
+
+definitions:
+  
